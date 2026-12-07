@@ -338,7 +338,7 @@ function normalizeItems(d) {
     url: x.url || ('https://twitter.com/search?q=' + encodeURIComponent(x.keyword)),
   }));
   const comm = d.community || {};
-  ['theqoo', 'clien', 'nate'].forEach(src => (comm[src] || []).forEach(x => out.push({
+  const commBuckets = ['theqoo', 'clien', 'nate'].map(src => (comm[src] || []).map(x => ({
     key: 'cm:' + src + ':' + x.title,
     channel: src.toUpperCase(),
     title: x.title,
@@ -346,6 +346,10 @@ function normalizeItems(d) {
     image: '',
     url: x.url,
   })));
+  const maxComm = Math.max(0, ...commBuckets.map(b => b.length));
+  for (let i = 0; i < maxComm; i++) {
+    commBuckets.forEach(b => { if (b[i]) out.push(b[i]); });
+  }
   (d.mz_buzzwords || []).forEach(x => out.push({
     key: 'bz:' + x.term,
     channel: 'MZ 유행어 · 밈',
@@ -711,8 +715,10 @@ function renderMagazine() {
   const s1 = el('section');
   const h1 = el('div', 'sec-hd');
   const has11st = sbItems.some(x => String(x.url || '').includes('11st.co.kr'));
-  h1.appendChild(el('h2', null, sbItems.length ? 'PART 02 · 베스트 쇼핑 키워드' : 'PART 02 · 실시간 검색 · 이슈'));
-  h1.appendChild(el('span', 'sec-sub', sbItems.length ? (has11st ? '11번가 베스트' : '네이버 쇼핑 · 바이럴 추천템') : 'Google Trends KR'));
+  const hasClien = sbItems.some(x => String(x.url || '').includes('clien.net'));
+  const sbSub = has11st ? '11번가 베스트' : (hasClien ? '실시간 핫딜 · 쇼핑 키워드' : '네이버 쇼핑 · 바이럴 추천템');
+  h1.appendChild(el('h2', null, sbItems.length ? 'PART 02 · 베스트 쇼핑 키워드 · 핫딜' : 'PART 02 · 실시간 검색 · 이슈'));
+  h1.appendChild(el('span', 'sec-sub', sbItems.length ? sbSub : 'Google Trends KR'));
   s1.appendChild(h1);
   const l1 = el('div', 'ed-list');
   (sbItems.length ? sbItems.slice(0, 14) : gtItems).forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
