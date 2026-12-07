@@ -673,6 +673,33 @@ function renderMagazine() {
   }
   app.appendChild(cov);
 
+  if ((ins.bm_actions && ins.bm_actions.length) || (ins.analyst_actions && ins.analyst_actions.length)) {
+    const actGrid = el('div', 'cols2');
+    [
+      ['BM ACTION · 브랜드 마케팅 시사점', '실무 적용 · 리스크 통제', ins.bm_actions],
+      ['ANALYST NOTE · 트렌드 판별', '신호 강도 · 지속성', ins.analyst_actions],
+    ].forEach(([title, sub, arr]) => {
+      if (!arr || !arr.length) return;
+      const sec = el('section');
+      const hd = el('div', 'sec-hd');
+      hd.appendChild(el('h2', null, title));
+      hd.appendChild(el('span', 'sec-sub', sub));
+      sec.appendChild(hd);
+      const list = el('div', 'ed-list');
+      arr.forEach((txt, idx) => {
+        const row = el('div', 'ed-row');
+        row.appendChild(el('span', 'ed-num', String(idx + 1).padStart(2, '0')));
+        const bd = el('div', 'ed-body');
+        bd.appendChild(el('div', 'ed-t', txt));
+        row.appendChild(bd);
+        list.appendChild(row);
+      });
+      sec.appendChild(list);
+      actGrid.appendChild(sec);
+    });
+    app.appendChild(actGrid);
+  }
+
   if (gridVideos.length) {
     const vSec = el('section');
     const vHd = el('div', 'sec-hd');
