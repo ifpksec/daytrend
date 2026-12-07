@@ -253,6 +253,14 @@ function normalizeItems(d) {
       url: x.url || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(x.title)),
     });
   });
+  (d.x_trends || []).forEach((x, idx) => out.push({
+    key: 'x:' + x.keyword,
+    channel: 'X (Twitter)',
+    title: x.keyword,
+    meta: 'X 실시간 #' + (idx + 1),
+    image: '',
+    url: x.url || ('https://twitter.com/search?q=' + encodeURIComponent(x.keyword)),
+  }));
   const comm = d.community || {};
   ['theqoo', 'clien', 'nate'].forEach(src => (comm[src] || []).forEach(x => out.push({
     key: 'cm:' + src + ':' + x.title,
@@ -432,6 +440,7 @@ function renderMagazine() {
   const all = normalizeItems(d);
   const ytItems = all.filter(x => x.key.startsWith('yt:'));
   const gtItems = all.filter(x => x.key.startsWith('gt:'));
+  const xItems = all.filter(x => x.key.startsWith('x:'));
   const cmItems = all.filter(x => x.key.startsWith('cm:'));
   const memeItems = all.filter(x => x.key.startsWith('meme:'));
   const feat = ytItems[0] || gtItems.find(x => x.image);
@@ -547,6 +556,25 @@ function renderMagazine() {
   s2.appendChild(l2);
   c2.appendChild(s2);
   app.appendChild(c2);
+
+  if (xItems.length) {
+    const xSec = el('section');
+    const xHd = el('div', 'sec-hd');
+    xHd.appendChild(el('h2', null, 'X (Twitter) 실시간 트렌드'));
+    xHd.appendChild(el('span', 'sec-sub', 'Korea Top ' + xItems.length));
+    xSec.appendChild(xHd);
+    const xw = el('div', 'surge-wrap');
+    xItems.forEach((it, idx) => {
+      const sp = el('div', 'surge-pill');
+      sp.onclick = () => openDetail(it);
+      sp.appendChild(el('span', 'surge-stat', String(idx + 1).padStart(2, '0')));
+      sp.appendChild(el('span', 'surge-term', it.title));
+      sp.appendChild(makePinBtn(it));
+      xw.appendChild(sp);
+    });
+    xSec.appendChild(xw);
+    app.appendChild(xSec);
+  }
 
   if (memeItems.length) {
     const mSec = el('section');

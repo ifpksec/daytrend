@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 14:57 KST",
+ "updated_at": "2026-12-07 15:01 KST",
  "runs": [
+  {
+   "run_id": "20261207-1501",
+   "collected_at": "2026-12-07 15:01 KST",
+   "headline": "올해의 트렌드와 이슈",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1501.json"
+  },
   {
    "run_id": "20261207-1457",
    "collected_at": "2026-12-07 14:57 KST",
