@@ -235,6 +235,26 @@ function makePinBtn(item) {
 
 function normalizeItems(d) {
   const out = [];
+  (d.shopping_best || []).forEach((x, idx) => out.push({
+    key: 'sb:' + idx + ':' + x.title,
+    channel: '쇼핑 베스트',
+    title: x.title,
+    meta: x.price || '실시간 베스트',
+    image: '',
+    url: x.url || ('https://search.shopping.naver.com/search/all?query=' + encodeURIComponent(x.title)),
+  }));
+  (d.viral_videos || []).forEach(x => {
+    const vid = x.id || ytIdOf(x.url);
+    out.push({
+      key: 'vv:' + (x.url || x.title),
+      channel: '바이럴 리뷰 · 하울',
+      title: x.title,
+      meta: [x.channel, x.query].filter(Boolean).join(' · '),
+      vid,
+      image: x.thumb || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : ''),
+      url: x.url || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(x.title)),
+    });
+  });
   (d.google_trends || []).forEach(x => out.push({
     key: 'gt:' + x.keyword,
     channel: 'Google 급상승',
@@ -452,13 +472,16 @@ function renderMagazine() {
 
   const ins = d.insights || {};
   const all = normalizeItems(d);
+  const sbItems = all.filter(x => x.key.startsWith('sb:'));
+  const vvItems = all.filter(x => x.key.startsWith('vv:'));
   const ytItems = all.filter(x => x.key.startsWith('yt:'));
   const ytsItems = all.filter(x => x.key.startsWith('yts:'));
   const gtItems = all.filter(x => x.key.startsWith('gt:'));
   const xItems = all.filter(x => x.key.startsWith('x:'));
   const cmItems = all.filter(x => x.key.startsWith('cm:'));
   const memeItems = all.filter(x => x.key.startsWith('meme:'));
-  const feat = ytItems[0] || gtItems.find(x => x.image);
+  const videoFeed = vvItems.length ? vvItems.concat(ytsItems) : ytItems.concat(ytsItems);
+  const feat = videoFeed[0] || gtItems.find(x => x.image);
 
   const hero = el('section', 'hero');
   const hL = el('div');
@@ -495,10 +518,10 @@ function renderMagazine() {
 
   const hR = el('div', 'briefs');
   [
-    ['01', '핵심 이슈', ins.key_issues],
-    ['02', '바이럴 · 커뮤니티', ins.meme_signals],
-    ['03', '영상 트렌드', ins.video_community],
-    ['04', '검색 의도 · 쇼핑', ins.shopping_search],
+    ['01', '바이럴 쇼핑템', ins.key_issues],
+    ['02', 'MZ 유행어 · SNS', ins.meme_signals],
+    ['03', '하울 · 숏폼 트렌드', ins.video_community],
+    ['04', '소비 심리 · 검색 니즈', ins.shopping_search],
   ].forEach(([num, lbl, arr]) => {
     const bf = el('div', 'brief');
     const bhd = el('div', 'brief-hd');
@@ -521,14 +544,14 @@ function renderMagazine() {
   hero.appendChild(hR);
   app.appendChild(hero);
 
-  if (ytItems.length) {
+  if (videoFeed.length) {
     const vSec = el('section');
     const vHd = el('div', 'sec-hd');
-    vHd.appendChild(el('h2', null, '비디오 하이라이트'));
-    vHd.appendChild(el('span', 'sec-sub', 'YouTube 인기 급상승'));
+    vHd.appendChild(el('h2', null, '바이럴 쇼핑 · 하울 영상'));
+    vHd.appendChild(el('span', 'sec-sub', '추천템 · 내돈내산 · Shorts'));
     vSec.appendChild(vHd);
     const vg = el('div', 'vgrid');
-    ytItems.slice(0, 8).concat(ytsItems.slice(0, 4)).forEach(it => {
+    videoFeed.slice(0, 12).forEach(it => {
       const vc = el('article', 'vcard');
       const vt = el('div', 'vthumb');
       if (it.image) {
@@ -562,11 +585,11 @@ function renderMagazine() {
   const c2 = el('div', 'cols2');
   const s1 = el('section');
   const h1 = el('div', 'sec-hd');
-  h1.appendChild(el('h2', null, '실시간 검색 · 이슈'));
-  h1.appendChild(el('span', 'sec-sub', 'Google Trends KR'));
+  h1.appendChild(el('h2', null, sbItems.length ? '실시간 베스트 쇼핑템' : '실시간 검색 · 이슈'));
+  h1.appendChild(el('span', 'sec-sub', sbItems.length ? '11번가 베스트' : 'Google Trends KR'));
   s1.appendChild(h1);
   const l1 = el('div', 'ed-list');
-  gtItems.forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
+  (sbItems.length ? sbItems.slice(0, 14) : gtItems).forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
   s1.appendChild(l1);
   c2.appendChild(s1);
 
