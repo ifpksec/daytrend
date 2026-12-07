@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 14:36 KST",
+ "updated_at": "2026-12-07 14:48 KST",
  "runs": [
+  {
+   "run_id": "20261207-1448",
+   "collected_at": "2026-12-07 14:48 KST",
+   "headline": "서장훈의 재산이 28억에서 450억으로 급등한 사례",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1448.json"
+  },
   {
    "run_id": "20261207-1436",
    "collected_at": "2026-12-07 14:36 KST",

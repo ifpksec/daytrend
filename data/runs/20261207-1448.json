@@ -1,0 +1,555 @@
+{
+ "run_id": "20261207-1448",
+ "collected_at": "2026-12-07 14:48 KST",
+ "collected_iso": "2026-12-07T14:48:18.133908+09:00",
+ "sources_status": {
+  "google_trends": {
+   "ok": true,
+   "count": 10
+  },
+  "youtube_trending": {
+   "ok": true,
+   "count": 15
+  },
+  "theqoo": {
+   "ok": true,
+   "count": 15
+  },
+  "clien": {
+   "ok": true,
+   "count": 15
+  },
+  "nate": {
+   "ok": true,
+   "count": 5
+  },
+  "naver_datalab": {
+   "ok": true,
+   "count": 0
+  },
+  "naver_autocomplete": {
+   "ok": true,
+   "count": 5
+  }
+ },
+ "errors": {},
+ "google_trends": [
+  {
+   "keyword": "서장훈",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRztGPoATrvwWKAjPwjdJOJgb9QQUuOy9W9ejiwiaS716dazjcEg6pDVpCckvM",
+   "news_headline": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+   "news_url": "https://www.newsis.com/view/NISX20261203_0003894466",
+   "published": "Sun, 6 Dec 2026 20:40:00 -0800"
+  },
+  {
+   "keyword": "박용택",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPjVyv-MCLuCFNYvtom0TsjPgFpd7KJMfd5NzpW6Pp5xp6B8MDnbJAkQx2ejo",
+   "news_headline": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
+   "news_url": "https://www.chosun.com/entertainments/broadcast/2026/12/07/GUYGKMTBGM3TEOJTGIZWCYTEGQ/",
+   "published": "Sun, 6 Dec 2026 20:40:00 -0800"
+  },
+  {
+   "keyword": "유방암",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFm0xpzXl_XDnf6ZgswJGTMPo8YGE_ASlpJj7aJrmPr5qPtd7n4ui8mkeHa64",
+   "news_headline": "셀트리온 '허쥬마 피하주사 제형' 임상 1상서 동등성 입증",
+   "news_url": "https://www.yna.co.kr/view/AKR20261207037000017",
+   "published": "Sun, 6 Dec 2026 20:40:00 -0800"
+  },
+  {
+   "keyword": "이더리움",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScK1GU5BL85lnkjbMUI110cpF8STxt5i6PTNSZT25q3HWZBfODHu0bTD-SMrc",
+   "news_headline": "미국 이더리움 현물 ETF 7,000만 달러 순유출…닷새간 3억 6,470만 달러",
+   "news_url": "https://www.jemin.com/news/articleView.html?idxno=850159",
+   "published": "Sun, 6 Dec 2026 20:20:00 -0800"
+  },
+  {
+   "keyword": "윤석열",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILjiU5H29GUjQbB_sacSKeMm_PK94I6iyxGvJcpgruvAUo4FFoyIzWGGGEdw",
+   "news_headline": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
+   "news_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422",
+   "published": "Sun, 6 Dec 2026 19:50:00 -0800"
+  },
+  {
+   "keyword": "엔솔",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrkfgjK5B8hP-Gy6Cge37MlMiqtlSLq20pA56yYq6ldD-5VMc0rmB2xoEUeUE",
+   "news_headline": "LG CNS도 사이버 공격 의심‥LG전자 등 관련 계열사들 클라우드 중단",
+   "news_url": "https://imnews.imbc.com/news/2026/econo/article/6871493_36932.html",
+   "published": "Sun, 6 Dec 2026 19:40:00 -0800"
+  },
+  {
+   "keyword": "주식피해지원금",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnomuiLoUrWWEWbMx3CFRtgAetpfvOdHCcy0DWjDOHG5-b6dC9QE8Ka2QbRUg",
+   "news_headline": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
+   "news_url": "https://www.mk.co.kr/news/economy/12227673",
+   "published": "Sun, 6 Dec 2026 19:30:00 -0800"
+  },
+  {
+   "keyword": "무치지치",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOS5j0jBVjXqOWt4NFjmbat72-oq3dhbHtUlWFClsZIKH2R5HKqorwhC2CUFo",
+   "news_headline": "\"염치 잃은 한국 사회\"…교수들이 꼽은 올해의 사자성어 ‘무치지치’",
+   "news_url": "https://news.jtbc.co.kr/article/NB12331668",
+   "published": "Sun, 6 Dec 2026 19:30:00 -0800"
+  },
+  {
+   "keyword": "박진영",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSu-CPQPQwo7SF4uhZqfpYTcFIpl5x4veqeWXc3F9nmSrusTobNMdt8IbgTkoM",
+   "news_headline": "박진영, 취약계층 환아에 10억원 쾌척…5년간 누적 50억원",
+   "news_url": "https://www.yna.co.kr/view/AKR20261207047400005",
+   "published": "Sun, 6 Dec 2026 19:30:00 -0800"
+  },
+  {
+   "keyword": "송혜교",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSENWODX7WZykwTeWamDVsE6fTb4gv5975jO-j4R_2mz76n3g19ztMGk6JZxwU",
+   "news_headline": "송혜교 뒤에서 훑던 여배우 누구?…2000만원대 주얼리도 '눈길'",
+   "news_url": "https://economist.co.kr/article/view/ecn202612070007",
+   "published": "Sun, 6 Dec 2026 19:20:00 -0800"
+  }
+ ],
+ "youtube_trending": [
+  {
+   "id": "E3ViD1fczzg",
+   "title": "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈",
+   "channel": "유거미TV",
+   "views": 4456,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/E3ViD1fczzg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=E3ViD1fczzg"
+  },
+  {
+   "id": "zq8Mqbr53d4",
+   "title": "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
+   "channel": "옥돌이okdol",
+   "views": 1383,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/zq8Mqbr53d4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zq8Mqbr53d4"
+  },
+  {
+   "id": "E_H5SyBlq4Y",
+   "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
+   "channel": "다정한별자리",
+   "views": 753,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/E_H5SyBlq4Y/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=E_H5SyBlq4Y"
+  },
+  {
+   "id": "c1eqrwtL-LU",
+   "title": "꼬마인형 - 하리 (최진희)#장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
+   "channel": "장민 음악",
+   "views": 423,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/c1eqrwtL-LU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=c1eqrwtL-LU"
+  },
+  {
+   "id": "aqsjsoCNtXU",
+   "title": "둥지 - 장민 (남진) #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #장민음악 #효사랑",
+   "channel": "장민 음악",
+   "views": 220,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/aqsjsoCNtXU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=aqsjsoCNtXU"
+  },
+  {
+   "id": "eTE6Ntpce-o",
+   "title": "추억의 소야곡 - 민주 (남인수) #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #장민음악 #효사랑",
+   "channel": "장민 음악",
+   "views": 70,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/eTE6Ntpce-o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=eTE6Ntpce-o"
+  },
+  {
+   "id": "p0tiJrXigfg",
+   "title": "NO ASTEROIDS 인기 급상승 스팀게임 플레이 / 도태오",
+   "channel": "도태오",
+   "views": 59,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/p0tiJrXigfg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=p0tiJrXigfg"
+  },
+  {
+   "id": "PCwhvQQt0Og",
+   "title": "증권 노트북 요즘 인기 급상승 대세 템",
+   "channel": "지금최저가",
+   "views": 7,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/PCwhvQQt0Og/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=PCwhvQQt0Og"
+  },
+  {
+   "id": "qZIGog7cRkY",
+   "title": "리그오브레전드 pc 요즘 인기 급상승 중인 꿀템",
+   "channel": "와우최저가",
+   "views": 3,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/qZIGog7cRkY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=qZIGog7cRkY"
+  },
+  {
+   "id": "ZLrrHGfO5oA",
+   "title": "RTX 4060 게이밍 pc 요즘 인기 급상승 중인 꿀템",
+   "channel": "지금최저가",
+   "views": 14,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/ZLrrHGfO5oA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ZLrrHGfO5oA"
+  },
+  {
+   "id": "N9eiD9tnARU",
+   "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
+   "channel": "장민 음악",
+   "views": 30,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/N9eiD9tnARU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=N9eiD9tnARU"
+  },
+  {
+   "id": "mpfeOrQCH_M",
+   "title": "Best Value Laptops: Trending Must-Haves Right Now",
+   "channel": "와우최저가",
+   "views": 5,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/mpfeOrQCH_M/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=mpfeOrQCH_M"
+  },
+  {
+   "id": "nxOm7F_2rLk",
+   "title": "How to Find Trending Music on YouTube",
+   "channel": "Theo Tuto",
+   "views": 1,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/nxOm7F_2rLk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=nxOm7F_2rLk"
+  },
+  {
+   "id": "Go5DwycKkaE",
+   "title": "생방송 중 선 넘은 발언? 인기 진행자 태도 논란 전말 진행자",
+   "channel": "SpectaGlobeTV2",
+   "views": 2,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/Go5DwycKkaE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Go5DwycKkaE"
+  },
+  {
+   "id": "JEY8BtbAvlE",
+   "title": "게이밍 pc 추천 요즘 인기 급상승 중인 꿀템",
+   "channel": "오늘 최저가",
+   "views": 2,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/JEY8BtbAvlE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=JEY8BtbAvlE"
+  }
+ ],
+ "community": {
+  "theqoo": [
+   {
+    "source": "theqoo",
+    "title": "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
+    "url": "https://theqoo.net/hot/4277558180"
+   },
+   {
+    "source": "theqoo",
+    "title": "[🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)",
+    "url": "https://theqoo.net/hot/3176100535"
+   },
+   {
+    "source": "theqoo",
+    "title": "공지가 길다면 한번씩 눌러서 읽어주시면 됩니다.",
+    "url": "https://theqoo.net/hot/2984500576"
+   },
+   {
+    "source": "theqoo",
+    "title": "◤더쿠 이용 규칙◢ [260812 기사뉴스 저작권법 침해 강력 제재]",
+    "url": "https://theqoo.net/hot/1383792790"
+   },
+   {
+    "source": "theqoo",
+    "title": "결혼한지 세 달 됐는데 관리사무소에서 연락올 정도로 싸웠어",
+    "url": "https://theqoo.net/hot/4430141709"
+   },
+   {
+    "source": "theqoo",
+    "title": "나이들수록 생리주기가 짧아지는 이유",
+    "url": "https://theqoo.net/hot/4430090759"
+   },
+   {
+    "source": "theqoo",
+    "title": "배우 변우민, 강기영 여자친구 의혹",
+    "url": "https://theqoo.net/hot/4430087285"
+   },
+   {
+    "source": "theqoo",
+    "title": "스레드 난리난 네일샵 사건...threads",
+    "url": "https://theqoo.net/hot/4430080727"
+   },
+   {
+    "source": "theqoo",
+    "title": "[IS 청담] 삼성팬 향한 구자욱의 진심...\"마음이 풀릴 수 있다면, 비난·조롱 받아야\"",
+    "url": "https://theqoo.net/hot/4430079147"
+   },
+   {
+    "source": "theqoo",
+    "title": "평균콜 1분30초 통화가 ai비서랑 전화하면 최대 6분까지 늘어난 콜센터",
+    "url": "https://theqoo.net/hot/4430074238"
+   },
+   {
+    "source": "theqoo",
+    "title": "확실히 한국에서는 진매가 진순이 보다 많이 팔리네",
+    "url": "https://theqoo.net/hot/4430063257"
+   },
+   {
+    "source": "theqoo",
+    "title": "레딧러들이 생각한 아시아 여행지 티어표",
+    "url": "https://theqoo.net/hot/4430061662"
+   },
+   {
+    "source": "theqoo",
+    "title": "한번 시작하면 끝도 없이 먹게된다는 초콜릿으로 알려진",
+    "url": "https://theqoo.net/hot/4430054058"
+   },
+   {
+    "source": "theqoo",
+    "title": "융통성 없다고 스레드 난리난 맥도날드 직원",
+    "url": "https://theqoo.net/hot/4430048084"
+   },
+   {
+    "source": "theqoo",
+    "title": "실시간 공개되어 난리난 뉴욕 흑인-아시안 폭력 사건(오늘자 다른 뉴스)",
+    "url": "https://theqoo.net/hot/4429996035"
+   }
+  ],
+  "clien": [
+   {
+    "source": "clien",
+    "title": "혹시 한준호 이 사람 진짜 정신병 있나요?",
+    "url": "https://www.clien.net/service/board/rule/10707403"
+   },
+   {
+    "source": "clien",
+    "title": "뉴이재명들 논리중에 제일 한숨나오는 반박논리.. 조국. 유시민, 문통.",
+    "url": "https://www.clien.net/service/board/park/19303488"
+   },
+   {
+    "source": "clien",
+    "title": "한준호 거짓말 들통이 아주 심각하군요",
+    "url": "https://www.clien.net/service/board/park/19303457"
+   },
+   {
+    "source": "clien",
+    "title": "한준호가 걸어온 인생",
+    "url": "https://www.clien.net/service/board/park/19303472"
+   },
+   {
+    "source": "clien",
+    "title": "이재명 김민석 두 분이 민주당을 지옥으로 끌고 들어가네요.",
+    "url": "https://www.clien.net/service/board/park/19303505"
+   },
+   {
+    "source": "clien",
+    "title": "한준호에 따끔하게 일침하는 이재명 대통령",
+    "url": "https://www.clien.net/service/board/park/19303654"
+   },
+   {
+    "source": "clien",
+    "title": "들어온지 일주일된 신입이 할 얘기가 있다길래",
+    "url": "https://www.clien.net/service/board/park/19303624"
+   },
+   {
+    "source": "clien",
+    "title": "한준호가 학벌주의 피해자인가 본데요..?",
+    "url": "https://www.clien.net/service/board/park/19303601"
+   },
+   {
+    "source": "clien",
+    "title": "우리나라 세금의 큰문제는 하위 80%는 전세계 최저급 세금을 내면서 모른다는거",
+    "url": "https://www.clien.net/service/board/park/19303572"
+   },
+   {
+    "source": "clien",
+    "title": "서울사람 입장에서는 지지율 35%도 높게 느껴집니다.",
+    "url": "https://www.clien.net/service/board/park/19303520"
+   },
+   {
+    "source": "clien",
+    "title": "이재명은 윤석열보다 훨씬 위험한 사람입니다",
+    "url": "https://www.clien.net/service/board/park/19303470"
+   },
+   {
+    "source": "clien",
+    "title": "요즘 민주당 행태는 한마디로 설명가능합니다",
+    "url": "https://www.clien.net/service/board/park/19303652"
+   },
+   {
+    "source": "clien",
+    "title": "연세대 신촌캠 출신입니다. 한준호는 부끄럽고 윤종신은 자랑스럽습니다.",
+    "url": "https://www.clien.net/service/board/park/19303549"
+   },
+   {
+    "source": "clien",
+    "title": "겁나 오래된 차입니다.",
+    "url": "https://www.clien.net/service/board/cm_car/19303659"
+   },
+   {
+    "source": "clien",
+    "title": "한세탁으로 국정지지율 2자 돌파할듯",
+    "url": "https://www.clien.net/service/board/park/19303582"
+   }
+  ],
+  "nate": [
+   {
+    "source": "nate",
+    "title": "[단독] 한준호 '조종사 시험 합격→실패'…말 바꾸기 논란",
+    "url": "https://news.nate.com/view/20261207n10368?mid=n1006"
+   },
+   {
+    "source": "nate",
+    "title": "환자 몸에 '락스' 섞어 주사…\"가해자, 옆에서 반응 지켜봤다\"",
+    "url": "https://news.nate.com/view/20261207n02283?mid=n1006"
+   },
+   {
+    "source": "nate",
+    "title": "[단독] 스쿨존 강화하자던 강유정, 스쿨존 8차례 위반",
+    "url": "https://news.nate.com/view/20261207n01323?mid=n1006"
+   },
+   {
+    "source": "nate",
+    "title": "아유미 맞아? '고속 노화' 근황에 \"늙었다\" 댓글 쏟아졌다…\"리즈 찾고...",
+    "url": "https://news.nate.com/view/20261207n16197?mid=n1008"
+   },
+   {
+    "source": "nate",
+    "title": "한준호 \"학벌로 사람 평가하는 사회서 저도 자유롭지 못했다\"",
+    "url": "https://news.nate.com/view/20261207n09203?mid=n1006"
+   }
+  ]
+ },
+ "naver_datalab": [],
+ "autocomplete": [
+  {
+   "seed": "서장훈",
+   "suggestions": [
+    "서장훈 와이프",
+    "서장훈의 이웃집 백만장자 시즌2",
+    "서장훈 나무위키",
+    "서장훈 백만장자",
+    "서장훈 재산"
+   ]
+  },
+  {
+   "seed": "박용택",
+   "suggestions": [
+    "박용택 나무위키",
+    "박용택 fa",
+    "야구선수 박용택",
+    "박용택 와이프",
+    "이대호 박용택"
+   ]
+  },
+  {
+   "seed": "유방암",
+   "suggestions": [
+    "유방암생존율",
+    "유방암의증상",
+    "유방암4기",
+    "유방암발생원인",
+    "여성유방암"
+   ]
+  },
+  {
+   "seed": "이더리움",
+   "suggestions": [
+    "이더리움 시세",
+    "이더리움 전망",
+    "이더리움 클래식",
+    "이더리움 2배 etf",
+    "이더리움네임서비스"
+   ]
+  },
+  {
+   "seed": "윤석열",
+   "suggestions": [
+    "윤석열 무죄",
+    "윤석열 계엄",
+    "윤석열 재판",
+    "윤석열 선고",
+    "윤석열석방"
+   ]
+  }
+ ],
+ "emerging_memes": [
+  {
+   "term": "서장훈",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  }
+ ],
+ "insights": {
+  "engine": "llama-cli",
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "elapsed_s": 44.1,
+  "headline": "서장훈의 재산이 28억에서 450억으로 급등한 사례",
+  "key_issues": [
+   "서장훈의 재산 급증",
+   "유방암 관련 연구",
+   "윤석열 판결",
+   "주식피해지원금 관련",
+   "송혜교의 인기 급상승"
+  ],
+  "meme_signals": [
+   "서장훈의 재산 급증",
+   "유방암 관련 연구",
+   "윤석열 판결",
+   "주식피해지원금 관련",
+   "송혜교의 인기 급상승"
+  ],
+  "video_community": [
+   "유방암 관련 연구",
+   "윤석열 판결",
+   "주식피해지원금 관련",
+   "송혜교의 인기 급상승"
+  ],
+  "shopping_search": [
+   "서장훈의 재산 급증",
+   "유방암 관련 연구",
+   "윤석열 판결",
+   "주식피해지원금 관련",
+   "송혜교의 인기 급상승"
+  ],
+  "cross_keywords": [
+   "서장훈의 재산 급증",
+   "유방암 관련 연구",
+   "윤석열 판결",
+   "주식피해지원금 관련",
+   "송혜교의 인기 급상승"
+  ]
+ }
+}
