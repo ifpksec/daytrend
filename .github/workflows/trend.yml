@@ -19,15 +19,15 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     concurrency:
       group: daytrend-run
       cancel-in-progress: false
     env:
       GH_TOKEN: ${{ github.token }}
       LLAMA_TAG: b12803
-      MODEL_REPO: Qwen/Qwen2.5-3B-Instruct-GGUF
-      MODEL_FILE: qwen2.5-3b-instruct-q4_k_m.gguf
+      MODEL_REPO: bartowski/Qwen2.5-7B-Instruct-GGUF
+      MODEL_FILE: Qwen2.5-7B-Instruct-Q4_K_M.gguf
     steps:
       - uses: actions/checkout@v4
         with:
