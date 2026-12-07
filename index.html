@@ -330,7 +330,7 @@ function normalizeItems(d) {
     key: 'bz:' + x.term,
     channel: 'MZ 유행어 · 밈',
     title: x.term,
-    meta: x.source_title || '실시간 MZ 유행어',
+    meta: x.context || x.source_title || '실시간 MZ 유행어',
     image: '',
     url: x.url || ('https://search.naver.com/search.naver?query=' + encodeURIComponent(x.term + ' 뜻')),
   }));
