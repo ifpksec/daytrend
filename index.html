@@ -139,6 +139,20 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .site-foot{border-top:1px solid var(--line);padding:24px 0 44px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
 .top-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:12px;color:var(--fg);cursor:pointer}
 .top-btn:hover{border-color:var(--fg)}
+.arch-bar{display:flex;flex-direction:column;gap:14px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.arch-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.arch-days{display:flex;flex-wrap:wrap;gap:8px}
+.day-btn{padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:12.5px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.day-btn:hover{border-color:var(--fg)}
+.day-btn.on{border-color:var(--acc);background:var(--soft);color:var(--acc);font-weight:700}
+.arch-editions{display:flex;flex-direction:column;gap:8px}
+.arch-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:border-color .15s}
+.arch-row:hover{border-color:var(--fg)}
+.arch-row.on{border-color:var(--acc);background:var(--soft)}
+.arch-pg{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pg-btn{height:30px;padding:0 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:12px;cursor:pointer}
+.pg-btn:disabled{opacity:.4;cursor:not-allowed}
+.pg-btn.on{border-color:var(--fg);font-weight:700}
 </style>
 </head>
 <body>
@@ -178,6 +192,10 @@ const pinCountEl = document.getElementById('pinCount');
 
 let CURRENT = null;
 let PIN_ONLY = false;
+let ALL_RUNS = [];
+let ARCH_DAY = '';
+let ARCH_PAGE = 1;
+const DAYS_PER_PAGE = 7;
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -739,6 +757,93 @@ function renderMagazine() {
     mSec.appendChild(sw);
     app.appendChild(mSec);
   }
+
+  if (ALL_RUNS.length) {
+    const dayMap = new Map();
+    ALL_RUNS.forEach(r => {
+      const dt = r.date || (r.run_id ? `${r.run_id.slice(0,4)}-${r.run_id.slice(4,6)}-${r.run_id.slice(6,8)}` : '');
+      if (!dt) return;
+      if (!dayMap.has(dt)) dayMap.set(dt, []);
+      dayMap.get(dt).push(r);
+    });
+    const days = Array.from(dayMap.keys()).sort((a, b) => b.localeCompare(a));
+    if (!ARCH_DAY || !dayMap.has(ARCH_DAY)) {
+      const curDate = String(d.collected_iso || '').slice(0, 10);
+      ARCH_DAY = dayMap.has(curDate) ? curDate : (days[0] || '');
+    }
+    const totalPages = Math.max(1, Math.ceil(days.length / DAYS_PER_PAGE));
+    if (ARCH_PAGE > totalPages) ARCH_PAGE = totalPages;
+    if (ARCH_PAGE < 1) ARCH_PAGE = 1;
+    const pageDays = days.slice((ARCH_PAGE - 1) * DAYS_PER_PAGE, ARCH_PAGE * DAYS_PER_PAGE);
+
+    const aSec = el('section');
+    const aHd = el('div', 'sec-hd');
+    aHd.appendChild(el('h2', null, 'ARCHIVE · 일별 누적 리포트'));
+    aHd.appendChild(el('span', 'sec-sub', `누적 ${days.length}일 · 총 ${ALL_RUNS.length}회 발행`));
+    aSec.appendChild(aHd);
+
+    const box = el('div', 'arch-bar');
+    const top = el('div', 'arch-top');
+    const dayWrap = el('div', 'arch-days');
+    pageDays.forEach(dt => {
+      const cnt = dayMap.get(dt).length;
+      const b = el('button', 'day-btn' + (dt === ARCH_DAY ? ' on' : ''), `${dt} (${cnt})`);
+      b.onclick = () => {
+        ARCH_DAY = dt;
+        const first = dayMap.get(dt)[0];
+        if (first && first.path !== runSelect.value) {
+          runSelect.value = first.path;
+          loadPath(first.path);
+        } else {
+          renderMagazine();
+        }
+      };
+      dayWrap.appendChild(b);
+    });
+    top.appendChild(dayWrap);
+
+    const pg = el('div', 'arch-pg');
+    const prev = el('button', 'pg-btn', '◀ 이전');
+    prev.disabled = ARCH_PAGE <= 1;
+    prev.onclick = () => { ARCH_PAGE--; renderMagazine(); };
+    pg.appendChild(prev);
+    for (let p = 1; p <= totalPages; p++) {
+      if (totalPages > 7 && Math.abs(p - ARCH_PAGE) > 2 && p !== 1 && p !== totalPages) continue;
+      const pb = el('button', 'pg-btn' + (p === ARCH_PAGE ? ' on' : ''), String(p));
+      pb.onclick = () => { ARCH_PAGE = p; renderMagazine(); };
+      pg.appendChild(pb);
+    }
+    const next = el('button', 'pg-btn', '다음 ▶');
+    next.disabled = ARCH_PAGE >= totalPages;
+    next.onclick = () => { ARCH_PAGE++; renderMagazine(); };
+    pg.appendChild(next);
+    top.appendChild(pg);
+    box.appendChild(top);
+
+    const dayRuns = dayMap.get(ARCH_DAY) || [];
+    if (dayRuns.length) {
+      const edWrap = el('div', 'arch-editions');
+      dayRuns.forEach(r => {
+        const isCur = r.run_id === d.run_id;
+        const row = el('div', 'arch-row' + (isCur ? ' on' : ''));
+        row.onclick = () => {
+          runSelect.value = r.path;
+          location.hash = '';
+          loadPath(r.path);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+        const left = el('div');
+        left.appendChild(el('div', 'ed-t', r.headline || r.collected_at || r.run_id));
+        if (r.deck) left.appendChild(el('div', 'ed-m', r.deck));
+        row.appendChild(left);
+        row.appendChild(el('span', 'sec-sub', r.collected_at || r.run_id));
+        edWrap.appendChild(row);
+      });
+      box.appendChild(edWrap);
+    }
+    aSec.appendChild(box);
+    app.appendChild(aSec);
+  }
 }
 
 function render() {
@@ -771,6 +876,7 @@ async function boot() {
     const idx = await (await fetch('data/index.json?t=' + Date.now())).json();
     const badRx = /(15~32|50~95|매거진\s*제목|리드\s*요약|문장\s*\d|키워드\s*\d)/;
     const runs = (idx.runs || []).filter(r => !badRx.test(r.headline || ''));
+    ALL_RUNS = runs;
     runSelect.innerHTML = '';
     runs.forEach(r => {
       const opt = el('option', null, r.collected_at || r.run_id);
