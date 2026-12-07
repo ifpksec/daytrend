@@ -122,8 +122,10 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .reader-head{border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;flex-direction:column;gap:10px}
 .reader-title{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);line-height:1.3;margin:0}
 .reader-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.reader-media{width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111}
-.reader-media iframe,.reader-media img{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.reader-media{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111}
+.reader-media iframe,.reader-media img{position:relative;z-index:1;width:100%;height:100%;border:0;display:block;object-fit:cover}
+.reader-media .media-bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.media-note{font-size:12px;color:var(--mut);margin-top:-12px}
 .reader-acts{display:flex;gap:10px;flex-wrap:wrap}
 .cta-btn{padding:9px 16px;border-radius:999px;background:var(--fg);color:var(--bg);font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
 .ghost-btn{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;display:inline-flex;align-items:center;gap:6px}
@@ -371,6 +373,11 @@ function renderDetail(key) {
   const vid = item.vid || ytIdOf(item.url);
   if (vid) {
     const em = el('div', 'reader-media');
+    if (item.image) {
+      const bg = document.createElement('img');
+      bg.className = 'media-bg'; bg.src = item.image; bg.alt = item.title;
+      em.appendChild(bg);
+    }
     const ifr = document.createElement('iframe');
     ifr.src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
     ifr.title = item.title || 'YouTube 영상';
@@ -379,6 +386,7 @@ function renderDetail(key) {
     ifr.allowFullscreen = true;
     em.appendChild(ifr);
     reader.appendChild(em);
+    reader.appendChild(el('div', 'media-note', '영상이 바로 재생되지 않으면 아래 원문 보기에서 시청할 수 있습니다.'));
   } else if (item.image) {
     const em = el('div', 'reader-media');
     const im = document.createElement('img');
@@ -404,8 +412,10 @@ function renderDetail(key) {
   let matches = words.length ? all.filter(x => x.key !== item.key && words.some(w => x.title.includes(w))).slice(0, 8) : [];
   let relTitle = '연관 스토리';
   if (!matches.length) {
-    relTitle = '함께 보는 실시간 트렌드';
-    matches = all.filter(x => x.key !== item.key && (x.key.startsWith('sb:') || x.key.startsWith('x:') || x.key.startsWith('vv:'))).slice(0, 6);
+    const prefix = item.key.split(':')[0] + ':';
+    const sameSrc = all.filter(x => x.key !== item.key && x.key.startsWith(prefix));
+    relTitle = sameSrc.length ? '함께 보는 같은 채널 트렌드' : '함께 보는 실시간 트렌드';
+    matches = (sameSrc.length ? sameSrc : all.filter(x => x.key !== item.key && (x.key.startsWith('sb:') || x.key.startsWith('x:') || x.key.startsWith('vv:')))).slice(0, 6);
   }
   if (matches.length) {
     const rel = el('section');
@@ -597,7 +607,7 @@ function renderMagazine() {
     vHd.appendChild(el('span', 'sec-sub', '추천템 · 내돈내산 · 하울'));
     vSec.appendChild(vHd);
     const vg = el('div', 'vgrid');
-    gridVideos.slice(0, 12).forEach(it => {
+    gridVideos.slice(0, 8).forEach(it => {
       const vc = el('article', 'vcard');
       const vt = el('div', 'vthumb');
       if (it.image) {
