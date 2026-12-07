@@ -1,0 +1,914 @@
+{
+ "run_id": "20261207-2051",
+ "collected_at": "2026-12-07 20:51 KST",
+ "collected_iso": "2026-12-07T20:51:07.516138+09:00",
+ "sources_status": {
+  "google_trends": {
+   "ok": true,
+   "count": 9
+  },
+  "shopping_best": {
+   "ok": true,
+   "count": 16
+  },
+  "viral_videos": {
+   "ok": true,
+   "count": 9
+  },
+  "youtube_trending": {
+   "ok": true,
+   "count": 12
+  },
+  "youtube_shorts": {
+   "ok": true,
+   "count": 10
+  },
+  "x_trends": {
+   "ok": true,
+   "count": 20
+  },
+  "theqoo": {
+   "ok": true,
+   "count": 15
+  },
+  "mz_buzz_videos": {
+   "ok": true,
+   "count": 5
+  },
+  "mz_buzzwords": {
+   "ok": true,
+   "count": 9
+  },
+  "naver_datalab": {
+   "ok": true,
+   "count": 0
+  },
+  "naver_autocomplete": {
+   "ok": true,
+   "count": 7
+  }
+ },
+ "errors": {
+  "shopping_best": "HTTPSConnectionPool(host='www.11st.co.kr', port=443): Read timed out. (read timeout=15)"
+ },
+ "shopping_best": [
+  {
+   "title": "올리브영 추천템 내돈내산",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%EB%82%B4%EB%8F%88%EB%82%B4%EC%82%B0"
+  },
+  {
+   "title": "올리브영 추천템 10대",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EC%B6%94%EC%B2%9C%ED%85%9C%2010%EB%8C%80"
+  },
+  {
+   "title": "올리브영 추천템 30대 여자",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EC%B6%94%EC%B2%9C%ED%85%9C%2030%EB%8C%80%20%EC%97%AC%EC%9E%90"
+  },
+  {
+   "title": "올리브영 추천템 화장품",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%ED%99%94%EC%9E%A5%ED%92%88"
+  },
+  {
+   "title": "다이소 신상 스티커",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EC%8B%A0%EC%83%81%20%EC%8A%A4%ED%8B%B0%EC%BB%A4"
+  },
+  {
+   "title": "다이소 신상 화장품",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EC%8B%A0%EC%83%81%20%ED%99%94%EC%9E%A5%ED%92%88"
+  },
+  {
+   "title": "다이소 신상 문구",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EC%8B%A0%EC%83%81%20%EB%AC%B8%EA%B5%AC"
+  },
+  {
+   "title": "다이소 신상 가방",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EC%8B%A0%EC%83%81%20%EA%B0%80%EB%B0%A9"
+  },
+  {
+   "title": "다이소 신상 파우치",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EC%8B%A0%EC%83%81%20%ED%8C%8C%EC%9A%B0%EC%B9%98"
+  },
+  {
+   "title": "쿠팡 추천템 식품",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%ED%8C%A1%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%EC%8B%9D%ED%92%88"
+  },
+  {
+   "title": "쿠팡 추천템 간식",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%ED%8C%A1%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%EA%B0%84%EC%8B%9D"
+  },
+  {
+   "title": "쿠팡 추천템 다이어트",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%ED%8C%A1%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8"
+  },
+  {
+   "title": "쿠팡 추천템 화장품",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%ED%8C%A1%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%ED%99%94%EC%9E%A5%ED%92%88"
+  },
+  {
+   "title": "쿠팡 추천템 음식",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EC%BF%A0%ED%8C%A1%20%EC%B6%94%EC%B2%9C%ED%85%9C%20%EC%9D%8C%EC%8B%9D"
+  },
+  {
+   "title": "무신사 인기 브랜드",
+   "price": "연관 급상승",
+   "url": "https://search.shopping.naver.com/search/all?query=%EB%AC%B4%EC%8B%A0%EC%82%AC%20%EC%9D%B8%EA%B8%B0%20%EB%B8%8C%EB%9E%9C%EB%93%9C"
+  },
+  {
+   "title": "30만 뷰티 유튜버는 올영세일 때 뭐 살까..?🛒 올영 고인물의 찐 장바구니 털이🙋🏻‍♀️",
+   "price": "영상 대란템",
+   "url": "https://www.youtube.com/watch?v=J1klbqNf_xI"
+  }
+ ],
+ "viral_videos": [
+  {
+   "id": "J1klbqNf_xI",
+   "query": "올리브영 추천템 내돈내산",
+   "title": "30만 뷰티 유튜버는 올영세일 때 뭐 살까..?🛒 올영 고인물의 찐 장바구니 털이🙋🏻‍♀️",
+   "channel": "오션 OCEAN",
+   "views": 90749,
+   "thumb": "https://i.ytimg.com/vi/J1klbqNf_xI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=J1klbqNf_xI"
+  },
+  {
+   "id": "iwEaNgFglsc",
+   "query": "올리브영 추천템 내돈내산",
+   "title": "올영세일 쇼핑 전에 보세요 🛒 진짜 잘 쓰는 내돈내산 올리브영 추천템 14가지 (메이크업·헤어·생활템)",
+   "channel": "Minjeong Park",
+   "views": 37616,
+   "thumb": "https://i.ytimg.com/vi/iwEaNgFglsc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=iwEaNgFglsc"
+  },
+  {
+   "id": "NnfYolNjq7o",
+   "query": "올리브영 추천템 내돈내산",
+   "title": "이래야 돈 쓰지;;💵 화장품이 넘쳐나도 #내돈내산 하는 올영템📍ㅣ2026 올리브영 베스트ㅣ초보자용, 쌩얼치트키 등",
+   "channel": "하이예나 Hiyena",
+   "views": 15088,
+   "thumb": "https://i.ytimg.com/vi/NnfYolNjq7o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=NnfYolNjq7o"
+  },
+  {
+   "id": "84V2cldFBYQ",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "다이소 신상 살림템 25가지, 백화점·올리브영 대체템부터 구매 실수 주의까지 품절 전 확인",
+   "channel": "쿠폰 오딧세이",
+   "views": 2996,
+   "thumb": "https://i.ytimg.com/vi/84V2cldFBYQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=84V2cldFBYQ"
+  },
+  {
+   "id": "YOpKy-enSmo",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "내돈내산🔥다이소에서 싹 쓸어간 품절템🔥신상들만 제대로 모았습니다 | EP224",
+   "channel": "오늘도 찬스 Everyday Chan's",
+   "views": 24171,
+   "thumb": "https://i.ytimg.com/vi/YOpKy-enSmo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=YOpKy-enSmo"
+  },
+  {
+   "id": "MX0GkyHqlzU",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "최근 가장 핫한 난리난 다이소 꿀템 10가지 | 다이소추천템 | 다이소꿀템 | 다이소신상",
+   "channel": "담고사고",
+   "views": 11862,
+   "thumb": "https://i.ytimg.com/vi/MX0GkyHqlzU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=MX0GkyHqlzU"
+  },
+  {
+   "id": "FNF1JDrfy2c",
+   "query": "무신사 패션 하울 20대",
+   "title": "20가지 하울 🎁 블프 세일 막차 가보자긔 🛒💨 (무신사•지그재그•에이블리)",
+   "channel": "딘히 Dinhee",
+   "views": 5925,
+   "thumb": "https://i.ytimg.com/vi/FNF1JDrfy2c/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=FNF1JDrfy2c"
+  },
+  {
+   "id": "GZnYjC4SzU4",
+   "query": "무신사 패션 하울 20대",
+   "title": "이달의 소비템 🛍️ | 옷 좋아하는 20대 직장인의 내돈내산 100만원 겨울 쇼핑 하울 💸",
+   "channel": "HAPpYEONG 해피영",
+   "views": 5334,
+   "thumb": "https://i.ytimg.com/vi/GZnYjC4SzU4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=GZnYjC4SzU4"
+  },
+  {
+   "id": "X_P6VfQC6ME",
+   "query": "무신사 패션 하울 20대",
+   "title": "163cm 62kg 현실핏의 11월 월간결산 모음zip.📁(윤광 피부표현 꿀조합, 덜 부해보이는 퍼자켓, 겨울 카프리팬츠, 맨날 입을 수 있는 바지들!)",
+   "channel": "위헤원 hyewonWee",
+   "views": 12101,
+   "thumb": "https://i.ytimg.com/vi/X_P6VfQC6ME/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=X_P6VfQC6ME"
+  }
+ ],
+ "google_trends": [
+  {
+   "keyword": "스포츠동아",
+   "traffic": "100+",
+   "image": "",
+   "news_headline": "",
+   "news_url": "",
+   "published": "Mon, 7 Dec 2026 02:30:00 -0800"
+  },
+  {
+   "keyword": "이삭토스트",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQymUlcB5W3GswEMH90rINlzkrHM_agOrFFGF5nM7Dj-5Fh0tRNg63XlYpdXD4",
+   "news_headline": "토스트 굽는 영상 하나로 1,600만 뷰...이삭토스트 통 큰 보상 [자막뉴스]",
+   "news_url": "https://www.ytn.co.kr/_ln/0134_202612071550346383",
+   "published": "Mon, 7 Dec 2026 02:10:00 -0800"
+  },
+  {
+   "keyword": "남도형",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeC5_Q2jjGD8-tErOZIlBfMxYpG9YST19tAdUA2tDaTuS1nWHCX8LvYdTAucE",
+   "news_headline": "'와일드우드', 김서영·남도형·여민정 더빙 참여…내년 1월 개봉",
+   "news_url": "https://www.newspim.com/news/view/20261207000778",
+   "published": "Mon, 7 Dec 2026 02:10:00 -0800"
+  },
+  {
+   "keyword": "창원 lg 대 서울 sk",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr_qsR-s5oOheOEUk6HKFLQ2WTOL4x6YIwzd6N0rz8CQOF19FlrXFNlMYW1H8",
+   "news_headline": "[사진] 조상현 감독, 치열하게",
+   "news_url": "https://www.chosun.com/sports/sports_photo/2026/12/07/GI2WCNRRMI2TKMLEMVTDSYJYGE/",
+   "published": "Mon, 7 Dec 2026 01:50:00 -0800"
+  },
+  {
+   "keyword": "asml",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRATQSTXcAjrqACXuLlrP5M7ac5Awayug9rcaCAVb5VI5fP5GLrTF-hdJ2Ue1M",
+   "news_headline": "Een stuk minder gedwongen ontslagen bij ASML: niet 1400 maar 441",
+   "news_url": "https://nos.nl/artikel/2642155-een-stuk-minder-gedwongen-ontslagen-bij-asml-niet-1400-maar-441",
+   "published": "Mon, 7 Dec 2026 01:50:00 -0800"
+  },
+  {
+   "keyword": "아무르표범",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmD0gUdVAFmBS1jAlPQsB2FRe_ERqtNzpwEMzsBdJYDZ6swr1UnbwkNkicPRM",
+   "news_headline": "‘한국표범’ 내려온다…사라진 지 50년 만에 영국서 귀환",
+   "news_url": "https://www.hani.co.kr/arti/animalpeople/human_animal/1290837.html",
+   "published": "Mon, 7 Dec 2026 01:50:00 -0800"
+  },
+  {
+   "keyword": "토르",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXCHJ8xTwRwrhPOujTBhCru_7usxkMDVFIzLIv2nr6zlqWo-RPGJnTeQfFyQQ",
+   "news_headline": "토르·원조 캡틴 내한...'어벤져스' 7년 만의 귀환",
+   "news_url": "https://www.ytn.co.kr/_cs/_ln_0106_202612071717223884_005.html",
+   "published": "Mon, 7 Dec 2026 01:40:00 -0800"
+  },
+  {
+   "keyword": "고등학생",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTKYw2SIS1KbcR1Zci_z2JHp_IZyzlEo8NKqlEMuoJHZw-Nnwlha6el3xL6q8",
+   "news_headline": "K뷰티 열풍에…뷰티 디자이너, 의사 제치고 중고생 희망직업 3위",
+   "news_url": "https://www.donga.com/news/Society/article/all/20261207/135156284/1",
+   "published": "Mon, 7 Dec 2026 01:30:00 -0800"
+  },
+  {
+   "keyword": "유조선",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRyhGYWtQZ3DKxldyvcmIwT2xKhZAQMXUugRrFrS13k20kAfnOb8YjypOBWl4",
+   "news_headline": "美중부사령부 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
+   "news_url": "https://imnews.imbc.com/news/2026/world/article/6871377_36925.html",
+   "published": "Mon, 7 Dec 2026 01:20:00 -0800"
+  }
+ ],
+ "youtube_trending": [
+  {
+   "id": "zq8Mqbr53d4",
+   "title": "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/zq8Mqbr53d4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zq8Mqbr53d4"
+  },
+  {
+   "id": "E_H5SyBlq4Y",
+   "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/E_H5SyBlq4Y/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=E_H5SyBlq4Y"
+  },
+  {
+   "id": "c1eqrwtL-LU",
+   "title": "꼬마인형 - 하리 (최진희)#장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/c1eqrwtL-LU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=c1eqrwtL-LU"
+  },
+  {
+   "id": "aqsjsoCNtXU",
+   "title": "둥지 - 장민 (남진) #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #장민음악 #효사랑",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/aqsjsoCNtXU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=aqsjsoCNtXU"
+  },
+  {
+   "id": "eTE6Ntpce-o",
+   "title": "추억의 소야곡 - 민주 (남인수) #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #장민음악 #효사랑",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/eTE6Ntpce-o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=eTE6Ntpce-o"
+  },
+  {
+   "id": "N9eiD9tnARU",
+   "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/N9eiD9tnARU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=N9eiD9tnARU"
+  },
+  {
+   "id": "p0tiJrXigfg",
+   "title": "NO ASTEROIDS 인기 급상승 스팀게임 플레이 / 도태오",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/p0tiJrXigfg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=p0tiJrXigfg"
+  },
+  {
+   "id": "PCwhvQQt0Og",
+   "title": "증권 노트북 요즘 인기 급상승 대세 템",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/PCwhvQQt0Og/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=PCwhvQQt0Og"
+  },
+  {
+   "id": "qZIGog7cRkY",
+   "title": "League of Legends PC hot item currently skyrocketing in popularity",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/qZIGog7cRkY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=qZIGog7cRkY"
+  },
+  {
+   "id": "ZLrrHGfO5oA",
+   "title": "RTX 4060 게이밍 pc 요즘 인기 급상승 중인 꿀템",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/ZLrrHGfO5oA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ZLrrHGfO5oA"
+  },
+  {
+   "id": "mpfeOrQCH_M",
+   "title": "Best Value Laptops: Trending Must-Haves Right Now",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/mpfeOrQCH_M/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=mpfeOrQCH_M"
+  },
+  {
+   "id": "nxOm7F_2rLk",
+   "title": "How to Find Trending Music on YouTube",
+   "channel": "",
+   "views": 0,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/nxOm7F_2rLk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=nxOm7F_2rLk"
+  }
+ ],
+ "youtube_shorts": [
+  {
+   "id": "GGuX8KV6SEA",
+   "title": "🌈종이접기 인기 쇼츠 모음집 / Origami Shorts Compilation🌈",
+   "channel": "Jina World 지나쌤",
+   "views": 112164,
+   "thumb": "https://i.ytimg.com/vi/GGuX8KV6SEA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=GGuX8KV6SEA"
+  },
+  {
+   "id": "ftytrByeEnk",
+   "title": "The toilet is clogged!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 1348205,
+   "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
+  },
+  {
+   "id": "vshP7U5GDPk",
+   "title": "#shorts 공룡 아파트 4 | 층간소음 공룡은 누구!? | 공룡동요 | 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 1349584,
+   "thumb": "https://i.ytimg.com/vi/vshP7U5GDPk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vshP7U5GDPk"
+  },
+  {
+   "id": "LCKmS19VF8g",
+   "title": "#shorts 슈퍼방귀가족 미운 내동생 | 방귀쟁이 동생 | 가족동요 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 503255070,
+   "thumb": "https://i.ytimg.com/vi/LCKmS19VF8g/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LCKmS19VF8g"
+  },
+  {
+   "id": "U_doBxy_qw8",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 7953832,
+   "thumb": "https://i.ytimg.com/vi/U_doBxy_qw8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=U_doBxy_qw8"
+  },
+  {
+   "id": "_gYo00lS8Bc",
+   "title": "자본주의 고양이🐱 #니니모 #핑크퐁 #쉿아기고양이",
+   "channel": "핑크퐁 (인기 동요・동화)",
+   "views": 327903222,
+   "thumb": "https://i.ytimg.com/vi/_gYo00lS8Bc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=_gYo00lS8Bc"
+  },
+  {
+   "id": "gVP9w0WaAgo",
+   "title": "리센느 원이, 올해 최고 인기 유튜버 선정 [잇슈 컬처] / KBS 2026.12.03.",
+   "channel": "KBS News",
+   "views": 175321,
+   "thumb": "https://i.ytimg.com/vi/gVP9w0WaAgo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=gVP9w0WaAgo"
+  },
+  {
+   "id": "EFQoLdMkxYw",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 757427,
+   "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
+  },
+  {
+   "id": "UlF9rfdRE8E",
+   "title": "☀️뜨거워 VS 차가워❄️ 온도를 배워요! #Shorts #Cocobi #쇼츠",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 606592,
+   "thumb": "https://i.ytimg.com/vi/UlF9rfdRE8E/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=UlF9rfdRE8E"
+  },
+  {
+   "id": "WBS87xj2VIg",
+   "title": "아기상어 핑크퐁 와플 #shorts",
+   "channel": "핑크퐁! 아기상어 올리",
+   "views": 41830455,
+   "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
+  }
+ ],
+ "x_trends": [
+  {
+   "keyword": "#포토그레이",
+   "url": "https://twitter.com/search?q=%23%ED%8F%AC%ED%86%A0%EA%B7%B8%EB%A0%88%EC%9D%B4"
+  },
+  {
+   "keyword": "벤치마크",
+   "url": "https://twitter.com/search?q=%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC"
+  },
+  {
+   "keyword": "차단할 확률",
+   "url": "https://twitter.com/search?q=%EC%B0%A8%EB%8B%A8%ED%95%A0%20%ED%99%95%EB%A5%A0"
+  },
+  {
+   "keyword": "갸루 재판",
+   "url": "https://twitter.com/search?q=%EA%B0%B8%EB%A3%A8%20%EC%9E%AC%ED%8C%90"
+  },
+  {
+   "keyword": "가요대전",
+   "url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
+  },
+  {
+   "keyword": "#브이티다이소영원해",
+   "url": "https://twitter.com/search?q=%23%EB%B8%8C%EC%9D%B4%ED%8B%B0%EB%8B%A4%EC%9D%B4%EC%86%8C%EC%98%81%EC%9B%90%ED%95%B4"
+  },
+  {
+   "keyword": "갸루 우사기",
+   "url": "https://twitter.com/search?q=%EA%B0%B8%EB%A3%A8%20%EC%9A%B0%EC%82%AC%EA%B8%B0"
+  },
+  {
+   "keyword": "주간인기상",
+   "url": "https://twitter.com/search?q=%EC%A3%BC%EA%B0%84%EC%9D%B8%EA%B8%B0%EC%83%81"
+  },
+  {
+   "keyword": "유우시 버블",
+   "url": "https://twitter.com/search?q=%EC%9C%A0%EC%9A%B0%EC%8B%9C%20%EB%B2%84%EB%B8%94"
+  },
+  {
+   "keyword": "나피디님",
+   "url": "https://twitter.com/search?q=%EB%82%98%ED%94%BC%EB%94%94%EB%8B%98"
+  },
+  {
+   "keyword": "하트키즈룸",
+   "url": "https://twitter.com/search?q=%ED%95%98%ED%8A%B8%ED%82%A4%EC%A6%88%EB%A3%B8"
+  },
+  {
+   "keyword": "갸루 시리즈",
+   "url": "https://twitter.com/search?q=%EA%B0%B8%EB%A3%A8%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
+  },
+  {
+   "keyword": "#그레이그레이프",
+   "url": "https://twitter.com/search?q=%23%EA%B7%B8%EB%A0%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%ED%94%84"
+  },
+  {
+   "keyword": "#Melon",
+   "url": "https://twitter.com/search?q=%23Melon"
+  },
+  {
+   "keyword": "최고품질",
+   "url": "https://twitter.com/search?q=%EC%B5%9C%EA%B3%A0%ED%92%88%EC%A7%88"
+  },
+  {
+   "keyword": "절대 차단",
+   "url": "https://twitter.com/search?q=%EC%A0%88%EB%8C%80%20%EC%B0%A8%EB%8B%A8"
+  },
+  {
+   "keyword": "바로 투표",
+   "url": "https://twitter.com/search?q=%EB%B0%94%EB%A1%9C%20%ED%88%AC%ED%91%9C"
+  },
+  {
+   "keyword": "#IDOLCHAMP_10TH_BDAY",
+   "url": "https://twitter.com/search?q=%23IDOLCHAMP_10TH_BDAY"
+  },
+  {
+   "keyword": "오기 일주일",
+   "url": "https://twitter.com/search?q=%EC%98%A4%EA%B8%B0%20%EC%9D%BC%EC%A3%BC%EC%9D%BC"
+  },
+  {
+   "keyword": "차로 접전",
+   "url": "https://twitter.com/search?q=%EC%B0%A8%EB%A1%9C%20%EC%A0%91%EC%A0%84"
+  }
+ ],
+ "mz_buzzwords": [
+  {
+   "term": "늙크크",
+   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE"
+  },
+  {
+   "term": "밤티",
+   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE"
+  },
+  {
+   "term": "야르",
+   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE"
+  },
+  {
+   "term": "올크크",
+   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E"
+  },
+  {
+   "term": "숏셜링",
+   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E"
+  },
+  {
+   "term": "두쫀쿠",
+   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E"
+  },
+  {
+   "term": "경도",
+   "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk"
+  },
+  {
+   "term": "막나귀",
+   "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk"
+  },
+  {
+   "term": "스시자로",
+   "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk"
+  }
+ ],
+ "community": {
+  "theqoo": [
+   {
+    "source": "theqoo",
+    "title": "10kg 빼고 채널 분리 선언했던 윤남노 근황",
+    "url": "https://theqoo.net/hot/4430524264"
+   },
+   {
+    "source": "theqoo",
+    "title": "눈을 의심한 현재 우리나라 기상 일기도 상황",
+    "url": "https://theqoo.net/hot/4430507697"
+   },
+   {
+    "source": "theqoo",
+    "title": "대박 멘헤라 식당에 옴",
+    "url": "https://theqoo.net/hot/4430502755"
+   },
+   {
+    "source": "theqoo",
+    "title": "2살 동생 기저귀 갈다가 성범죄한 19살 오빠",
+    "url": "https://theqoo.net/hot/4430486542"
+   },
+   {
+    "source": "theqoo",
+    "title": "곧 한국 개업예정이라는 일본고고카레",
+    "url": "https://theqoo.net/hot/4430448823"
+   },
+   {
+    "source": "theqoo",
+    "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
+    "url": "https://theqoo.net/hot/4430423399"
+   },
+   {
+    "source": "theqoo",
+    "title": "(펌) 육휴직원 업무 인수 거부",
+    "url": "https://theqoo.net/hot/4430419863"
+   },
+   {
+    "source": "theqoo",
+    "title": "요즘 방어 말고 뜨는 생선회(곧 비싸질듯)",
+    "url": "https://theqoo.net/hot/4430416327"
+   },
+   {
+    "source": "theqoo",
+    "title": "안녕하세요, SM엔터테인먼트입니다. 당사는 최근 온라인상에서 소속 아티스트를 대상으로 각종 권익 침해 행위가 발생하고 있는 상황을 엄중하게 인식하고 있습니다.",
+    "url": "https://theqoo.net/hot/4430393015"
+   },
+   {
+    "source": "theqoo",
+    "title": "태연한테 수제 뜨개질 가디건 선물한 팬 그것만 준게 아니었음",
+    "url": "https://theqoo.net/hot/4430376326"
+   },
+   {
+    "source": "theqoo",
+    "title": "원주 자동차 운전학원 근황 ㄷㄷ",
+    "url": "https://theqoo.net/hot/4430351626"
+   },
+   {
+    "source": "theqoo",
+    "title": "[단독] “아버지 공무원이라 전학 7번”…한준호父 공무원 아니었다",
+    "url": "https://theqoo.net/hot/4430324871"
+   },
+   {
+    "source": "theqoo",
+    "title": "지금 일본에서 난리난 뉴스 장면",
+    "url": "https://theqoo.net/hot/4430305294"
+   },
+   {
+    "source": "theqoo",
+    "title": "부모님들이 자식보고 나약하다 하는 이유.gif",
+    "url": "https://theqoo.net/hot/4430297995"
+   },
+   {
+    "source": "theqoo",
+    "title": "정청래 “주식 피해자, 국가가 어루만져야”",
+    "url": "https://theqoo.net/hot/4430274658"
+   }
+  ]
+ },
+ "naver_datalab": [],
+ "autocomplete": [
+  {
+   "seed": "요즘 유행어 ",
+   "suggestions": [
+    "요즘 유행어 2026",
+    "요즘 유행어 뜻",
+    "요즘 유행어 모음",
+    "요즘 유행어 밈",
+    "요즘 유행어 맞추기"
+   ]
+  },
+  {
+   "seed": "MZ 신조어 ",
+   "suggestions": [
+    "mz 신조어 퀴즈",
+    "mz 신조어 모음",
+    "mz 신조어 2026",
+    "mz 신조어 테스트",
+    "mz 신조어 맞추기"
+   ]
+  },
+  {
+   "seed": "올리브영 추천템 ",
+   "suggestions": [
+    "올리브영 추천템 내돈내산",
+    "올리브영 추천템 40대",
+    "올리브영 추천템 10대",
+    "올리브영 추천템 30대 여자",
+    "올리브영 추천템 화장품"
+   ]
+  },
+  {
+   "seed": "다이소 신상 ",
+   "suggestions": [
+    "다이소 신상 스티커",
+    "다이소 신상 화장품",
+    "다이소 신상 문구",
+    "다이소 신상 가방",
+    "다이소 신상 파우치"
+   ]
+  },
+  {
+   "seed": "쿠팡 추천템 ",
+   "suggestions": [
+    "쿠팡 추천템 식품",
+    "쿠팡 추천템 간식",
+    "쿠팡 추천템 다이어트",
+    "쿠팡 추천템 화장품",
+    "쿠팡 추천템 음식"
+   ]
+  },
+  {
+   "seed": "무신사 인기 ",
+   "suggestions": [
+    "무신사 인기 브랜드"
+   ]
+  },
+  {
+   "seed": "포토그레이",
+   "suggestions": [
+    "포토그레이 치이카와",
+    "포토그레이 프레임",
+    "포토그레이 먼작귀",
+    "근처 포토그레이",
+    "먼작귀 포토그레이"
+   ]
+  }
+ ],
+ "emerging_memes": [
+  {
+   "term": "추천템",
+   "today_count": 10,
+   "past_avg": 0.0,
+   "surge_ratio": 20.0,
+   "score": 47.96
+  },
+  {
+   "term": "올리브영",
+   "today_count": 7,
+   "past_avg": 0.0,
+   "surge_ratio": 14.0,
+   "score": 29.11
+  },
+  {
+   "term": "다이소",
+   "today_count": 7,
+   "past_avg": 0.0,
+   "surge_ratio": 14.0,
+   "score": 29.11
+  },
+  {
+   "term": "신상",
+   "today_count": 6,
+   "past_avg": 0.0,
+   "surge_ratio": 12.0,
+   "score": 23.35
+  },
+  {
+   "term": "다이소 신상",
+   "today_count": 6,
+   "past_avg": 0.0,
+   "surge_ratio": 12.0,
+   "score": 23.35
+  },
+  {
+   "term": "shorts",
+   "today_count": 6,
+   "past_avg": 0.0,
+   "surge_ratio": 12.0,
+   "score": 23.35
+  },
+  {
+   "term": "내돈내산",
+   "today_count": 5,
+   "past_avg": 0.0,
+   "surge_ratio": 10.0,
+   "score": 17.92
+  },
+  {
+   "term": "올리브영 추천템",
+   "today_count": 5,
+   "past_avg": 0.0,
+   "surge_ratio": 10.0,
+   "score": 17.92
+  },
+  {
+   "term": "쿠팡",
+   "today_count": 5,
+   "past_avg": 0.0,
+   "surge_ratio": 10.0,
+   "score": 17.92
+  },
+  {
+   "term": "쿠팡 추천템",
+   "today_count": 5,
+   "past_avg": 0.0,
+   "surge_ratio": 10.0,
+   "score": 17.92
+  },
+  {
+   "term": "화장품",
+   "today_count": 3,
+   "past_avg": 0.0,
+   "surge_ratio": 6.0,
+   "score": 8.32
+  },
+  {
+   "term": "올영세일",
+   "today_count": 3,
+   "past_avg": 0.0,
+   "surge_ratio": 6.0,
+   "score": 8.32
+  },
+  {
+   "term": "갸루",
+   "today_count": 3,
+   "past_avg": 0.0,
+   "surge_ratio": 6.0,
+   "score": 8.32
+  },
+  {
+   "term": "추천템 화장품",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "무신사",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  }
+ ],
+ "insights": {
+  "engine": "llama-cli",
+  "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+  "passes": 5,
+  "elapsed_s": 410.3,
+  "headline": "MZ세대 화장품&살림템 트렌드",
+  "deck": "올리브영 내돈내산 추천템 인기, 다이소 신상품 품절 위험 주의, 쿠팡 다이어트 추천템 30만 뷰티 유튜버 추천. #포토그레이, 스시자로, 두쫀쿠 등 MZ세대 유행어로 소비 패턴 변화.",
+  "key_issues": [
+   "올리브영 내돈내산 추천템 인기 높아",
+   "다이소 신상 살림템 품절 위험 주의",
+   "쿠팡 다이어트 추천템 30만 뷰티 유튜버 추천"
+  ],
+  "meme_signals": [
+   "#포토그레이 유행중, SNS에서 자주 보이는 테마로 인기",
+   "스시자로 밈, 맛집 리뷰 커뮤니티에서 화제",
+   "두쫀쿠, MZ세대 사이에서 인기 있는 신조어로 알려져"
+  ],
+  "video_community": [
+   "오션 OCEAN의 올영세일 제품은 성분과 가성비를 중점적으로 살펴보세요.",
+   "Minjeong Park의 올영템은 효과와 가격 대비 성능을 비교해보세요.",
+   "Jina World 지나쌤의 쇼츠는 디자인과 착용감을 고려하세요."
+  ],
+  "shopping_search": [
+   "MZ 소비자들은 올리브영 추천템 검색을 통해 최신 화장품을 찾는다.",
+   "다이소 신상 제품들에 대한 관심이 높아, 다양한 소비자들이 새로운 문구와 가방을 탐색한다.",
+   "쿠팡 추천템에서 식품과 화장품이 인기 검색어로 나타나고 있다."
+  ],
+  "cross_keywords": [
+   "올리브영",
+   "다이소",
+   "포토그레이"
+  ]
+ }
+}
