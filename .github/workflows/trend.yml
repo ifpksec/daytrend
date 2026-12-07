@@ -26,8 +26,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       LLAMA_TAG: b12803
-      MODEL_REPO: unsloth/Qwen3.5-4B-GGUF
-      MODEL_FILE: Qwen3.5-4B-Q4_K_M.gguf
+      MODEL_REPO: Qwen/Qwen2.5-3B-Instruct-GGUF
+      MODEL_FILE: qwen2.5-3b-instruct-q4_k_m.gguf
     steps:
       - uses: actions/checkout@v4
         with:
