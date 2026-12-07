@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "report_title": "DAYTREND: MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서",
+    "as_of_date": "2026-12-07",
+    "run_id": "20261207-2132",
+    "sources_checked": [
+      "google_trends",
+      "shopping_best",
+      "viral_videos",
+      "youtube_trending",
+      "youtube_shorts",
+      "x_trends",
+      "theqoo",
+      "nate",
+      "clien_jirum",
+      "mz_buzz_videos",
+      "mz_buzzwords",
+      "naver_datalab",
+      "naver_autocomplete"
+    ],
+    "data_mode": "live"
+  },
+  "gate_metrics": {
+    "stage1_passed": true,
+    "stage2_passed": true,
+    "stage3_passed": true,
+    "retries": 0,
+    "placeholder_count": 0,
+    "missing_section_count": 0,
+    "rejected_noise_count": 4
+  },
+  "sections": {
+    "headline_lead_cross_keywords": {
+      "headline": "MZ세대 실용주의 쇼핑 트렌드",
+      "lead": "올리브영 찐템과 다이소 신상품으로 효율적인 구매, 가성비와 실용성 중시. #포토그레이 버즈 급등, 늙크크 문화 주의. SNS 대란템과 팬덤 활용 트렌드 추적.",
+      "cross_keywords": [
+        "MZ세대",
+        "가성비",
+        "올리브영",
+        "다이소"
+      ]
+    },
+    "viral_shopping_3": [
+      {
+        "rank": 1,
+        "topic": "MZ세대 성분과 저당을 고려한 실용적인 쇼핑템으로, 다양한 할인 정보와 실시간 핫딜을 활용해 효율적인 구매를 추천한다.",
+        "angle": [
+          "성분",
+          "저당"
+        ]
+      },
+      {
+        "rank": 2,
+        "topic": "바이럴 리뷰에 따르면, 올리브영의 찐템들이 MZ세대 사이에서 인기 있으며, 내돈내산 문화와 함께 실용성과 가성비를 고려한 제품 선택이 중요하다.",
+        "angle": [
+          "가성비"
+        ]
+      },
+      {
+        "rank": 3,
+        "topic": "다이소 신상품과 백화점 대체템으로 구성된 실용적인 살림템들이 MZ세대 사이에서 높은 관심을 받고 있으며, 구매 전 신중한 검토가 필요하다.",
+        "angle": [
+          "가성비"
+        ]
+      }
+    ],
+    "sns_meme_signals_3": [
+      {
+        "rank": 1,
+        "signal": "유행어 '늙크크' 숏폼 중심 확산 (과도한 브랜드 편승 주의)",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      },
+      {
+        "rank": 2,
+        "signal": "X 실시간 '#포토그레이' 버즈 급등 — 팬덤·커뮤니티 문맥 분리 필요",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      }
+    ],
+    "creator_haul_3": [
+      {
+        "rank": 1,
+        "observation": "등짝 맞춤 추천템과 대체품 비교, 소비 팁 공유"
+      },
+      {
+        "rank": 2,
+        "observation": "다이소 신상품 대체 품목과 구매 주의 사항"
+      },
+      {
+        "rank": 3,
+        "observation": "겨울 코디 추천과 현실적인 패션 소비 팁"
+      }
+    ],
+    "search_intent_3": [
+      {
+        "rank": 1,
+        "intent": "MZ 소비자들은 올리브영과 쿠팡의 추천템을 통해 저렴하면서도 효과적인 제품을 찾는 경향이 있으며, 이는 가성비에 중점을 둔 소구점으로 나타난다."
+      },
+      {
+        "rank": 2,
+        "intent": "다이소와 무신사의 신상품 검색은 MZ 세대의 창의적 소비 패턴을 보여주며, 이는 새로운 트렌드를 빠르게 받아들이는 성분을 강조한다."
+      },
+      {
+        "rank": 3,
+        "intent": "SNS 대란템과 관련된 검색어는 MZ 소비자가 팬덤과 밈을 활용하여 트렌드를 추적하고 참여하는 모습을 보여주며, 이는 소셜 미디어에서의 참여도를 높이는 데 중점을 둔다."
+      }
+    ]
+  },
+  "audit_summary": {
+    "clickbait_removed": true,
+    "guardrail_enforced": true,
+    "final_output_clean": true
+  }
+}
