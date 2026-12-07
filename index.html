@@ -133,6 +133,8 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .media-note{font-size:12px;color:var(--mut);margin-top:-12px}
 .caution-box{padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--pin);border-radius:8px;background:var(--card);font-size:13.5px;line-height:1.55;color:var(--fg)}
 .caution-box strong{display:block;font-size:11.5px;letter-spacing:.06em;color:var(--pin);margin-bottom:4px;text-transform:uppercase}
+.axis-box{margin:0 0 16px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;background:var(--card);font-size:13.5px;line-height:1.5;cursor:pointer}
+.axis-box strong{display:block;font-size:11px;letter-spacing:.08em;color:var(--acc);margin-bottom:3px;text-transform:uppercase}
 .reader-acts{display:flex;gap:10px;flex-wrap:wrap}
 .cta-btn{padding:9px 16px;border-radius:999px;background:var(--fg);color:var(--bg);font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
 .ghost-btn{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;display:inline-flex;align-items:center;gap:6px}
@@ -576,6 +578,20 @@ function renderMagazine() {
   const hL = el('div');
   hL.appendChild(el('div', 'kicker', 'EXECUTIVE SUMMARY · 핵심 리서치 요약'));
   hL.appendChild(el('h2', 'hero-title', ins.headline || 'MZ 트렌드 리서치 결과 보고'));
+  if (ins.anchor && ins.anchor.term) {
+    const ax = el('div', 'axis-box');
+    const lbl = el('strong', null, 'ANCHOR AXIS · 오늘의 중심 밈 / 숏폼: ' + ins.anchor.term);
+    ax.appendChild(lbl);
+    ax.appendChild(document.createTextNode(ins.anchor.why_axis || ins.anchor.context || ''));
+    ax.onclick = () => openDetail({
+      key: 'bz:' + ins.anchor.term,
+      channel: '오늘의 중심 축',
+      title: ins.anchor.term,
+      meta: ins.anchor.why_axis || ins.anchor.context || '핵심 바이럴 밈·숏폼 축',
+      url: ins.anchor.url || ('https://search.naver.com/search.naver?query=' + encodeURIComponent(ins.anchor.term))
+    });
+    hL.appendChild(ax);
+  }
   if (ins.deck) hL.appendChild(el('p', 'hero-deck', ins.deck));
   if (ins.cross_keywords && ins.cross_keywords.length) {
     const kw = el('div', 'kw-row');
