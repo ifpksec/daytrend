@@ -65,7 +65,8 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .brief-num{font-family:var(--serif);font-size:12px;color:var(--mut)}
 .brief-lbl{font-size:13px;font-weight:700;letter-spacing:.02em}
 .brief ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
-.brief li{font-size:13.5px;line-height:1.5;color:var(--fg);padding-left:10px;border-left:2px solid var(--line)}
+.brief li{font-size:13.5px;line-height:1.5;color:var(--fg);padding-left:10px;border-left:2px solid var(--line);cursor:pointer;transition:color .15s,border-color .15s}
+.brief li:hover{color:var(--acc);border-left-color:var(--acc)}
 
 .sec-hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:18px}
 .sec-hd h2{margin:0;font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.01em}
@@ -505,7 +506,15 @@ function renderMagazine() {
     bhd.appendChild(el('span', 'brief-lbl', lbl));
     bf.appendChild(bhd);
     const ul = el('ul');
-    (arr && arr.length ? arr : ['데이터 없음']).forEach(x => ul.appendChild(el('li', null, x)));
+    (arr && arr.length ? arr : ['데이터 없음']).forEach(x => {
+      const li = el('li', null, x);
+      li.onclick = () => {
+        const ws = String(x).split(/[\s,·—]+/).filter(w => w.length >= 2).slice(0, 3);
+        const hit = all.find(it => ws.some(w => it.title.includes(w)));
+        openDetail(hit || { key: 'brief:' + x.slice(0, 24), channel: lbl, title: x, meta: '에디토리얼 브리프', url: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(ws.join(' ') || x) });
+      };
+      ul.appendChild(li);
+    });
     bf.appendChild(ul);
     hR.appendChild(bf);
   });

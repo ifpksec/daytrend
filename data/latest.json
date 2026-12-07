@@ -1,7 +1,7 @@
 {
- "run_id": "20261207-1508",
- "collected_at": "2026-12-07 15:08 KST",
- "collected_iso": "2026-12-07T15:08:40.826356+09:00",
+ "run_id": "20261207-1514",
+ "collected_at": "2026-12-07 15:14 KST",
+ "collected_iso": "2026-12-07T15:14:51.984306+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -13,7 +13,7 @@
   },
   "youtube_shorts": {
    "ok": true,
-   "count": 5
+   "count": 12
   },
   "x_trends": {
    "ok": true,
@@ -37,11 +37,19 @@
   },
   "naver_autocomplete": {
    "ok": true,
-   "count": 5
+   "count": 7
   }
  },
  "errors": {},
  "google_trends": [
+  {
+   "keyword": "레드 데드 리뎀션 2",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zNMg47xt73xRfCoLL8s688EU0-QfGZ4kyk_BXLzwHAjqaJpIwqjt5WvdR7s",
+   "news_headline": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut",
+   "news_url": "https://sg.news.yahoo.com/look-terrifying-third-gta-6-142011150.html",
+   "published": "Sun, 6 Dec 2026 21:10:00 -0800"
+  },
   {
    "keyword": "서장훈",
    "traffic": "2000+",
@@ -53,9 +61,9 @@
   {
    "keyword": "박용택",
    "traffic": "2000+",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSw8s9lHdWBQ_5CX0AaQkhGY6edxI4TfZrBJAkoZ5ikdfEQKUBn1gYzK7YDYM",
-   "news_headline": "에피소드컴퍼니 공동 주관 '한일 드림 플레이어즈 게임 2026' 성료",
-   "news_url": "https://www.mt.co.kr/stock/2026/12/07/2026120709320060495",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ80S8P_wleXKog_5Tvt-NgBPWTaUnmOTh_NGaouDu0FmKnkcKqN8iOATXi7vo",
+   "news_headline": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
+   "news_url": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/GA4TQYZWGVSDQMLDMJTDANTCHE/",
    "published": "Sun, 6 Dec 2026 20:40:00 -0800"
   },
   {
@@ -92,7 +100,7 @@
   },
   {
    "keyword": "주식피해지원금",
-   "traffic": "200+",
+   "traffic": "500+",
    "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnomuiLoUrWWEWbMx3CFRtgAetpfvOdHCcy0DWjDOHG5-b6dC9QE8Ka2QbRUg",
    "news_headline": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
    "news_url": "https://www.mk.co.kr/news/economy/12227673",
@@ -101,9 +109,9 @@
   {
    "keyword": "무치지치",
    "traffic": "200+",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOS5j0jBVjXqOWt4NFjmbat72-oq3dhbHtUlWFClsZIKH2R5HKqorwhC2CUFo",
-   "news_headline": "\"염치 잃은 한국 사회\"…교수들이 꼽은 올해의 사자성어 ‘무치지치’",
-   "news_url": "https://news.jtbc.co.kr/article/NB12331668",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShVoueOjLGwp1u-jv3B0OmU5Ah9CZZJY1KTV177xv-f6dndx6gyHc_Rqrkdrk",
+   "news_headline": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+   "news_url": "https://www.khan.co.kr/article/202612071106001",
    "published": "Sun, 6 Dec 2026 19:30:00 -0800"
   },
   {
@@ -113,14 +121,6 @@
    "news_headline": "박진영, 취약계층 환아에 10억원 쾌척…누적 기부금 50억원",
    "news_url": "https://www.ytn.co.kr/_ln/0103_202612071346467026",
    "published": "Sun, 6 Dec 2026 19:30:00 -0800"
-  },
-  {
-   "keyword": "송혜교",
-   "traffic": "500+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSENWODX7WZykwTeWamDVsE6fTb4gv5975jO-j4R_2mz76n3g19ztMGk6JZxwU",
-   "news_headline": "송혜교 뒤에서 훑던 여배우 누구?…2000만원대 주얼리도 '눈길'",
-   "news_url": "https://economist.co.kr/article/view/ecn202612070007",
-   "published": "Sun, 6 Dec 2026 19:20:00 -0800"
   }
  ],
  "youtube_trending": [
@@ -128,7 +128,7 @@
    "id": "E3ViD1fczzg",
    "title": "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈",
    "channel": "유거미TV",
-   "views": 4474,
+   "views": 4477,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/E3ViD1fczzg/hqdefault.jpg",
@@ -148,7 +148,7 @@
    "id": "E_H5SyBlq4Y",
    "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
    "channel": "다정한별자리",
-   "views": 744,
+   "views": 753,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/E_H5SyBlq4Y/hqdefault.jpg",
@@ -285,117 +285,173 @@
    "url": "https://www.youtube.com/watch?v=GGuX8KV6SEA"
   },
   {
-   "id": "LCKmS19VF8g",
-   "title": "#shorts 슈퍼방귀가족 미운 내동생 | 방귀쟁이 동생 | 가족동요 어린이 인기동요 ★ 티디키즈",
-   "channel": "티디키즈 (인기 동요・동화)",
-   "views": 503250007,
-   "thumb": "https://i.ytimg.com/vi/LCKmS19VF8g/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=LCKmS19VF8g"
-  },
-  {
    "id": "ftytrByeEnk",
    "title": "The toilet is clogged!😱 #shorts",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 1244090,
+   "views": 1244768,
    "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
   },
   {
-   "id": "cP1ksma7scQ",
-   "title": "#shorts 꼬물꼬물 아기상어! | 엄마 뱃속에서 꼬물꼬물! | 상어동요 | 동물동요 | 바다동물동요 | 어린이 인기동요 ★ 티디키즈",
+   "id": "LCKmS19VF8g",
+   "title": "#shorts 슈퍼방귀가족 미운 내동생 | 방귀쟁이 동생 | 가족동요 어린이 인기동요 ★ 티디키즈",
    "channel": "티디키즈 (인기 동요・동화)",
-   "views": 25815619,
-   "thumb": "https://i.ytimg.com/vi/cP1ksma7scQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=cP1ksma7scQ"
+   "views": 503250216,
+   "thumb": "https://i.ytimg.com/vi/LCKmS19VF8g/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LCKmS19VF8g"
+  },
+  {
+   "id": "vshP7U5GDPk",
+   "title": "#shorts 공룡 아파트 4 | 층간소음 공룡은 누구!? | 공룡동요 | 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 1273956,
+   "thumb": "https://i.ytimg.com/vi/vshP7U5GDPk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vshP7U5GDPk"
+  },
+  {
+   "id": "U_doBxy_qw8",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 7950872,
+   "thumb": "https://i.ytimg.com/vi/U_doBxy_qw8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=U_doBxy_qw8"
+  },
+  {
+   "id": "_gYo00lS8Bc",
+   "title": "자본주의 고양이🐱 #니니모 #핑크퐁 #쉿아기고양이",
+   "channel": "핑크퐁 (인기 동요・동화)",
+   "views": 327898532,
+   "thumb": "https://i.ytimg.com/vi/_gYo00lS8Bc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=_gYo00lS8Bc"
   },
   {
    "id": "EFQoLdMkxYw",
    "title": "Catch the Siren Thief!😱 #shorts",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 580412,
+   "views": 583521,
    "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
+  },
+  {
+   "id": "WBS87xj2VIg",
+   "title": "아기상어 핑크퐁 와플 #shorts",
+   "channel": "핑크퐁! 아기상어 올리",
+   "views": 41826970,
+   "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
+  },
+  {
+   "id": "gVP9w0WaAgo",
+   "title": "리센느 원이, 올해 최고 인기 유튜버 선정 [잇슈 컬처] / KBS 2026.12.03.",
+   "channel": "KBS News",
+   "views": 174927,
+   "thumb": "https://i.ytimg.com/vi/gVP9w0WaAgo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=gVP9w0WaAgo"
+  },
+  {
+   "id": "UlF9rfdRE8E",
+   "title": "☀️뜨거워 VS 차가워❄️ 온도를 배워요! #Shorts #Cocobi #쇼츠",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 606590,
+   "thumb": "https://i.ytimg.com/vi/UlF9rfdRE8E/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=UlF9rfdRE8E"
+  },
+  {
+   "id": "3tL97b8Acko",
+   "title": "Treasure 🪙 #RobocarPoliNurseryRhymes #Shorts",
+   "channel": "로보카폴리 - 인기 동요",
+   "views": 6869019,
+   "thumb": "https://i.ytimg.com/vi/3tL97b8Acko/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=3tL97b8Acko"
+  },
+  {
+   "id": "yvOs7Fnooao",
+   "title": "삐걱 삐걱! 좀비 숨바꼭질 댄스🧟👻 #동요 #Shorts #Cocobi #쇼츠",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 890804,
+   "thumb": "https://i.ytimg.com/vi/yvOs7Fnooao/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yvOs7Fnooao"
   }
  ],
  "x_trends": [
   {
-   "keyword": "ì¸ì´ì½í¨ì¤",
+   "keyword": "싸이코패스",
    "url": "https://twitter.com/search?q=%EC%8B%B8%EC%9D%B4%EC%BD%94%ED%8C%A8%EC%8A%A4"
   },
   {
-   "keyword": "êµ­ë´ì ìë§¤",
+   "keyword": "국내선예매",
    "url": "https://twitter.com/search?q=%EA%B5%AD%EB%82%B4%EC%84%A0%EC%98%88%EB%A7%A4"
   },
   {
-   "keyword": "ì¦ê±° íë",
+   "keyword": "증거 타래",
    "url": "https://twitter.com/search?q=%EC%A6%9D%EA%B1%B0%20%ED%83%80%EB%9E%98"
   },
   {
-   "keyword": "ê¼¬ë¤ 1801",
+   "keyword": "꼬들 1801",
    "url": "https://twitter.com/search?q=%EA%BC%AC%EB%93%A4%201801"
   },
   {
-   "keyword": "#í¬ì¹´ë§ì¼ê°ìëì ",
+   "keyword": "#포카마켓가요대전",
    "url": "https://twitter.com/search?q=%23%ED%8F%AC%EC%B9%B4%EB%A7%88%EC%BC%93%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
   },
   {
-   "keyword": "#ì ì ì°ë ¹í ì¤í¸",
+   "keyword": "#정신연령테스트",
    "url": "https://twitter.com/search?q=%23%EC%A0%95%EC%8B%A0%EC%97%B0%EB%A0%B9%ED%85%8C%EC%8A%A4%ED%8A%B8"
   },
   {
-   "keyword": "ì¸ë¡ ì¸ì¦",
+   "keyword": "세로 인증",
    "url": "https://twitter.com/search?q=%EC%84%B8%EB%A1%9C%20%EC%9D%B8%EC%A6%9D"
   },
   {
-   "keyword": "#ì¤í¨1004",
+   "keyword": "#스킨1004",
    "url": "https://twitter.com/search?q=%23%EC%8A%A4%ED%82%A81004"
   },
   {
-   "keyword": "ì´ë²ì£¼ë",
+   "keyword": "이번주도",
    "url": "https://twitter.com/search?q=%EC%9D%B4%EB%B2%88%EC%A3%BC%EB%8F%84"
   },
   {
-   "keyword": "í´ë¦¬ë 2ì°¨",
+   "keyword": "클리닉 2차",
    "url": "https://twitter.com/search?q=%ED%81%B4%EB%A6%AC%EB%8B%89%202%EC%B0%A8"
   },
   {
-   "keyword": "ì¤íìì¬",
+   "keyword": "오하욘사",
    "url": "https://twitter.com/search?q=%EC%98%A4%ED%95%98%EC%9A%98%EC%82%AC"
   },
   {
-   "keyword": "ì´ì íë",
+   "keyword": "이유 타래",
    "url": "https://twitter.com/search?q=%EC%9D%B4%EC%9C%A0%20%ED%83%80%EB%9E%98"
   },
   {
-   "keyword": "í¹ë³ ì´ë²¤í¸",
+   "keyword": "특별 이벤트",
    "url": "https://twitter.com/search?q=%ED%8A%B9%EB%B3%84%20%EC%9D%B4%EB%B2%A4%ED%8A%B8"
   },
   {
-   "keyword": "í ë¼ë¦¬ì",
+   "keyword": "테라리아",
    "url": "https://twitter.com/search?q=%ED%85%8C%EB%9D%BC%EB%A6%AC%EC%95%84"
   },
   {
-   "keyword": "#ë¯¸ì¥ì¼",
+   "keyword": "#미장센",
    "url": "https://twitter.com/search?q=%23%EB%AF%B8%EC%9E%A5%EC%84%BC"
   },
   {
-   "keyword": "ë¯ë©ë¯¸ë¬´",
+   "keyword": "므메미무",
    "url": "https://twitter.com/search?q=%EB%AF%80%EB%A9%94%EB%AF%B8%EB%AC%B4"
   },
   {
-   "keyword": "#íëì´ë_ëëë ¸ë",
+   "keyword": "#하랑이랑_도란노란",
    "url": "https://twitter.com/search?q=%23%ED%95%98%EB%9E%91%EC%9D%B4%EB%9E%91_%EB%8F%84%EB%9E%80%EB%85%B8%EB%9E%80"
   },
   {
-   "keyword": "ë² ë¥´í ë¥´",
+   "keyword": "베르테르",
    "url": "https://twitter.com/search?q=%EB%B2%A0%EB%A5%B4%ED%85%8C%EB%A5%B4"
   },
   {
-   "keyword": "ì´ë²¤í¸ ì¬ì§",
+   "keyword": "이벤트 사진",
    "url": "https://twitter.com/search?q=%EC%9D%B4%EB%B2%A4%ED%8A%B8%20%EC%82%AC%EC%A7%84"
   },
   {
-   "keyword": "ì´ë² ìê·¸",
+   "keyword": "이번 시그",
    "url": "https://twitter.com/search?q=%EC%9D%B4%EB%B2%88%20%EC%8B%9C%EA%B7%B8"
   }
  ],
@@ -403,7 +459,7 @@
   "theqoo": [
    {
     "source": "theqoo",
-    "title": "4덬하고 92덬하고 122덬하고 219덬하고 353덬 빼고 요즘 30대는 정말 다 듣는다는 소리.jpg",
+    "title": "4덬하고 92덬하고 122덬하고 219덬하고 353덬하고 378덬하고 428덬 빼고 요즘 30대는 정말 다 듣는다는 소리.jpg",
     "url": "https://theqoo.net/hot/4430156136"
    },
    {
@@ -585,6 +641,16 @@
  "naver_datalab": [],
  "autocomplete": [
   {
+   "seed": "레드 데드 리뎀션 2",
+   "suggestions": [
+    "레드 데드 리뎀션 2 스토리",
+    "레드 데드 리뎀션 2 보물지도",
+    "레드 데드 리뎀션 2 장물아비",
+    "레드 데드 리뎀션 2 기본정보",
+    "레드데드리뎀션2 ps5"
+   ]
+  },
+  {
    "seed": "서장훈",
    "suggestions": [
     "서장훈 와이프",
@@ -625,23 +691,61 @@
    ]
   },
   {
-   "seed": "윤석열",
+   "seed": "싸이코패스",
    "suggestions": [
-    "윤석열 무죄",
-    "윤석열 계엄",
-    "윤석열 재판",
-    "윤석열 선고",
-    "윤석열석방"
+    "싸이코패스 테스트",
+    "싸이코패스 in 무림",
+    "싸이코패스 뜻",
+    "싸이코패스 애니",
+    "싸이코패스의방"
+   ]
+  },
+  {
+   "seed": "국내선예매",
+   "suggestions": [
+    "국내선 예매",
+    "비행기 국내선 예매",
+    "양양공항 국내선 예매",
+    "국내 선예매 결제방법",
+    "국내선 예매 시기"
    ]
   }
  ],
  "emerging_memes": [
   {
    "term": "shorts",
+   "today_count": 6,
+   "past_avg": 0.0,
+   "surge_ratio": 12.0,
+   "score": 23.35
+  },
+  {
+   "term": "Shorts",
    "today_count": 4,
    "past_avg": 0.0,
    "surge_ratio": 8.0,
    "score": 12.88
+  },
+  {
+   "term": "쇼츠",
+   "today_count": 3,
+   "past_avg": 0.0,
+   "surge_ratio": 6.0,
+   "score": 8.32
+  },
+  {
+   "term": "타래",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "이벤트",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
   },
   {
    "term": "어린이",
@@ -679,7 +783,35 @@
    "score": 4.39
   },
   {
-   "term": "꼬물꼬물",
+   "term": "Catch",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "the",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Siren",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Thief",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Catch the",
    "today_count": 2,
    "past_avg": 0.0,
    "surge_ratio": 4.0,
@@ -690,28 +822,28 @@
   "engine": "llama-cli",
   "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
   "passes": 5,
-  "elapsed_s": 234.9,
+  "elapsed_s": 64.9,
   "headline": "15~32자 제목",
   "deck": "50~95자 1~2문장 리드 요약",
   "key_issues": [
-   "문장1",
-   "문장2",
-   "문장3"
+   "레드 데드 리뎀션 2 — A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut",
+   "서장훈 — IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+   "박용택 — 강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]"
   ],
   "meme_signals": [
-   "X: ì¸ì´ì½í¨ì¤",
-   "X: êµ­ë´ì ìë§¤",
-   "X: ì¦ê±° íë"
+   "X: 싸이코패스",
+   "X: 국내선예매",
+   "X: 증거 타래"
   ],
   "video_community": [
-   "안철수 인기 급상승과 이명박의 폭탄 발언이 유튜브에서 화제",
-   "프랑스에서 한국의 3분 영상이 인기 급상승하며 유럽인들의 관심을 끌어",
-   "트로트 가수 장민의 노래가 인기 급상승하며 많은 사랑을 받는다"
+   "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가 (유거미TV)",
+   "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR (옥돌이okdol)",
+   "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응 (다정한별자리)"
   ],
   "shopping_search": [
-   "서장훈 관련 검색은 시즌2와 재산이 주를 이루며, 그의 개인 생활과 경제적 상황이 대중 관심을 끌고 있다.",
-   "박용택과 이대호의 검색 패턴은 야구선수의 성과와 개인 생활이 소비자들의 관심을 받고 있으며, 이는 프로야구 팬들의 열정을 보여준다.",
-   "유방암 관련 검색은 생존율과 증상, 4기 등 치료와 예후에 대한 정보가 많은 관심을 받고 있어, 여성 건강에 대한 인식이 높아지고 있다."
+   "레드 데드 리뎀션 2 스토리와 보물지도 검색 증가, 게임 인기 증명",
+   "서장훈 와이프와 재산 관련 검색 높아, 인기 예능 인물 관심",
+   "유방암 생존율과 증상 검색 급증, 건강 관련 정보 수요 증가"
   ],
   "cross_keywords": [
    "키워드1",
