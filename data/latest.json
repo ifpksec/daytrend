@@ -1,7 +1,7 @@
 {
- "run_id": "20261207-1424",
- "collected_at": "2026-12-07 14:24 KST",
- "collected_iso": "2026-12-07T14:24:54.960917+09:00",
+ "run_id": "20261207-1429",
+ "collected_at": "2026-12-07 14:29 KST",
+ "collected_iso": "2026-12-07T14:29:47.502433+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -109,7 +109,7 @@
   {
    "title": "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈",
    "channel": "유거미TV",
-   "views": 4441,
+   "views": 4446,
    "likes": 0,
    "tags": [],
    "url": "https://www.youtube.com/watch?v=E3ViD1fczzg"
@@ -358,13 +358,13 @@
    },
    {
     "source": "clien",
-    "title": "한준호에 따끔하게 일침하는 이재명 대통령",
-    "url": "https://www.clien.net/service/board/park/19303654"
+    "title": "요즘 민주당 행태는 한마디로 설명가능합니다",
+    "url": "https://www.clien.net/service/board/park/19303652"
    },
    {
     "source": "clien",
-    "title": "요즘 민주당 행태는 한마디로 설명가능합니다",
-    "url": "https://www.clien.net/service/board/park/19303652"
+    "title": "한준호에 따끔하게 일침하는 이재명 대통령",
+    "url": "https://www.clien.net/service/board/park/19303654"
    },
    {
     "source": "clien",
@@ -457,107 +457,107 @@
   {
    "term": "인기",
    "today_count": 7,
-   "past_avg": 0.0,
-   "surge_ratio": 14.0,
-   "score": 29.11
+   "past_avg": 1.0,
+   "surge_ratio": 4.67,
+   "score": 9.7
   },
   {
    "term": "급상승",
    "today_count": 6,
-   "past_avg": 0.0,
-   "surge_ratio": 12.0,
-   "score": 23.35
+   "past_avg": 0.86,
+   "surge_ratio": 4.42,
+   "score": 8.6
   },
   {
    "term": "인기 급상승",
    "today_count": 6,
-   "past_avg": 0.0,
-   "surge_ratio": 12.0,
-   "score": 23.35
+   "past_avg": 0.86,
+   "surge_ratio": 4.42,
+   "score": 8.6
   },
   {
    "term": "인기급상승",
    "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
+   "past_avg": 0.71,
+   "surge_ratio": 4.12,
+   "score": 7.38
   },
   {
    "term": "요즘",
    "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
+   "past_avg": 0.71,
+   "surge_ratio": 4.12,
+   "score": 7.38
   },
   {
    "term": "한준호",
    "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
+   "past_avg": 0.71,
+   "surge_ratio": 4.12,
+   "score": 7.38
   },
   {
    "term": "사람",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "장민음악",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "트로트",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "신나는트로트",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "낭만트로트",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "가수장민",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "트로트 인기급상승",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "인기급상승 신나는트로트",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   },
   {
    "term": "신나는트로트 낭만트로트",
    "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
+   "past_avg": 0.57,
+   "surge_ratio": 3.73,
+   "score": 6.01
   }
  ],
  "insights": {
@@ -593,7 +593,7 @@
    "박진영 → 박진영 갓세븐, 박진영 나무위키, 박진영 배우"
   ],
   "markdown": "### 핵심 이슈\n- 이더리움\n- 윤석열\n- 엔솔\n- 주식피해지원금\n- 박진영\n- 무치지치\n\n### 급등 키워드·밈 신호\n- 인기(7회)\n- 급상승(6회)\n- 인기 급상승(6회)\n- 인기급상승(5회)\n- 요즘(5회)\n- 한준호(5회)\n\n### 영상·커뮤니티 화제\n- [유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈\n- 인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR\n- “프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응\n- ◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)\n- [🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)\n- 혹시 한준호 이 사람 진짜 정신병 있나요?",
-  "elapsed_s": 157.3,
+  "elapsed_s": 152.7,
   "fallback_reason": "no json object in llama-cli output"
  }
 }
