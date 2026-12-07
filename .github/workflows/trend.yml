@@ -1,0 +1,106 @@
+name: trend
+
+on:
+  schedule:
+    - cron: '0 1,7,13,19 * * *'
+  repository_dispatch:
+    types: [daytrend-run]
+  workflow_dispatch:
+    inputs:
+      skip_llm:
+        description: set to 1 to skip llama-cli and use rule-based fallback
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: daytrend-run
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LLAMA_TAG: b12803
+      MODEL_REPO: unsloth/Qwen3.5-4B-GGUF
+      MODEL_FILE: Qwen3.5-4B-Q4_K_M.gguf
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ui
+      - name: Load site branch
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}.git" gh-pages >/dev/null 2>&1; then
+            git clone --depth 1 --branch gh-pages "https://github.com/${GITHUB_REPOSITORY}.git" site
+          else
+            mkdir site
+          fi
+          rm -rf site/.git
+      - uses: actions/checkout@v4
+        with:
+          repository: ifpksec/daytrend_src
+          ssh-key: ${{ secrets.SRC_DEPLOY_KEY }}
+          path: src
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install python deps
+        run: pip install -q -r src/requirements.txt
+      - name: Cache llama-cli and GGUF model
+        id: cache_llama
+        uses: actions/cache@v4
+        with:
+          path: |
+            llama-bin
+            llama-models
+          key: llama-${{ env.LLAMA_TAG }}-${{ env.MODEL_FILE }}-v1
+      - name: Ensure llama-cli and GGUF model
+        if: ${{ inputs.skip_llm != '1' }}
+        run: |
+          mkdir -p llama-bin llama-models
+          if [ ! -x llama-bin/llama-cli ]; then
+            curl -fsSL -L "https://github.com/ggml-org/llama.cpp/releases/download/${LLAMA_TAG}/llama-${LLAMA_TAG}-bin-ubuntu-x64.tar.gz" -o llama.tar.gz
+            tar -xzf llama.tar.gz -C llama-bin --strip-components=1 || tar -xzf llama.tar.gz -C llama-bin
+            find llama-bin -name llama-cli -type f -exec chmod +x {} \;
+            rm -f llama.tar.gz
+          fi
+          if [ ! -s "llama-models/${MODEL_FILE}" ]; then
+            curl -fsSL -L "https://huggingface.co/${MODEL_REPO}/resolve/main/${MODEL_FILE}" -o "llama-models/${MODEL_FILE}"
+          fi
+          CLI_PATH=$(find llama-bin -name llama-cli -type f | head -n 1)
+          echo "LLAMA_CLI=$(realpath "$CLI_PATH")" >> "$GITHUB_ENV"
+          echo "LLAMA_MODEL_PATH=$(realpath "llama-models/${MODEL_FILE}")" >> "$GITHUB_ENV"
+      - name: Collect and generate insights
+        working-directory: src
+        env:
+          SITE_DIR: ${{ github.workspace }}/site
+          DAYTREND_SKIP_LLM: ${{ inputs.skip_llm }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NCP_API_KEY_ID: ${{ secrets.NCP_API_KEY_ID }}
+          NCP_API_KEY: ${{ secrets.NCP_API_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python main.py
+      - name: Publish gh-pages
+        run: |
+          cp ui/index.html ui/favicon.svg site/
+          touch site/.nojekyll
+          rm -rf pub
+          if git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}.git" gh-pages >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch gh-pages "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" pub
+          else
+            mkdir pub
+            git -C pub init -q -b gh-pages
+            git -C pub remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+          cp -a site/. pub/
+          cd pub
+          git config user.name "daytrend"
+          git config user.email "daytrend@users.noreply.github.com"
+          git add -A
+          git commit -q -m "publish $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" || true
+          git push -q origin gh-pages

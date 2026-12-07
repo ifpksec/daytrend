@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>daytrend 트렌드 리포트</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<style>
+:root{--bg:#f6f7f9;--fg:#15181d;--mut:#5d6672;--card:#fff;--line:#e2e5ea;--acc:#0a5fd8;--bad:#d33;--good:#18864b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--fg:#e8ebef;--mut:#98a2ae;--card:#181c22;--line:#2a3039;--acc:#6aa5ff;--bad:#ff7b72;--good:#56d364}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{max-width:1320px;margin:0 auto;padding:24px 16px 12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+h1{margin:0;font-size:22px}
+header p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.controls{display:flex;gap:8px;align-items:center}
+select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:14px}
+main{max-width:1320px;margin:0 auto;padding:8px 16px 48px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{margin:0 0 10px;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.badge.ok{color:var(--good);border-color:var(--good)}
+.badge.bad{color:var(--bad);border-color:var(--bad)}
+.headline{font-size:17px;font-weight:700;margin:0 0 12px;color:var(--acc)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.subbox{border:1px solid var(--line);border-radius:10px;padding:12px}
+.subbox h3{margin:0 0 8px;font-size:14px;color:var(--acc)}
+.subbox ul{margin:0;padding-left:18px;font-size:13px;display:flex;flex-direction:column;gap:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;background:transparent}
+.chip strong{color:var(--acc)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.rowlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.rowlist li{border-bottom:1px dashed var(--line);padding-bottom:6px;font-size:14px}
+.rowlist li:last-child{border-bottom:none;padding-bottom:0}
+.rowlist a{color:var(--fg);text-decoration:none}
+.rowlist a:hover{color:var(--acc);text-decoration:underline}
+.mut{color:var(--mut);font-size:12px}
+.empty{padding:48px 0;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>daytrend</h1>
+    <p>오전 4시 기준 6시간마다 최신 트렌드 수집 · llama-cli 인사이트</p>
+  </div>
+  <div class="controls">
+    <select id="runSelect" aria-label="실행 기록 선택"></select>
+  </div>
+</header>
+<main id="app"><div class="empty">불러오는 중…</div></main>
+<script>
+const app = document.getElementById('app');
+const runSelect = document.getElementById('runSelect');
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function listCard(title, items, renderItem) {
+  const c = el('section', 'card');
+  const h = el('h2', null, title);
+  h.appendChild(el('span', 'badge', (items ? items.length : 0) + '건'));
+  c.appendChild(h);
+  if (!items || !items.length) {
+    c.appendChild(el('div', 'mut', '수집된 데이터 없음'));
+    return c;
+  }
+  const ul = el('ul', 'rowlist');
+  items.forEach(it => ul.appendChild(renderItem(it)));
+  c.appendChild(ul);
+  return c;
+}
+
+function renderReport(d) {
+  app.innerHTML = '';
+  const ins = d.insights || {};
+  const top = el('section', 'card');
+  const th = el('h2', null, 'AI 인사이트 · ' + (d.collected_at || d.run_id || ''));
+  th.appendChild(el('span', 'badge ok', ins.engine || 'unknown'));
+  if (ins.model) th.appendChild(el('span', 'badge', ins.model + (ins.elapsed_s ? ' · ' + ins.elapsed_s + 's' : '')));
+  top.appendChild(th);
+  if (ins.headline) top.appendChild(el('div', 'headline', ins.headline));
+
+  const g4 = el('div', 'grid4');
+  [
+    ['핵심 이슈', ins.key_issues],
+    ['초기 밈·바이럴 신호', ins.meme_signals],
+    ['영상·커뮤니티 화제', ins.video_community],
+    ['쇼핑·검색 의도', ins.shopping_search],
+  ].forEach(([label, arr]) => {
+    const b = el('div', 'subbox');
+    b.appendChild(el('h3', null, label));
+    const ul = el('ul');
+    (arr && arr.length ? arr : ['항목 없음']).forEach(x => ul.appendChild(el('li', null, x)));
+    b.appendChild(ul);
+    g4.appendChild(b);
+  });
+  top.appendChild(g4);
+
+  if (ins.cross_keywords && ins.cross_keywords.length) {
+    const cw = el('div', 'chips');
+    cw.style.marginTop = '12px';
+    ins.cross_keywords.forEach(k => cw.appendChild(el('span', 'chip', '# ' + k)));
+    top.appendChild(cw);
+  }
+  app.appendChild(top);
+
+  const stCard = el('section', 'card');
+  stCard.appendChild(el('h2', null, '수집 채널 상태 및 급등 키워드'));
+  const stChips = el('div', 'chips');
+  Object.entries(d.sources_status || {}).forEach(([k, v]) => {
+    const sp = el('span', 'badge ' + (v.ok ? 'ok' : 'bad'), `${k}: ${v.ok ? v.count + '건' : '실패'}`);
+    if (v.error) sp.title = v.error;
+    stChips.appendChild(sp);
+  });
+  stCard.appendChild(stChips);
+
+  if (d.emerging_memes && d.emerging_memes.length) {
+    const mc = el('div', 'chips');
+    mc.style.marginTop = '10px';
+    d.emerging_memes.forEach(m => {
+      const sp = el('span', 'chip');
+      const b = el('strong', null, m.term);
+      sp.appendChild(b);
+      sp.appendChild(document.createTextNode(` · ${m.today_count}회 (x${m.surge_ratio})`));
+      mc.appendChild(sp);
+    });
+    stCard.appendChild(mc);
+  }
+  app.appendChild(stCard);
+
+  const g2 = el('div', 'grid2');
+  g2.appendChild(listCard('Google 급상승 (KR)', d.google_trends, it => {
+    const li = el('li');
+    if (it.news_url) {
+      const a = el('a', null, it.keyword);
+      a.href = it.news_url; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+    } else {
+      li.appendChild(el('strong', null, it.keyword));
+    }
+    const meta = [it.traffic, it.news_headline].filter(Boolean).join(' · ');
+    if (meta) li.appendChild(el('div', 'mut', meta));
+    return li;
+  }));
+
+  g2.appendChild(listCard('YouTube 인기 급상승 (KR)', d.youtube_trending, it => {
+    const li = el('li');
+    if (it.url) {
+      const a = el('a', null, it.title);
+      a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+    } else {
+      li.appendChild(el('span', null, it.title));
+    }
+    const meta = [it.channel, it.views ? it.views.toLocaleString() + '회' : ''].filter(Boolean).join(' · ');
+    if (meta) li.appendChild(el('div', 'mut', meta));
+    return li;
+  }));
+
+  const comm = d.community || {};
+  const commItems = ['theqoo', 'clien', 'nate'].flatMap(k => comm[k] || []);
+  g2.appendChild(listCard('커뮤니티 · 이슈 랭킹', commItems, it => {
+    const li = el('li');
+    const a = el('a', null, `[${it.source}] ${it.title}`);
+    a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
+    li.appendChild(a);
+    return li;
+  }));
+
+  g2.appendChild(listCard('연관 검색어 확장 (Naver AC)', d.autocomplete, it => {
+    const li = el('li');
+    li.appendChild(el('strong', null, it.seed));
+    li.appendChild(el('div', 'mut', (it.suggestions || []).join(' · ')));
+    return li;
+  }));
+
+  app.appendChild(g2);
+}
+
+async function loadPath(path) {
+  const r = await fetch(path + '?t=' + Date.now());
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  renderReport(await r.json());
+}
+
+async function boot() {
+  try {
+    const idx = await (await fetch('data/index.json?t=' + Date.now())).json();
+    const runs = idx.runs || [];
+    runSelect.innerHTML = '';
+    runs.forEach(r => {
+      const opt = el('option', null, `${r.collected_at || r.run_id} (${r.engine || ''})`);
+      opt.value = r.path;
+      runSelect.appendChild(opt);
+    });
+    runSelect.onchange = () => loadPath(runSelect.value);
+    if (runs.length) await loadPath(runs[0].path);
+    else await loadPath('data/latest.json');
+  } catch {
+    try {
+      await loadPath('data/latest.json');
+    } catch {
+      app.innerHTML = '<div class="empty">아직 수집된 트렌드 리포트가 없습니다. 첫 워크플로우 실행을 기다려 주세요.</div>';
+    }
+  }
+}
+boot();
+</script>
+</body>
+</html>
