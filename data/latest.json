@@ -1,7 +1,7 @@
 {
- "run_id": "20261207-1454",
- "collected_at": "2026-12-07 14:54 KST",
- "collected_iso": "2026-12-07T14:54:12.039366+09:00",
+ "run_id": "20261207-1457",
+ "collected_at": "2026-12-07 14:57 KST",
+ "collected_iso": "2026-12-07T14:57:43.520814+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -69,9 +69,9 @@
   {
    "keyword": "윤석열",
    "traffic": "2000+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRILjiU5H29GUjQbB_sacSKeMm_PK94I6iyxGvJcpgruvAUo4FFoyIzWGGGEdw",
-   "news_headline": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
-   "news_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTn98Wfiw1cTfnMKWpGRWJz-wygU6sxt5KRKEPB-yoY9dBHqZP02L9zeZAP8Po",
+   "news_headline": "‘평양 무인기’ 윤석열, 2심 징역 23년 불복…대법원에 상고",
+   "news_url": "https://www.donga.com/news/Society/article/all/20261207/135154613/1",
    "published": "Sun, 6 Dec 2026 19:50:00 -0800"
   },
   {
@@ -140,7 +140,7 @@
    "id": "E_H5SyBlq4Y",
    "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
    "channel": "다정한별자리",
-   "views": 748,
+   "views": 744,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/E_H5SyBlq4Y/hqdefault.jpg",
@@ -220,7 +220,7 @@
    "id": "N9eiD9tnARU",
    "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 28,
+   "views": 23,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/N9eiD9tnARU/hqdefault.jpg",
@@ -269,26 +269,6 @@
  ],
  "community": {
   "theqoo": [
-   {
-    "source": "theqoo",
-    "title": "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
-    "url": "https://theqoo.net/hot/4277558180"
-   },
-   {
-    "source": "theqoo",
-    "title": "[🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)",
-    "url": "https://theqoo.net/hot/3176100535"
-   },
-   {
-    "source": "theqoo",
-    "title": "공지가 길다면 한번씩 눌러서 읽어주시면 됩니다.",
-    "url": "https://theqoo.net/hot/2984500576"
-   },
-   {
-    "source": "theqoo",
-    "title": "◤더쿠 이용 규칙◢ [260812 기사뉴스 저작권법 침해 강력 제재]",
-    "url": "https://theqoo.net/hot/1383792790"
-   },
    {
     "source": "theqoo",
     "title": "4덬하고 92덬하고 122덬 빼고 요즘 30대는 정말 다 듣는다는 소리.jpg",
@@ -343,6 +323,26 @@
     "source": "theqoo",
     "title": "융통성 없다고 스레드 난리난 맥도날드 직원",
     "url": "https://theqoo.net/hot/4430048084"
+   },
+   {
+    "source": "theqoo",
+    "title": "실시간 공개되어 난리난 뉴욕 흑인-아시안 폭력 사건(오늘자 다른 뉴스)",
+    "url": "https://theqoo.net/hot/4429996035"
+   },
+   {
+    "source": "theqoo",
+    "title": "감히 아시안 주제에 흑인을 가해자라며 욕하다니, 앞으로는 모든 아시안 상점을 보이콧하겠다!",
+    "url": "https://theqoo.net/hot/4429946282"
+   },
+   {
+    "source": "theqoo",
+    "title": "핫게간 태연한테 탈룰라 당한 팬 정체...gif",
+    "url": "https://theqoo.net/hot/4429903373"
+   },
+   {
+    "source": "theqoo",
+    "title": "[속보] 한준호 \"학벌로 사람 평가하는 사회 시선서 자유롭지 못했다\"",
+    "url": "https://theqoo.net/hot/4429899428"
    }
   ],
   "clien": [
@@ -503,51 +503,43 @@
    ]
   }
  ],
- "emerging_memes": [
-  {
-   "term": "서장훈",
-   "today_count": 2,
-   "past_avg": 0.29,
-   "surge_ratio": 2.55,
-   "score": 2.8
-  }
- ],
+ "emerging_memes": [],
  "insights": {
   "engine": "llama-cli",
   "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
-  "elapsed_s": 61.8,
-  "headline": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+  "elapsed_s": 71.7,
+  "headline": "1줄 매거진 헤드라인",
   "key_issues": [
    "서장훈",
-   "IMF 직후",
-   "양재역 빌딩 매물",
+   "유방암",
+   "이더리움",
    "서장훈 — IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로"
   ],
   "meme_signals": [
-   "◤필독◢ [로그인 보안 강화]",
-   "[🚨필독🚨] 비밀번호 변경 권장",
-   "공지가 길다면 한번씩 눌러서 읽어주시면 됩니다.",
-   "◤더쿠 이용 규칙◢ [260812 기사뉴스 저작권법 침해 강력 제재]"
+   "4 dreaded 92 dreaded 122 dreaded 요즘 30대는 정말 다 듣는다는 소리",
+   "결혼한지 세 달 됐는데 관리사무소에서 연락올 정도로 싸웠어",
+   "4덬하고 92덬하고 122덬 빼고 요즘 30대는 정말 다 듣는다는 소리.jpg",
+   "나이들수록 생리주기가 짧아지는 이유"
   ],
   "video_community": [
    "[유거미TV] 12월6일 라이브 방송",
    "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
-   "프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵",
+   "프랑스 인기급상승 1위 휩쓴 한국 3분영상",
    "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가 (유거미TV)"
   ],
   "shopping_search": [
    "주식피해지원금",
    "무치지치",
-   "서장훈 와이프",
-   "서장훈의 이웃집 백만장자 시즌2"
+   "엔솔 사이버 공격",
+   "서장훈 → 서장훈 와이프, 서장훈의 이웃집 백만장자 시즌2, 서장훈 나무위키"
   ],
   "cross_keywords": [
+   "윤석열",
    "서장훈",
-   "IMF 직후",
-   "양재역 빌딩 매물",
-   "서장훈 와이프",
-   "서장훈의 이웃집 백만장자 시즌2",
-   "서장훈 백만장자"
+   "유방암",
+   "이더리움",
+   "주식피해지원금",
+   "무치지치"
   ]
  }
 }

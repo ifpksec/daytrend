@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 14:54 KST",
+ "updated_at": "2026-12-07 14:57 KST",
  "runs": [
+  {
+   "run_id": "20261207-1457",
+   "collected_at": "2026-12-07 14:57 KST",
+   "headline": "1줄 매거진 헤드라인",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1457.json"
+  },
   {
    "run_id": "20261207-1454",
    "collected_at": "2026-12-07 14:54 KST",
