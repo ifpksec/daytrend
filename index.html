@@ -168,6 +168,17 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .tab-btn.on{background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:600}
 .more-btn{background:none;border:none;font-size:12px;color:var(--acc);cursor:pointer;padding:0;font-weight:600}
 .more-btn:hover{text-decoration:underline}
+.jump-bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;background:var(--bg);border-bottom:1px solid var(--line);margin-bottom:8px}
+.jump-links{display:flex;flex-wrap:wrap;gap:6px}
+.jump-pill{height:28px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:12px;cursor:pointer;display:inline-flex;align-items:center}
+.jump-pill:hover{border-color:var(--fg)}
+.ev-filter{height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:12.5px;min-width:170px}
+.ev-filter:focus{outline:none;border-color:var(--acc)}
+.brief-hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px}
+.brief-hd-l{display:flex;align-items:baseline;gap:8px}
+.rel-ins{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.rel-ins-lbl{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--acc);text-transform:uppercase}
+.rel-ins ul{margin:0;padding-left:16px;display:flex;flex-direction:column;gap:5px;font-size:13.5px}
 </style>
 </head>
 <body>
@@ -211,6 +222,7 @@ let ALL_RUNS = [];
 let ARCH_DAY = '';
 let ARCH_PAGE = 1;
 let EVIDENCE_TAB = 'overview';
+let EVIDENCE_QUERY = '';
 const DAYS_PER_PAGE = 7;
 
 function el(tag, cls, text) {
@@ -471,6 +483,26 @@ function renderDetail(key) {
     reader.appendChild(cb);
   }
 
+  const insObj = d.insights || {};
+  const insPool = [
+    ...(insObj.key_issues || []),
+    ...(insObj.meme_signals || []),
+    ...(insObj.video_community || []),
+    ...(insObj.shopping_search || []),
+    ...(insObj.bm_actions || []),
+    ...(insObj.analyst_actions || []),
+  ];
+  const qTokens = item.title.split(/[\s,·—#()\[\]]+/).filter(w => w.length >= 2).slice(0, 3);
+  const linkedIns = qTokens.length ? insPool.filter(line => qTokens.some(t => line.includes(t))).slice(0, 4) : [];
+  if (linkedIns.length) {
+    const ri = el('div', 'rel-ins');
+    ri.appendChild(el('span', 'rel-ins-lbl', '연결된 리포트 인사이트 · 액션'));
+    const ul = el('ul');
+    linkedIns.forEach(txt => ul.appendChild(el('li', null, txt)));
+    ri.appendChild(ul);
+    reader.appendChild(ri);
+  }
+
   const genericWords = new Set(['추천템','내돈내산','신상','인기','급상승','실시간','모음','특가','브랜드','2026','요즘','유행어','신조어','테스트']);
   const words = item.title.split(/[\s,·—#]+/).filter(w => w.length >= 2 && !genericWords.has(w)).slice(0, 4);
   let matches = words.length ? all.filter(x => x.key !== item.key && words.some(w => x.title.includes(w))).slice(0, 8) : [];
@@ -587,6 +619,7 @@ function renderMagazine() {
   const gridVideos = videoFeed.filter(x => !feat || x.key !== feat.key);
 
   const hero = el('section', 'hero');
+  hero.id = 'sec-summary';
   const hL = el('div');
   hL.appendChild(el('div', 'kicker', 'EXECUTIVE SUMMARY · 핵심 리서치 요약'));
   hL.appendChild(el('h2', 'hero-title', ins.headline || 'MZ 트렌드 리서치 결과 보고'));
@@ -647,15 +680,24 @@ function renderMagazine() {
   const hCol = el('div', 'hero-right');
   const hR = el('div', 'briefs');
   [
-    ['01', '유래 · SNS 밈 시그널', ins.meme_signals],
-    ['02', '소비 심리 · 바이럴 쇼핑', ins.key_issues],
-    ['03', '크리에이터 · 숏폼 확산', ins.video_community],
-    ['04', '검색 의도 · 활용 포인트', ins.shopping_search],
-  ].forEach(([num, lbl, arr]) => {
+    ['01', '유래 · SNS 밈 시그널', ins.meme_signals, 'signals'],
+    ['02', '소비 심리 · 바이럴 쇼핑', ins.key_issues, 'shopping'],
+    ['03', '크리에이터 · 숏폼 확산', ins.video_community, 'videos'],
+    ['04', '검색 의도 · 활용 포인트', ins.shopping_search, 'shopping'],
+  ].forEach(([num, lbl, arr, targetTab]) => {
     const bf = el('div', 'brief');
     const bhd = el('div', 'brief-hd');
-    bhd.appendChild(el('span', 'brief-num', num));
-    bhd.appendChild(el('span', 'brief-lbl', lbl));
+    const bhl = el('div', 'brief-hd-l');
+    bhl.appendChild(el('span', 'brief-num', num));
+    bhl.appendChild(el('span', 'brief-lbl', lbl));
+    bhd.appendChild(bhl);
+    const goEv = el('button', 'more-btn', '근거 →');
+    goEv.onclick = () => {
+      EVIDENCE_TAB = targetTab;
+      renderMagazine();
+      document.getElementById('sec-evidence')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    bhd.appendChild(goEv);
     bf.appendChild(bhd);
     const ul = el('ul');
     (arr && arr.length ? arr : ['데이터 없음']).forEach(x => {
@@ -688,6 +730,21 @@ function renderMagazine() {
     hCol.appendChild(pulse);
   }
   hero.appendChild(hCol);
+  const jb = el('div', 'jump-bar');
+  const jl = el('div', 'jump-links');
+  [
+    ['sec-summary', '01 요약 · 중심 밈'],
+    ['sec-actions', '02 마케터 · 애널리스트'],
+    ['sec-evidence', '03 근거 데이터'],
+    ['sec-archive', '04 일별 아카이브'],
+  ].forEach(([sid, slbl]) => {
+    const p = el('button', 'jump-pill', slbl);
+    p.onclick = () => document.getElementById(sid)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    jl.appendChild(p);
+  });
+  jb.appendChild(jl);
+  app.appendChild(jb);
+
   app.appendChild(hero);
 
   const cov = el('div', 'cov-strip');
@@ -714,6 +771,7 @@ function renderMagazine() {
 
   if ((ins.bm_actions && ins.bm_actions.length) || (ins.analyst_actions && ins.analyst_actions.length)) {
     const actGrid = el('div', 'cols2');
+    actGrid.id = 'sec-actions';
     [
       ['BM ACTION · 브랜드 마케팅 시사점', '실무 적용 · 리스크 통제', ins.bm_actions],
       ['ANALYST NOTE · 트렌드 판별', '신호 강도 · 지속성', ins.analyst_actions],
@@ -740,39 +798,60 @@ function renderMagazine() {
   }
 
   const lHead = el('div', 'layer-hd');
+  lHead.id = 'sec-evidence';
   lHead.appendChild(el('span', 'layer-lbl', 'LAYER 02 · EVIDENCE MATRIX · 근거 데이터 구조화'));
   const tBar = el('div', 'tab-bar');
+  const qNorm = EVIDENCE_QUERY.trim().toLowerCase();
+  const matchQ = (it) => !qNorm || String(it.title || '').toLowerCase().includes(qNorm) || String(it.meta || '').toLowerCase().includes(qNorm);
+  const fVideos = gridVideos.filter(matchQ);
+  const fShop = (sbItems.length ? sbItems : gtItems).filter(matchQ);
+  const fComm = cmItems.filter(matchQ);
+  const fBuzz = bzItems.concat(memeItems).filter(matchQ);
+  const fX = xItems.filter(matchQ);
   [
     ['overview', '핵심 요약 (각 4~6건)'],
-    ['videos', `PART 01 · 영상 (${gridVideos.length})`],
-    ['shopping', `PART 02 · 쇼핑/핫딜 (${sbItems.length || gtItems.length})`],
-    ['community', `PART 03 · 커뮤니티 (${cmItems.length})`],
-    ['signals', `PART 04 · SNS/유행어 (${xItems.length + bzItems.length + memeItems.length})`],
+    ['videos', `PART 01 · 영상 (${fVideos.length})`],
+    ['shopping', `PART 02 · 쇼핑/핫딜 (${fShop.length})`],
+    ['community', `PART 03 · 커뮤니티 (${fComm.length})`],
+    ['signals', `PART 04 · SNS/유행어 (${fX.length + fBuzz.length})`],
   ].forEach(([tid, tlbl]) => {
     const tb = el('button', 'tab-btn' + (EVIDENCE_TAB === tid ? ' on' : ''), tlbl);
     tb.onclick = () => { EVIDENCE_TAB = tid; renderMagazine(); };
     tBar.appendChild(tb);
   });
+  const qInput = document.createElement('input');
+  qInput.type = 'search';
+  qInput.className = 'ev-filter';
+  qInput.placeholder = '근거 키워드 필터...';
+  qInput.value = EVIDENCE_QUERY;
+  qInput.oninput = (e) => {
+    EVIDENCE_QUERY = e.target.value;
+    const pos = e.target.selectionStart;
+    renderMagazine();
+    const ni = document.querySelector('.ev-filter');
+    if (ni) { ni.focus(); try { ni.setSelectionRange(pos, pos); } catch {} }
+  };
+  tBar.appendChild(qInput);
   lHead.appendChild(tBar);
   app.appendChild(lHead);
 
   const isOv = EVIDENCE_TAB === 'overview';
 
-  if (gridVideos.length && (isOv || EVIDENCE_TAB === 'videos')) {
+  if (fVideos.length && (isOv || EVIDENCE_TAB === 'videos')) {
     const vSec = el('section');
     const vHd = el('div', 'sec-hd');
     vHd.appendChild(el('h2', null, 'PART 01 · 바이럴 쇼핑 · 하울 리서치'));
     const vRight = el('div', 'mast-nav');
     vRight.appendChild(el('span', 'sec-sub', '크리에이터 검증 추천템 · 내돈내산'));
-    if (isOv && gridVideos.length > 4) {
-      const mb = el('button', 'more-btn', `전체 ${gridVideos.length}건 →`);
+    if (isOv && fVideos.length > 4) {
+      const mb = el('button', 'more-btn', `전체 ${fVideos.length}건 →`);
       mb.onclick = () => { EVIDENCE_TAB = 'videos'; renderMagazine(); };
       vRight.appendChild(mb);
     }
     vHd.appendChild(vRight);
     vSec.appendChild(vHd);
     const vg = el('div', 'vgrid');
-    gridVideos.slice(0, isOv ? 4 : 12).forEach(it => {
+    fVideos.slice(0, isOv ? 4 : 12).forEach(it => {
       const vc = el('article', 'vcard');
       const vt = el('div', 'vthumb');
       if (it.image) {
@@ -814,7 +893,7 @@ function renderMagazine() {
       h1.appendChild(el('h2', null, sbItems.length ? 'PART 02 · 베스트 쇼핑 키워드 · 핫딜' : 'PART 02 · 실시간 검색 · 이슈'));
       const s1R = el('div', 'mast-nav');
       s1R.appendChild(el('span', 'sec-sub', sbItems.length ? sbSub : 'Google Trends KR'));
-      if (isOv && (sbItems.length || gtItems.length) > 6) {
+      if (isOv && fShop.length > 6) {
         const mb = el('button', 'more-btn', '전체 →');
         mb.onclick = () => { EVIDENCE_TAB = 'shopping'; renderMagazine(); };
         s1R.appendChild(mb);
@@ -822,7 +901,7 @@ function renderMagazine() {
       h1.appendChild(s1R);
       s1.appendChild(h1);
       const l1 = el('div', 'ed-list');
-      (sbItems.length ? sbItems : gtItems).slice(0, isOv ? 6 : 16).forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
+      fShop.slice(0, isOv ? 6 : 16).forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
       s1.appendChild(l1);
       c2.appendChild(s1);
     }
@@ -834,7 +913,7 @@ function renderMagazine() {
       h2.appendChild(el('h2', null, 'PART 03 · 커뮤니티 반응 표본'));
       const s2R = el('div', 'mast-nav');
       s2R.appendChild(el('span', 'sec-sub', cmSrcs.length ? cmSrcs.join(' · ') : 'community'));
-      if (isOv && cmItems.length > 6) {
+      if (isOv && fComm.length > 6) {
         const mb = el('button', 'more-btn', '전체 →');
         mb.onclick = () => { EVIDENCE_TAB = 'community'; renderMagazine(); };
         s2R.appendChild(mb);
@@ -842,23 +921,23 @@ function renderMagazine() {
       h2.appendChild(s2R);
       s2.appendChild(h2);
       const l2 = el('div', 'ed-list');
-      cmItems.slice(0, isOv ? 6 : 16).forEach((it, idx) => l2.appendChild(editorialRow(it, idx + 1)));
+      fComm.slice(0, isOv ? 6 : 16).forEach((it, idx) => l2.appendChild(editorialRow(it, idx + 1)));
       s2.appendChild(l2);
       c2.appendChild(s2);
     }
     app.appendChild(c2);
   }
 
-  if ((isOv || EVIDENCE_TAB === 'signals') && (xItems.length || bzItems.length || memeItems.length)) {
+  if ((isOv || EVIDENCE_TAB === 'signals') && (fX.length || fBuzz.length)) {
     const sGrid = el('div', isOv ? 'cols2' : '');
-    if (bzItems.length || memeItems.length) {
+    if (fBuzz.length) {
       const mSec = el('section');
       const mHd = el('div', 'sec-hd');
       mHd.appendChild(el('h2', null, 'PART 04 · 오늘의 MZ 유행어 · 밈'));
       mHd.appendChild(el('span', 'sec-sub', '신조어 · 언급 급증'));
       mSec.appendChild(mHd);
       const sw = el('div', 'surge-wrap');
-      bzItems.concat(memeItems).slice(0, isOv ? 8 : 30).forEach(it => {
+      fBuzz.slice(0, isOv ? 8 : 30).forEach(it => {
         const sp = el('div', 'surge-pill');
         sp.onclick = () => openDetail(it);
         sp.appendChild(el('span', 'surge-term', it.title));
@@ -869,14 +948,14 @@ function renderMagazine() {
       mSec.appendChild(sw);
       sGrid.appendChild(mSec);
     }
-    if (xItems.length) {
+    if (fX.length) {
       const xSec = el('section');
       const xHd = el('div', 'sec-hd');
       xHd.appendChild(el('h2', null, 'X (Twitter) 실시간 버즈'));
-      xHd.appendChild(el('span', 'sec-sub', 'Korea Top ' + xItems.length));
+      xHd.appendChild(el('span', 'sec-sub', 'Korea Top ' + fX.length));
       xSec.appendChild(xHd);
       const xw = el('div', 'surge-wrap');
-      xItems.slice(0, isOv ? 8 : 20).forEach((it, idx) => {
+      fX.slice(0, isOv ? 8 : 20).forEach((it, idx) => {
         const sp = el('div', 'surge-pill');
         sp.onclick = () => openDetail(it);
         sp.appendChild(el('span', 'surge-stat', String(idx + 1).padStart(2, '0')));
@@ -909,6 +988,7 @@ function renderMagazine() {
     const pageDays = days.slice((ARCH_PAGE - 1) * DAYS_PER_PAGE, ARCH_PAGE * DAYS_PER_PAGE);
 
     const aSec = el('section');
+    aSec.id = 'sec-archive';
     const aHd = el('div', 'sec-hd');
     aHd.appendChild(el('h2', null, 'ARCHIVE · 일별 누적 리포트'));
     aHd.appendChild(el('span', 'sec-sub', `누적 ${days.length}일 · 총 ${ALL_RUNS.length}회 발행`));
