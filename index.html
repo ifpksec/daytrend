@@ -326,6 +326,14 @@ function normalizeItems(d) {
     image: '',
     url: x.url,
   })));
+  (d.mz_buzzwords || []).forEach(x => out.push({
+    key: 'bz:' + x.term,
+    channel: 'MZ 유행어 · 밈',
+    title: x.term,
+    meta: x.context || x.source_title || '실시간 MZ 유행어',
+    image: '',
+    url: x.url || ('https://search.naver.com/search.naver?query=' + encodeURIComponent(x.term + ' 뜻')),
+  }));
   (d.emerging_memes || []).forEach(x => out.push({
     key: 'meme:' + x.term,
     channel: '급등 키워드',
@@ -524,6 +532,7 @@ function renderMagazine() {
   const gtItems = all.filter(x => x.key.startsWith('gt:'));
   const xItems = all.filter(x => x.key.startsWith('x:'));
   const cmItems = all.filter(x => x.key.startsWith('cm:'));
+  const bzItems = all.filter(x => x.key.startsWith('bz:'));
   const memeItems = all.filter(x => x.key.startsWith('meme:'));
   const videoFeed = vvItems.length ? vvItems : ytItems.concat(ytsItems);
   const feat = videoFeed[0] || gtItems.find(x => x.image);
@@ -589,15 +598,15 @@ function renderMagazine() {
     hR.appendChild(bf);
   });
   hCol.appendChild(hR);
-  if (xItems.length || memeItems.length) {
+  if (xItems.length || bzItems.length || memeItems.length) {
     const pulse = el('div', 'hero-pulse');
     const phd = el('div', 'hero-pulse-hd');
     phd.appendChild(el('strong', null, 'OBSERVED SIGNALS · 포착된 SNS · 유행어'));
-    phd.appendChild(el('span', null, 'X · 급등어'));
+    phd.appendChild(el('span', null, 'X · 유행어 · 급등'));
     pulse.appendChild(phd);
     const pkw = el('div', 'kw-row');
     pkw.style.marginBottom = '0';
-    xItems.slice(0, 5).concat(memeItems.slice(0, 4)).forEach(it => {
+    bzItems.slice(0, 5).concat(xItems.slice(0, 4)).concat(memeItems.slice(0, 3)).forEach(it => {
       const sp = el('span', 'kw', it.title);
       sp.onclick = () => openDetail(it);
       pkw.appendChild(sp);
@@ -610,14 +619,14 @@ function renderMagazine() {
 
   const cov = el('div', 'cov-strip');
   cov.appendChild(el('span', 'cov-lbl', 'RESEARCH SCOPE'));
-  const totalSamples = sbItems.length + videoFeed.length + xItems.length + cmItems.length + memeItems.length + gtItems.length;
+  const totalSamples = sbItems.length + videoFeed.length + xItems.length + cmItems.length + bzItems.length + memeItems.length + gtItems.length;
   [
     ['총 수집 표본', totalSamples + '건'],
     ['바이럴 영상', videoFeed.length + '건'],
     ['쇼핑 키워드', (sbItems.length || gtItems.length) + '건'],
     ['X 실시간 버즈', xItems.length + '건'],
     ['커뮤니티', cmItems.length + '건'],
-    ['급등 밈', memeItems.length + '건'],
+    ['유행어 · 밈', (bzItems.length + memeItems.length) + '건'],
   ].forEach(([k, v]) => {
     const sp = el('span');
     sp.innerHTML = k + ' <strong>' + v + '</strong>';
@@ -711,18 +720,19 @@ function renderMagazine() {
     app.appendChild(xSec);
   }
 
-  if (memeItems.length) {
+  if (bzItems.length || memeItems.length) {
     const mSec = el('section');
     const mHd = el('div', 'sec-hd');
-    mHd.appendChild(el('h2', null, 'PART 05 · 신조어 · 급등 키워드 분석'));
-    mHd.appendChild(el('span', 'sec-sub', '언급 빈도 급증'));
+    mHd.appendChild(el('h2', null, 'PART 05 · 오늘의 MZ 유행어 · 밈 · 급등 키워드'));
+    mHd.appendChild(el('span', 'sec-sub', '신조어 · 바이럴 밈 · 언급 급증'));
     mSec.appendChild(mHd);
     const sw = el('div', 'surge-wrap');
-    memeItems.forEach(it => {
+    bzItems.concat(memeItems).forEach(it => {
       const sp = el('div', 'surge-pill');
       sp.onclick = () => openDetail(it);
       sp.appendChild(el('span', 'surge-term', it.title));
-      sp.appendChild(el('span', 'surge-stat', it.meta));
+      if (it.key.startsWith('meme:')) sp.appendChild(el('span', 'surge-stat', it.meta));
+      else sp.appendChild(el('span', 'surge-stat', '유행어'));
       sp.appendChild(makePinBtn(it));
       sw.appendChild(sp);
     });
