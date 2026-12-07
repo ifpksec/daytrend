@@ -1,7 +1,7 @@
 {
- "run_id": "20261207-1433",
- "collected_at": "2026-12-07 14:33 KST",
- "collected_iso": "2026-12-07T14:33:38.148845+09:00",
+ "run_id": "20261207-1436",
+ "collected_at": "2026-12-07 14:36 KST",
+ "collected_iso": "2026-12-07T14:36:08.266369+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -37,8 +37,8 @@
   {
    "keyword": "이더리움",
    "traffic": "200+",
-   "news_headline": "미국 이더리움 현물 ETF 7,000만 달러 순유출…닷새간 3억 6,470만 달러",
-   "news_url": "https://www.jemin.com/news/articleView.html?idxno=850159",
+   "news_headline": "이더리움 가격이 11% 상승",
+   "news_url": "https://kr.investing.com/news/cryptocurrency-news/article-2200660",
    "published": "Sun, 6 Dec 2026 20:20:00 -0800"
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "keyword": "송혜교",
-   "traffic": "200+",
+   "traffic": "500+",
    "news_headline": "송혜교 브이로그에 포착된 '세계 첫사랑' 소피 마르소…\"넌 최고야\" 극찬",
    "news_url": "https://www.chosun.com/entertainments/broadcast/2026/12/07/G44WKY3BMRSWEOJVMVTGIZDFMI/",
    "published": "Sun, 6 Dec 2026 19:20:00 -0800"
@@ -125,7 +125,7 @@
   {
    "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
    "channel": "다정한별자리",
-   "views": 653,
+   "views": 744,
    "likes": 0,
    "tags": [],
    "url": "https://www.youtube.com/watch?v=E_H5SyBlq4Y"
@@ -171,7 +171,7 @@
    "url": "https://www.youtube.com/watch?v=PCwhvQQt0Og"
   },
   {
-   "title": "League of Legends PC hot item currently skyrocketing in popularity",
+   "title": "리그오브레전드 pc 요즘 인기 급상승 중인 꿀템",
    "channel": "와우최저가",
    "views": 3,
    "likes": 0,
@@ -189,7 +189,7 @@
   {
    "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 28,
+   "views": 23,
    "likes": 0,
    "tags": [],
    "url": "https://www.youtube.com/watch?v=N9eiD9tnARU"
@@ -385,13 +385,13 @@
   "nate": [
    {
     "source": "nate",
-    "title": "[단독] 한준호 '조종사 시험 합격→실패'…말 바꾸기 논란",
-    "url": "https://news.nate.com/view/20261207n10368?mid=n1006"
+    "title": "환자 몸에 '락스' 섞어 주사…\"가해자, 옆에서 반응 지켜봤다\"",
+    "url": "https://news.nate.com/view/20261207n02283?mid=n1006"
    },
    {
     "source": "nate",
-    "title": "환자 몸에 '락스' 섞어 주사…\"가해자, 옆에서 반응 지켜봤다\"",
-    "url": "https://news.nate.com/view/20261207n02283?mid=n1006"
+    "title": "[단독] 한준호 '조종사 시험 합격→실패'…말 바꾸기 논란",
+    "url": "https://news.nate.com/view/20261207n10368?mid=n1006"
    },
    {
     "source": "nate",
@@ -400,13 +400,13 @@
    },
    {
     "source": "nate",
-    "title": "아유미 맞아? '고속 노화' 근황에 \"늙었다\" 댓글 쏟아졌다…\"리즈 찾고...",
-    "url": "https://news.nate.com/view/20261207n16197?mid=n1008"
+    "title": "한준호 \"학벌로 사람 평가하는 사회서 저도 자유롭지 못했다\"",
+    "url": "https://news.nate.com/view/20261207n09203?mid=n1006"
    },
    {
     "source": "nate",
-    "title": "한준호 \"학벌로 사람 평가하는 사회서 저도 자유롭지 못했다\"",
-    "url": "https://news.nate.com/view/20261207n09203?mid=n1006"
+    "title": "아유미 맞아? '고속 노화' 근황에 \"늙었다\" 댓글 쏟아졌다…\"리즈 찾고...",
+    "url": "https://news.nate.com/view/20261207n16197?mid=n1008"
    }
   ]
  },
@@ -456,144 +456,57 @@
  "emerging_memes": [
   {
    "term": "인기",
-   "today_count": 6,
-   "past_avg": 2.0,
-   "surge_ratio": 2.4,
-   "score": 4.67
-  },
-  {
-   "term": "인기급상승",
-   "today_count": 5,
-   "past_avg": 1.43,
-   "surge_ratio": 2.59,
-   "score": 4.65
+   "today_count": 7,
+   "past_avg": 2.86,
+   "surge_ratio": 2.09,
+   "score": 4.34
   },
   {
    "term": "급상승",
-   "today_count": 5,
-   "past_avg": 1.71,
-   "surge_ratio": 2.26,
-   "score": 4.05
+   "today_count": 6,
+   "past_avg": 2.43,
+   "surge_ratio": 2.05,
+   "score": 3.99
   },
   {
    "term": "인기 급상승",
-   "today_count": 5,
-   "past_avg": 1.71,
-   "surge_ratio": 2.26,
-   "score": 4.05
-  },
-  {
-   "term": "장민음악",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "트로트",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "신나는트로트",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "낭만트로트",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "가수장민",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "트로트 인기급상승",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "인기급상승 신나는트로트",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "신나는트로트 낭만트로트",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
-  },
-  {
-   "term": "낭만트로트 가수장민",
-   "today_count": 4,
-   "past_avg": 1.14,
-   "surge_ratio": 2.43,
-   "score": 3.92
+   "today_count": 6,
+   "past_avg": 2.43,
+   "surge_ratio": 2.05,
+   "score": 3.99
   },
   {
    "term": "요즘",
-   "today_count": 4,
-   "past_avg": 1.43,
-   "surge_ratio": 2.07,
-   "score": 3.34
-  },
-  {
-   "term": "한준호",
-   "today_count": 4,
-   "past_avg": 1.43,
-   "surge_ratio": 2.07,
-   "score": 3.34
+   "today_count": 5,
+   "past_avg": 2.0,
+   "surge_ratio": 2.0,
+   "score": 3.58
   }
  ],
  "insights": {
-  "engine": "rule-based",
-  "headline": "이더리움 · 윤석열 · 엔솔",
+  "engine": "llama-cli",
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "elapsed_s": 80.8,
+  "headline": "윤석열 재판 결과와 관련된 뉴스 인기 급상승",
   "key_issues": [
-   "이더리움",
-   "윤석열",
-   "엔솔",
-   "주식피해지원금",
-   "박진영"
+   "윤석열 재판 결과",
+   "윤석열 석방"
   ],
   "meme_signals": [
-   "인기(6회)",
-   "인기급상승(5회)",
-   "급상승(5회)",
-   "인기 급상승(5회)",
-   "장민음악(4회)",
-   "트로트(4회)"
+   "윤석열 재판 결과",
+   "윤석열 석방"
   ],
   "video_community": [
-   "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈",
-   "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
-   "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
-   "◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)",
-   "[🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)",
-   "혹시 한준호 이 사람 진짜 정신병 있나요?"
+   "윤석열 재판 결과",
+   "윤석열 석방"
   ],
   "shopping_search": [
-   "이더리움 → 이더리움 시세, 이더리움 전망, 이더리움 클래식",
-   "윤석열 → 윤석열 무죄, 윤석열 계엄, 윤석열 재판",
-   "엔솔 → lg엔솔, 엔솔 주가, 엔솔바이오",
-   "박진영 → 박진영 갓세븐, 박진영 나무위키, 박진영 배우"
+   "윤석열 재판 결과",
+   "윤석열 석방"
   ],
-  "markdown": "### 핵심 이슈\n- 이더리움\n- 윤석열\n- 엔솔\n- 주식피해지원금\n- 박진영\n- 무치지치\n\n### 급등 키워드·밈 신호\n- 인기(6회)\n- 인기급상승(5회)\n- 급상승(5회)\n- 인기 급상승(5회)\n- 장민음악(4회)\n- 트로트(4회)\n\n### 영상·커뮤니티 화제\n- [유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가야\" 한동훈 망했다 !! #안철수#홍준표#한동훈\n- 인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR\n- “프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응\n- ◤필독◢ [로그인 보안 강화] (인증메일 안오면 스팸함확인)\n- [🚨필독🚨] 비밀번호 변경 권장 (26.08.30 아이디 판매 유도관련 추가)\n- 혹시 한준호 이 사람 진짜 정신병 있나요?",
-  "elapsed_s": 71.3,
-  "fallback_reason": "Invalid control character at: line 1 column 140 (char 139) | raw=Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██ "
+  "cross_keywords": [
+   "윤석열 재판 결과",
+   "윤석열 석방"
+  ]
  }
 }

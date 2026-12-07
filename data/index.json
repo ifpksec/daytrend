@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 14:33 KST",
+ "updated_at": "2026-12-07 14:36 KST",
  "runs": [
+  {
+   "run_id": "20261207-1436",
+   "collected_at": "2026-12-07 14:36 KST",
+   "headline": "윤석열 재판 결과와 관련된 뉴스 인기 급상승",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1436.json"
+  },
   {
    "run_id": "20261207-1433",
    "collected_at": "2026-12-07 14:33 KST",
