@@ -44,7 +44,8 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:start}
 @media (max-width:920px){.hero{grid-template-columns:1fr;gap:24px}}
 .kicker{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
-.hero-title{font-family:var(--serif);font-size:clamp(24px,3.1vw,36px);line-height:1.28;font-weight:700;letter-spacing:-.02em;margin:0 0 18px}
+.hero-title{font-family:var(--serif);font-size:clamp(24px,3.1vw,36px);line-height:1.28;font-weight:700;letter-spacing:-.02em;margin:0 0 12px}
+.hero-deck{font-size:15px;line-height:1.6;color:var(--mut);margin:0 0 18px}
 .kw-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 .kw{font-size:12px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--fg);cursor:pointer;transition:background .15s}
 .kw:hover{background:var(--line)}
@@ -253,6 +254,18 @@ function normalizeItems(d) {
       url: x.url || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(x.title)),
     });
   });
+  (d.youtube_shorts || []).forEach(x => {
+    const vid = x.id || ytIdOf(x.url);
+    out.push({
+      key: 'yts:' + (x.url || x.title),
+      channel: 'YouTube Shorts',
+      title: x.title,
+      meta: [x.channel, x.views ? x.views.toLocaleString() + '회' : ''].filter(Boolean).join(' · '),
+      vid,
+      image: x.thumb || (vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : ''),
+      url: x.url || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(x.title)),
+    });
+  });
   (d.x_trends || []).forEach((x, idx) => out.push({
     key: 'x:' + x.keyword,
     channel: 'X (Twitter)',
@@ -439,6 +452,7 @@ function renderMagazine() {
   const ins = d.insights || {};
   const all = normalizeItems(d);
   const ytItems = all.filter(x => x.key.startsWith('yt:'));
+  const ytsItems = all.filter(x => x.key.startsWith('yts:'));
   const gtItems = all.filter(x => x.key.startsWith('gt:'));
   const xItems = all.filter(x => x.key.startsWith('x:'));
   const cmItems = all.filter(x => x.key.startsWith('cm:'));
@@ -449,6 +463,7 @@ function renderMagazine() {
   const hL = el('div');
   hL.appendChild(el('div', 'kicker', 'ISSUE BRIEFING'));
   hL.appendChild(el('h2', 'hero-title', ins.headline || '오늘의 트렌드 브리핑'));
+  if (ins.deck) hL.appendChild(el('p', 'hero-deck', ins.deck));
   if (ins.cross_keywords && ins.cross_keywords.length) {
     const kw = el('div', 'kw-row');
     ins.cross_keywords.forEach(k => {
@@ -504,7 +519,7 @@ function renderMagazine() {
     vHd.appendChild(el('span', 'sec-sub', 'YouTube 인기 급상승'));
     vSec.appendChild(vHd);
     const vg = el('div', 'vgrid');
-    ytItems.slice(0, 12).forEach(it => {
+    ytItems.slice(0, 8).concat(ytsItems.slice(0, 4)).forEach(it => {
       const vc = el('article', 'vcard');
       const vt = el('div', 'vthumb');
       if (it.image) {

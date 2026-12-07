@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 15:01 KST",
+ "updated_at": "2026-12-07 15:03 KST",
  "runs": [
+  {
+   "run_id": "20261207-1503",
+   "collected_at": "2026-12-07 15:03 KST",
+   "headline": "서장훈, 박용택, 유방암 등 오늘의 핫 이슈, 밈 트렌드와 함께 보는 유튜브 영상",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1503.json"
+  },
   {
    "run_id": "20261207-1501",
    "collected_at": "2026-12-07 15:01 KST",

@@ -1,7 +1,7 @@
 {
- "run_id": "20261207-1501",
- "collected_at": "2026-12-07 15:01 KST",
- "collected_iso": "2026-12-07T15:01:05.254734+09:00",
+ "run_id": "20261207-1503",
+ "collected_at": "2026-12-07 15:03 KST",
+ "collected_iso": "2026-12-07T15:03:02.003723+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -10,6 +10,10 @@
   "youtube_trending": {
    "ok": true,
    "count": 15
+  },
+  "youtube_shorts": {
+   "ok": true,
+   "count": 8
   },
   "x_trends": {
    "ok": true,
@@ -144,7 +148,7 @@
    "id": "E_H5SyBlq4Y",
    "title": "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
    "channel": "다정한별자리",
-   "views": 753,
+   "views": 744,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/E_H5SyBlq4Y/hqdefault.jpg",
@@ -224,7 +228,7 @@
    "id": "N9eiD9tnARU",
    "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 30,
+   "views": 23,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/N9eiD9tnARU/hqdefault.jpg",
@@ -269,6 +273,72 @@
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/JEY8BtbAvlE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=JEY8BtbAvlE"
+  }
+ ],
+ "youtube_shorts": [
+  {
+   "id": "GGuX8KV6SEA",
+   "title": "🌈종이접기 인기 쇼츠 모음집 / Origami Shorts Compilation🌈",
+   "channel": "Jina World 지나쌤",
+   "views": 112140,
+   "thumb": "https://i.ytimg.com/vi/GGuX8KV6SEA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=GGuX8KV6SEA"
+  },
+  {
+   "id": "ftytrByeEnk",
+   "title": "The toilet is clogged!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 1240710,
+   "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
+  },
+  {
+   "id": "vshP7U5GDPk",
+   "title": "#shorts 공룡 아파트 4 | 층간소음 공룡은 누구!? | 공룡동요 | 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 1271379,
+   "thumb": "https://i.ytimg.com/vi/vshP7U5GDPk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vshP7U5GDPk"
+  },
+  {
+   "id": "U_doBxy_qw8",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 7950737,
+   "thumb": "https://i.ytimg.com/vi/U_doBxy_qw8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=U_doBxy_qw8"
+  },
+  {
+   "id": "LCKmS19VF8g",
+   "title": "#shorts 슈퍼방귀가족 미운 내동생 | 방귀쟁이 동생 | 가족동요 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 503249784,
+   "thumb": "https://i.ytimg.com/vi/LCKmS19VF8g/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LCKmS19VF8g"
+  },
+  {
+   "id": "EFQoLdMkxYw",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 576944,
+   "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
+  },
+  {
+   "id": "WBS87xj2VIg",
+   "title": "아기상어 핑크퐁 와플 #shorts",
+   "channel": "핑크퐁! 아기상어 올리",
+   "views": 41826858,
+   "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
+  },
+  {
+   "id": "gVP9w0WaAgo",
+   "title": "리센느 원이, 올해 최고 인기 유튜버 선정 [잇슈 컬처] / KBS 2026.12.03.",
+   "channel": "KBS News",
+   "views": 174898,
+   "thumb": "https://i.ytimg.com/vi/gVP9w0WaAgo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=gVP9w0WaAgo"
   }
  ],
  "x_trends": [
@@ -511,13 +581,13 @@
   "nate": [
    {
     "source": "nate",
-    "title": "[단독] 한준호 '조종훈련생 시험 합격→실패'…말 바꾸기 논란",
-    "url": "https://news.nate.com/view/20261207n10368?mid=n1006"
+    "title": "환자 몸에 '락스' 섞어 주사…\"가해자, 옆에서 반응 지켜봤다\"",
+    "url": "https://news.nate.com/view/20261207n02283?mid=n1006"
    },
    {
     "source": "nate",
-    "title": "환자 몸에 '락스' 섞어 주사…\"가해자, 옆에서 반응 지켜봤다\"",
-    "url": "https://news.nate.com/view/20261207n02283?mid=n1006"
+    "title": "[단독] 한준호 '조종사 시험 합격→실패'…말 바꾸기 논란",
+    "url": "https://news.nate.com/view/20261207n10368?mid=n1006"
    },
    {
     "source": "nate",
@@ -589,16 +659,116 @@
    ]
   }
  ],
- "emerging_memes": [],
+ "emerging_memes": [
+  {
+   "term": "shorts",
+   "today_count": 6,
+   "past_avg": 0.0,
+   "surge_ratio": 12.0,
+   "score": 23.35
+  },
+  {
+   "term": "어린이",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "인기동요",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "티디키즈",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "어린이 인기동요",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "인기동요 티디키즈",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Catch",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "the",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Siren",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Thief",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Catch the",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "the Siren",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Siren Thief",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "Thief shorts",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  }
+ ],
  "insights": {
   "engine": "llama-cli",
-  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
-  "elapsed_s": 34.1,
-  "headline": "올해의 트렌드와 이슈",
+  "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+  "elapsed_s": 239.6,
+  "headline": "서장훈, 박용택, 유방암 등 오늘의 핫 이슈, 밈 트렌드와 함께 보는 유튜브 영상",
+  "deck": "오늘의 주요 이슈는 서장훈의 부동산 소식, 박용택의 불꽃야구 논란, 유방암 치료법 등으로 가득 차 있습니다. 또한, 밈 트렌드에서는 어린이 인기동요와 유명인사들의 논란이 주목받고 있습니다. 유튜브에서는 트로트 가수들의 인기 급상승 동영상이 대거 등장하고 있습니다.",
   "key_issues": [
-   "서장훈의 재산",
-   "박용택과의 논란",
-   "유방암 연구",
+   "서장훈, IMF 직후 28억에 샀는데 450억…양재역 빌딩 매물로",
+   "박용택, 강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
+   "유방암, 셀트리온 '허쥬마 피하주사 제형' 임상 1상서 동등성 입증",
    "서장훈 — IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로"
   ],
   "meme_signals": [
@@ -608,16 +778,16 @@
    "X: ì¸ì´ì½í¨ì¤"
   ],
   "video_community": [
-   "프랑스 인기급상승 영상",
-   "장민의 신나는 트로트",
-   "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가 (유거미TV)",
-   "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR (옥돌이okdol)"
+   "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언",
+   "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
+   "“프랑스는 왜 한국처럼 못하나” 프랑스 인기급상승 1위 휩쓴 한국 3분영상에 유럽인들 발칵, 한국 사람들도 놀란 반응",
+   "[유거미TV] 12월6일 라이브 방송, 안철수 인기 급상승 '안풍', 이명박 폭탄 발언 \"단합 안되는 사람 떼놓고 가 (유거미TV)"
   ],
   "shopping_search": [
-   "서장훈 → 서장훈 와이프, 서장훈의 이웃집 백만장자 시즌2, 서장훈 나무위키",
-   "박용택 → 박용택 나무위키, 박용택 fa, 야구선수 박용택",
-   "유방암 → 유방암생존율, 유방암의증상, 유방암4기",
-   "이더리움 → 이더리움 시세, 이더리움 전망, 이더리움 클래식"
+   "서장훈 와이프",
+   "박용택 와이프",
+   "유방암생존율",
+   "서장훈 → 서장훈 와이프, 서장훈의 이웃집 백만장자 시즌2, 서장훈 나무위키"
   ],
   "cross_keywords": []
  }
