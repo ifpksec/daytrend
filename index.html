@@ -3,57 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>daytrend 트렌드 리포트</title>
+<title>DAYTREND · 6H Magazine</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 <style>
-:root{--bg:#f6f7f9;--fg:#15181d;--mut:#5d6672;--card:#fff;--line:#e2e5ea;--acc:#0a5fd8;--bad:#d33;--good:#18864b}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--fg:#e8ebef;--mut:#98a2ae;--card:#181c22;--line:#2a3039;--acc:#6aa5ff;--bad:#ff7b72;--good:#56d364}}
+:root{
+  --bg:#f4f2ed;--fg:#141413;--mut:#64635e;--card:#ffffff;--line:#e3dfd6;
+  --acc:#0a5fd8;--acc2:#d9480f;--good:#18864b;--bad:#c92a2a;--pin:#eab308;
+  --serif:"Georgia","Noto Serif KR",serif;
+  --sans:system-ui,-apple-system,"Segoe UI","Noto Sans KR",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#101215;--fg:#eceae4;--mut:#9c9a92;--card:#181b20;--line:#2a2e36;
+    --acc:#6aa5ff;--acc2:#ff8a4c;--good:#56d364;--bad:#ff7b72;--pin:#facc15;
+  }
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{max-width:1320px;margin:0 auto;padding:24px 16px 12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
-h1{margin:0;font-size:22px}
-header p{margin:4px 0 0;color:var(--mut);font-size:14px}
-.controls{display:flex;gap:8px;align-items:center}
-select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:14px}
-main{max-width:1320px;margin:0 auto;padding:8px 16px 48px;display:flex;flex-direction:column;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.card h2{margin:0 0 10px;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.masthead{border-bottom:2px solid var(--fg);padding:22px 0 14px;margin-bottom:22px}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.mast-main{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.brand{font-family:var(--serif);font-size:clamp(30px,4vw,46px);font-weight:800;letter-spacing:-.02em;line-height:1;margin:0}
+.brand span{color:var(--acc)}
+.mast-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,.pill-btn{padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
+.pill-btn.on{border-color:var(--pin);background:rgba(234,179,8,.14);font-weight:700}
+main{padding-bottom:64px;display:flex;flex-direction:column;gap:24px}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;grid-template-columns:1.15fr 1fr;gap:24px}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding:18px}}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2);margin-bottom:10px}
+.badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut);letter-spacing:0;text-transform:none}
 .badge.ok{color:var(--good);border-color:var(--good)}
 .badge.bad{color:var(--bad);border-color:var(--bad)}
-.headline{font-size:17px;font-weight:700;margin:0 0 12px;color:var(--acc)}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.subbox{border:1px solid var(--line);border-radius:10px;padding:12px}
-.subbox h3{margin:0 0 8px;font-size:14px;color:var(--acc)}
-.subbox ul{margin:0;padding-left:18px;font-size:13px;display:flex;flex-direction:column;gap:4px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;background:transparent}
-.chip strong{color:var(--acc)}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
-.rowlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.rowlist li{border-bottom:1px dashed var(--line);padding-bottom:6px;font-size:14px}
-.rowlist li:last-child{border-bottom:none;padding-bottom:0}
-.rowlist a{color:var(--fg);text-decoration:none}
-.rowlist a:hover{color:var(--acc);text-decoration:underline}
-.mut{color:var(--mut);font-size:12px}
-.empty{padding:48px 0;text-align:center;color:var(--mut)}
+.hero-title{font-family:var(--serif);font-size:clamp(22px,2.8vw,32px);line-height:1.25;margin:0 0 14px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;background:var(--bg);cursor:pointer;transition:border-color .15s}
+.chip:hover{border-color:var(--acc)}
+.hero-briefs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.hero-briefs{grid-template-columns:1fr}}
+.brief{border-top:2px solid var(--fg);padding-top:10px}
+.brief h3{margin:0 0 6px;font-size:13px;color:var(--acc);letter-spacing:.03em}
+.brief ul{margin:0;padding-left:16px;font-size:13px;display:flex;flex-direction:column;gap:4px}
+.pin-strip{background:var(--card);border:1px dashed var(--pin);border-radius:14px;padding:14px 18px}
+.pin-strip h2{margin:0 0 10px;font-size:14px;display:flex;align-items:center;gap:8px}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.col-6{grid-column:span 6}.col-4{grid-column:span 4}.col-8{grid-column:span 8}.col-12{grid-column:span 12}
+@media (max-width:960px){.col-6,.col-4,.col-8{grid-column:span 12}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.card-hd h2{margin:0;font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px}
+.story-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.story{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.story:last-child{border-bottom:none;padding-bottom:0}
+.story-main{flex:1;min-width:0;cursor:pointer}
+.story-main:hover .story-t{color:var(--acc)}
+.story-t{font-weight:600;font-size:14px;line-height:1.4}
+.story-m{font-size:12px;color:var(--mut);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pin-btn{flex-shrink:0;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12px;cursor:pointer;color:var(--mut)}
+.pin-btn.on{border-color:var(--pin);color:var(--pin);background:rgba(234,179,8,.14);font-weight:700}
+.detail-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.back-btn{align-self:flex-start;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
+.back-btn:hover{border-color:var(--acc)}
+.detail-title{font-family:var(--serif);font-size:clamp(22px,3vw,30px);margin:0;line-height:1.3}
+.detail-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+.empty{padding:60px 0;text-align:center;color:var(--mut)}
 </style>
 </head>
 <body>
-<header>
-  <div>
-    <h1>daytrend</h1>
-    <p>오전 4시 기준 6시간마다 최신 트렌드 수집 · llama-cli 인사이트</p>
-  </div>
-  <div class="controls">
-    <select id="runSelect" aria-label="실행 기록 선택"></select>
-  </div>
-</header>
-<main id="app"><div class="empty">불러오는 중…</div></main>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mast-top">
+      <span>6-HOUR TREND EDITION · 04:00 KST CYCLE</span>
+      <span id="metaTime">LOADING…</span>
+    </div>
+    <div class="mast-main">
+      <h1 class="brand">DAY<span>TREND</span></h1>
+      <div class="mast-ctl">
+        <button id="pinFilterBtn" class="pill-btn" onclick="togglePinFilter()">📌 핀 모아보기 (<span id="pinCount">0</span>)</button>
+        <select id="runSelect" aria-label="실행 회차 선택"></select>
+      </div>
+    </div>
+  </header>
+  <main id="app"><div class="empty">최신 트렌드 매거진을 불러오는 중…</div></main>
+</div>
 <script>
 const app = document.getElementById('app');
 const runSelect = document.getElementById('runSelect');
+const metaTime = document.getElementById('metaTime');
+const pinFilterBtn = document.getElementById('pinFilterBtn');
+const pinCountEl = document.getElementById('pinCount');
+
+let CURRENT = null;
+let PIN_ONLY = false;
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -62,135 +107,279 @@ function el(tag, cls, text) {
   return e;
 }
 
-function listCard(title, items, renderItem) {
-  const c = el('section', 'card');
-  const h = el('h2', null, title);
-  h.appendChild(el('span', 'badge', (items ? items.length : 0) + '건'));
-  c.appendChild(h);
-  if (!items || !items.length) {
-    c.appendChild(el('div', 'mut', '수집된 데이터 없음'));
+function getPins() {
+  try { return JSON.parse(localStorage.getItem('daytrend_pins') || '[]') || []; } catch { return []; }
+}
+function savePins(arr) {
+  try { localStorage.setItem('daytrend_pins', JSON.stringify(arr.slice(0, 80))); } catch {}
+  pinCountEl.textContent = arr.length;
+}
+function isPinned(key) {
+  return getPins().some(x => x.key === key);
+}
+function togglePin(item) {
+  let pins = getPins();
+  if (pins.some(x => x.key === item.key)) pins = pins.filter(x => x.key !== item.key);
+  else pins.unshift(Object.assign({ pinnedAt: new Date().toISOString() }, item));
+  savePins(pins);
+  render();
+}
+function togglePinFilter() {
+  PIN_ONLY = !PIN_ONLY;
+  pinFilterBtn.classList.toggle('on', PIN_ONLY);
+  if (location.hash.startsWith('#detail/')) location.hash = '';
+  render();
+}
+
+function openDetail(item) {
+  try { sessionStorage.setItem('daytrend_detail_' + item.key, JSON.stringify(item)); } catch {}
+  location.hash = '#detail/' + encodeURIComponent(item.key);
+}
+
+function makePinBtn(item) {
+  const b = el('button', 'pin-btn' + (isPinned(item.key) ? ' on' : ''), isPinned(item.key) ? '📌 핀됨' : '📌 핀');
+  b.onclick = (e) => { e.stopPropagation(); togglePin(item); };
+  return b;
+}
+
+function normalizeItems(d) {
+  const out = [];
+  (d.google_trends || []).forEach((x, i) => out.push({
+    key: 'gt:' + x.keyword,
+    channel: 'Google 급상승',
+    title: x.keyword,
+    meta: [x.traffic, x.news_headline].filter(Boolean).join(' · '),
+    url: x.news_url || ('https://www.google.com/search?q=' + encodeURIComponent(x.keyword)),
+    raw: x,
+  }));
+  (d.youtube_trending || []).forEach((x, i) => out.push({
+    key: 'yt:' + (x.url || x.title),
+    channel: 'YouTube 인기',
+    title: x.title,
+    meta: [x.channel, x.views ? x.views.toLocaleString() + '회' : ''].filter(Boolean).join(' · '),
+    url: x.url || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(x.title)),
+    raw: x,
+  }));
+  const comm = d.community || {};
+  ['theqoo', 'clien', 'nate'].forEach(src => (comm[src] || []).forEach(x => out.push({
+    key: 'cm:' + src + ':' + x.title,
+    channel: '커뮤니티 · ' + src,
+    title: x.title,
+    meta: src,
+    url: x.url,
+    raw: x,
+  })));
+  (d.emerging_memes || []).forEach(x => out.push({
+    key: 'meme:' + x.term,
+    channel: '급등 키워드',
+    title: x.term,
+    meta: `${x.today_count}회 출현 · 급등배수 x${x.surge_ratio} · 점수 ${x.score}`,
+    url: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(x.term),
+    raw: x,
+  }));
+  return out;
+}
+
+function renderDetail(key) {
+  const d = CURRENT;
+  if (!d) return;
+  const all = normalizeItems(d);
+  let item = all.find(x => x.key === key) || getPins().find(x => x.key === key);
+  if (!item) {
+    try { item = JSON.parse(sessionStorage.getItem('daytrend_detail_' + key) || 'null'); } catch {}
+  }
+  app.innerHTML = '';
+  const card = el('section', 'detail-card');
+  const back = el('button', 'back-btn', '← 매거진 홈으로');
+  back.onclick = () => { location.hash = ''; };
+  card.appendChild(back);
+
+  if (!item) {
+    card.appendChild(el('div', 'empty', '항목을 찾을 수 없습니다.'));
+    app.appendChild(card);
+    return;
+  }
+
+  const kick = el('div', 'kicker', item.channel || 'DETAIL');
+  kick.appendChild(makePinBtn(item));
+  card.appendChild(kick);
+  card.appendChild(el('h2', 'detail-title', item.title));
+  if (item.meta) card.appendChild(el('div', 'mut', item.meta));
+
+  const acts = el('div', 'detail-actions');
+  if (item.url) {
+    const a = el('a', 'cta', '원문 / 검색 바로가기 ↗');
+    a.href = item.url; a.target = '_blank'; a.rel = 'noopener';
+    acts.appendChild(a);
+  }
+  const nq = el('a', 'pill-btn', '네이버 검색 ↗');
+  nq.href = 'https://search.naver.com/search.naver?query=' + encodeURIComponent(item.title);
+  nq.target = '_blank'; nq.rel = 'noopener'; nq.style.textDecoration = 'none';
+  acts.appendChild(nq);
+  card.appendChild(acts);
+
+  const words = item.title.split(/\s+/).filter(w => w.length >= 2).slice(0, 3);
+  const matches = all.filter(x => x.key !== item.key && words.some(w => x.title.includes(w))).slice(0, 12);
+  const mBox = el('div', 'card');
+  mBox.appendChild(el('div', 'card-hd')).appendChild(el('h2', null, '교차 채널 연관 항목 (' + matches.length + '건)'));
+  if (matches.length) {
+    const ul = el('ul', 'story-list');
+    matches.forEach(m => {
+      const li = el('li', 'story');
+      const main = el('div', 'story-main');
+      main.onclick = () => openDetail(m);
+      main.appendChild(el('div', 'story-t', `[${m.channel}] ${m.title}`));
+      if (m.meta) main.appendChild(el('div', 'story-m', m.meta));
+      li.appendChild(main);
+      li.appendChild(makePinBtn(m));
+      ul.appendChild(li);
+    });
+    mBox.appendChild(ul);
+  } else {
+    mBox.appendChild(el('div', 'mut', '동일 회차 내 교차 출현 항목 없음'));
+  }
+  card.appendChild(mBox);
+
+  const ac = (d.autocomplete || []).find(a => item.title.includes(a.seed) || a.seed.includes(item.title));
+  if (ac && ac.suggestions && ac.suggestions.length) {
+    const acBox = el('div', 'card');
+    acBox.appendChild(el('h2', null, '연관 검색어 확장 (' + ac.seed + ')'));
+    const cs = el('div', 'chips');
+    ac.suggestions.forEach(s => cs.appendChild(el('span', 'chip', s)));
+    acBox.appendChild(cs);
+    card.appendChild(acBox);
+  }
+
+  app.appendChild(card);
+}
+
+function storySection(title, items, colCls) {
+  const c = el('section', 'card ' + colCls);
+  const hd = el('div', 'card-hd');
+  const h2 = el('h2', null, title);
+  h2.appendChild(el('span', 'badge', items.length + '건'));
+  hd.appendChild(h2);
+  c.appendChild(hd);
+  if (!items.length) {
+    c.appendChild(el('div', 'mut', '표시할 항목 없음'));
     return c;
   }
-  const ul = el('ul', 'rowlist');
-  items.forEach(it => ul.appendChild(renderItem(it)));
+  const ul = el('ul', 'story-list');
+  items.forEach(it => {
+    const li = el('li', 'story');
+    const main = el('div', 'story-main');
+    main.onclick = () => openDetail(it);
+    main.appendChild(el('div', 'story-t', it.title));
+    if (it.meta) main.appendChild(el('div', 'story-m', it.meta));
+    li.appendChild(main);
+    li.appendChild(makePinBtn(it));
+    ul.appendChild(li);
+  });
   c.appendChild(ul);
   return c;
 }
 
-function renderReport(d) {
+function renderMagazine() {
+  const d = CURRENT;
+  if (!d) return;
   app.innerHTML = '';
+  const pins = getPins();
+  pinCountEl.textContent = pins.length;
+  metaTime.textContent = (d.collected_at || d.run_id || '') + ' · ' + ((d.insights || {}).engine || '');
+
+  if (pins.length) {
+    const ps = el('section', 'pin-strip');
+    const ph = el('h2', null, '📌 핀 포인트 (' + pins.length + ')');
+    ps.appendChild(ph);
+    const cs = el('div', 'chips');
+    pins.slice(0, 16).forEach(p => {
+      const ch = el('span', 'chip');
+      ch.textContent = p.title;
+      ch.onclick = () => openDetail(p);
+      cs.appendChild(ch);
+    });
+    ps.appendChild(cs);
+    app.appendChild(ps);
+  }
+
+  if (PIN_ONLY) {
+    const b = el('div', 'bento');
+    b.appendChild(storySection('📌 내가 핀한 트렌드', pins, 'col-12'));
+    app.appendChild(b);
+    return;
+  }
+
   const ins = d.insights || {};
-  const top = el('section', 'card');
-  const th = el('h2', null, 'AI 인사이트 · ' + (d.collected_at || d.run_id || ''));
-  th.appendChild(el('span', 'badge ok', ins.engine || 'unknown'));
-  if (ins.model) th.appendChild(el('span', 'badge', ins.model + (ins.elapsed_s ? ' · ' + ins.elapsed_s + 's' : '')));
-  top.appendChild(th);
-  if (ins.headline) top.appendChild(el('div', 'headline', ins.headline));
-
-  const g4 = el('div', 'grid4');
-  [
-    ['핵심 이슈', ins.key_issues],
-    ['초기 밈·바이럴 신호', ins.meme_signals],
-    ['영상·커뮤니티 화제', ins.video_community],
-    ['쇼핑·검색 의도', ins.shopping_search],
-  ].forEach(([label, arr]) => {
-    const b = el('div', 'subbox');
-    b.appendChild(el('h3', null, label));
-    const ul = el('ul');
-    (arr && arr.length ? arr : ['항목 없음']).forEach(x => ul.appendChild(el('li', null, x)));
-    b.appendChild(ul);
-    g4.appendChild(b);
-  });
-  top.appendChild(g4);
-
+  const hero = el('section', 'hero');
+  const hLeft = el('div');
+  const kick = el('div', 'kicker', 'LEAD BRIEF · ' + (ins.engine || 'llama-cli'));
+  if (ins.model) kick.appendChild(el('span', 'badge ok', ins.model + (ins.elapsed_s ? ' · ' + ins.elapsed_s + 's' : '')));
+  hLeft.appendChild(kick);
+  hLeft.appendChild(el('h2', 'hero-title', ins.headline || '오늘의 트렌드 브리핑'));
   if (ins.cross_keywords && ins.cross_keywords.length) {
     const cw = el('div', 'chips');
-    cw.style.marginTop = '12px';
-    ins.cross_keywords.forEach(k => cw.appendChild(el('span', 'chip', '# ' + k)));
-    top.appendChild(cw);
-  }
-  app.appendChild(top);
-
-  const stCard = el('section', 'card');
-  stCard.appendChild(el('h2', null, '수집 채널 상태 및 급등 키워드'));
-  const stChips = el('div', 'chips');
-  Object.entries(d.sources_status || {}).forEach(([k, v]) => {
-    const sp = el('span', 'badge ' + (v.ok ? 'ok' : 'bad'), `${k}: ${v.ok ? v.count + '건' : '실패'}`);
-    if (v.error) sp.title = v.error;
-    stChips.appendChild(sp);
-  });
-  stCard.appendChild(stChips);
-
-  if (d.emerging_memes && d.emerging_memes.length) {
-    const mc = el('div', 'chips');
-    mc.style.marginTop = '10px';
-    d.emerging_memes.forEach(m => {
-      const sp = el('span', 'chip');
-      const b = el('strong', null, m.term);
-      sp.appendChild(b);
-      sp.appendChild(document.createTextNode(` · ${m.today_count}회 (x${m.surge_ratio})`));
-      mc.appendChild(sp);
+    ins.cross_keywords.forEach(k => {
+      const ch = el('span', 'chip', '# ' + k);
+      ch.onclick = () => openDetail({ key: 'kw:' + k, channel: '교차 키워드', title: k, meta: 'AI 인사이트 교차 키워드', url: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(k) });
+      cw.appendChild(ch);
     });
-    stCard.appendChild(mc);
+    hLeft.appendChild(cw);
   }
-  app.appendChild(stCard);
+  const stRow = el('div', 'chips');
+  stRow.style.marginTop = '14px';
+  Object.entries(d.sources_status || {}).forEach(([k, v]) => {
+    stRow.appendChild(el('span', 'badge ' + (v.ok ? 'ok' : 'bad'), `${k}: ${v.ok ? v.count : 'err'}`));
+  });
+  hLeft.appendChild(stRow);
+  hero.appendChild(hLeft);
 
-  const g2 = el('div', 'grid2');
-  g2.appendChild(listCard('Google 급상승 (KR)', d.google_trends, it => {
-    const li = el('li');
-    if (it.news_url) {
-      const a = el('a', null, it.keyword);
-      a.href = it.news_url; a.target = '_blank'; a.rel = 'noopener';
-      li.appendChild(a);
-    } else {
-      li.appendChild(el('strong', null, it.keyword));
-    }
-    const meta = [it.traffic, it.news_headline].filter(Boolean).join(' · ');
-    if (meta) li.appendChild(el('div', 'mut', meta));
-    return li;
-  }));
+  const hRight = el('div', 'hero-briefs');
+  [
+    ['핵심 이슈', ins.key_issues],
+    ['초기 밈·바이럴', ins.meme_signals],
+    ['영상·커뮤니티', ins.video_community],
+    ['쇼핑·검색 의도', ins.shopping_search],
+  ].forEach(([lbl, arr]) => {
+    const bf = el('div', 'brief');
+    bf.appendChild(el('h3', null, lbl));
+    const ul = el('ul');
+    (arr && arr.length ? arr : ['데이터 없음']).forEach(x => ul.appendChild(el('li', null, x)));
+    bf.appendChild(ul);
+    hRight.appendChild(bf);
+  });
+  hero.appendChild(hRight);
+  app.appendChild(hero);
 
-  g2.appendChild(listCard('YouTube 인기 급상승 (KR)', d.youtube_trending, it => {
-    const li = el('li');
-    if (it.url) {
-      const a = el('a', null, it.title);
-      a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
-      li.appendChild(a);
-    } else {
-      li.appendChild(el('span', null, it.title));
-    }
-    const meta = [it.channel, it.views ? it.views.toLocaleString() + '회' : ''].filter(Boolean).join(' · ');
-    if (meta) li.appendChild(el('div', 'mut', meta));
-    return li;
-  }));
-
-  const comm = d.community || {};
-  const commItems = ['theqoo', 'clien', 'nate'].flatMap(k => comm[k] || []);
-  g2.appendChild(listCard('커뮤니티 · 이슈 랭킹', commItems, it => {
-    const li = el('li');
-    const a = el('a', null, `[${it.source}] ${it.title}`);
-    a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
-    li.appendChild(a);
-    return li;
-  }));
-
-  g2.appendChild(listCard('연관 검색어 확장 (Naver AC)', d.autocomplete, it => {
-    const li = el('li');
-    li.appendChild(el('strong', null, it.seed));
-    li.appendChild(el('div', 'mut', (it.suggestions || []).join(' · ')));
-    return li;
-  }));
-
-  app.appendChild(g2);
+  const all = normalizeItems(d);
+  const bento = el('div', 'bento');
+  bento.appendChild(storySection('Google 급상승 (KR)', all.filter(x => x.key.startsWith('gt:')), 'col-6'));
+  bento.appendChild(storySection('YouTube 인기 급상승 (KR)', all.filter(x => x.key.startsWith('yt:')), 'col-6'));
+  bento.appendChild(storySection('초기 밈 · 급등 키워드', all.filter(x => x.key.startsWith('meme:')), 'col-4'));
+  bento.appendChild(storySection('커뮤니티 · 이슈 랭킹', all.filter(x => x.key.startsWith('cm:')), 'col-8'));
+  app.appendChild(bento);
 }
+
+function render() {
+  if (!CURRENT) return;
+  if (location.hash.startsWith('#detail/')) {
+    const key = decodeURIComponent(location.hash.slice(8));
+    renderDetail(key);
+  } else {
+    renderMagazine();
+  }
+}
+
+window.addEventListener('hashchange', render);
 
 async function loadPath(path) {
   const r = await fetch(path + '?t=' + Date.now());
   if (!r.ok) throw new Error('HTTP ' + r.status);
-  renderReport(await r.json());
+  CURRENT = await r.json();
+  render();
 }
 
 async function boot() {
+  pinCountEl.textContent = getPins().length;
   try {
     const idx = await (await fetch('data/index.json?t=' + Date.now())).json();
     const runs = idx.runs || [];
@@ -200,15 +389,12 @@ async function boot() {
       opt.value = r.path;
       runSelect.appendChild(opt);
     });
-    runSelect.onchange = () => loadPath(runSelect.value);
+    runSelect.onchange = () => { location.hash = ''; loadPath(runSelect.value); };
     if (runs.length) await loadPath(runs[0].path);
     else await loadPath('data/latest.json');
   } catch {
-    try {
-      await loadPath('data/latest.json');
-    } catch {
-      app.innerHTML = '<div class="empty">아직 수집된 트렌드 리포트가 없습니다. 첫 워크플로우 실행을 기다려 주세요.</div>';
-    }
+    try { await loadPath('data/latest.json'); }
+    catch { app.innerHTML = '<div class="empty">아직 수집된 트렌드 리포트가 없습니다.</div>'; }
   }
 }
 boot();
