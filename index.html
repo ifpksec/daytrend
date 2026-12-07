@@ -11,19 +11,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fafaf8;--fg:#111110;--mut:#6b6a65;--card:#ffffff;--soft:#f2f1ed;--line:#e5e3dc;
+  --bg:#fafaf8;--fg:#111110;--mut:#5c5b56;--card:#ffffff;--soft:#f2f1ed;--line:#e5e3dc;
   --acc:#1d4ed8;--pin:#b45309;--pin-bg:rgba(180,83,9,.09);
   --serif:"Noto Serif KR",Georgia,serif;
   --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#0b0c0e;--fg:#f1f0ec;--mut:#8e8d87;--card:#131519;--soft:#1a1d23;--line:#24272f;
+    --bg:#0b0c0e;--fg:#f1f0ec;--mut:#a8a7a0;--card:#131519;--soft:#1a1d23;--line:#24272f;
     --acc:#60a5fa;--pin:#f59e0b;--pin-bg:rgba(245,158,11,.14);
   }
 }
 *{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:15px/1.65 var(--sans);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button,select{font:inherit;color:inherit}
 
@@ -31,7 +31,8 @@ button,select{font:inherit;color:inherit}
 @media (max-width:640px){.wrap{padding:0 16px}}
 
 .masthead{padding:28px 0 18px;border-bottom:1px solid var(--fg);margin-bottom:32px}
-.mast-meta{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+.mast-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+@media (max-width:640px){.mast-meta{font-size:10px;letter-spacing:.06em}}
 .mast-bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 .brand{font-family:var(--serif);font-size:clamp(28px,4vw,42px);font-weight:700;letter-spacing:-.03em;margin:0;line-height:1}
 .mast-nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -52,14 +53,18 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 
 .hero-vis{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111;cursor:pointer}
 .hero-vis img,.hero-vis iframe{width:100%;height:100%;border:0;display:block;object-fit:cover}
-.hero-vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(0,0,0,.78) 100%);pointer-events:none}
+.hero-vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04) 32%,rgba(0,0,0,.88) 100%);pointer-events:none}
 .hero-vis.playing::after{display:none}
-.hero-cap{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;color:#fff;font-size:14px;font-weight:600;line-height:1.4}
+.hero-cap{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;color:#fff;font-size:14.5px;font-weight:600;line-height:1.45;text-shadow:0 1px 4px rgba(0,0,0,.75)}
 .play-fab{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(17,17,16,.65);backdrop-filter:blur(8px);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .15s,background .15s}
 .play-fab:hover{transform:translate(-50%,-50%) scale(1.06);background:rgba(17,17,16,.85)}
 
+.hero-right{display:flex;flex-direction:column;gap:24px}
 .briefs{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
 @media (max-width:560px){.briefs{grid-template-columns:1fr}}
+.hero-pulse{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.hero-pulse-hd{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--mut)}
+.hero-pulse-hd strong{color:var(--fg);font-size:12.5px;letter-spacing:.04em}
 .brief{border-top:1px solid var(--fg);padding-top:12px}
 .brief-hd{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
 .brief-num{font-family:var(--serif);font-size:12px;color:var(--mut)}
@@ -111,7 +116,7 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .pin-bar{padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .pin-bar-lbl{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--pin);text-transform:uppercase}
 
-.reader{max-width:820px;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:22px}
+.reader{max-width:860px;margin:0;width:100%;display:flex;flex-direction:column;gap:22px}
 .back-link{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);background:none;border:none;padding:0;cursor:pointer}
 .back-link:hover{color:var(--fg)}
 .reader-head{border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;flex-direction:column;gap:10px}
@@ -124,6 +129,9 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .ghost-btn{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;display:inline-flex;align-items:center;gap:6px}
 .ghost-btn:hover{border-color:var(--fg)}
 .empty{padding:80px 0;text-align:center;color:var(--mut)}
+.site-foot{border-top:1px solid var(--line);padding:24px 0 44px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.top-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:12px;color:var(--fg);cursor:pointer}
+.top-btn:hover{border-color:var(--fg)}
 </style>
 </head>
 <body>
@@ -146,6 +154,10 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
     </div>
   </header>
   <main id="app"><div class="empty">최신 매거진을 불러오는 중입니다.</div></main>
+  <footer class="site-foot">
+    <span>DAYTREND · 매일 04:00 · 10:00 · 16:00 · 22:00 KST 발행</span>
+    <button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">맨 위로 ↑</button>
+  </footer>
 </div>
 <script>
 const app = document.getElementById('app');
@@ -315,12 +327,14 @@ function normalizeItems(d) {
   return out;
 }
 
-function mountEmbed(box, vid) {
+def mountEmbed(box, vid, title) {
   box.innerHTML = '';
   box.classList.add('playing');
   const ifr = document.createElement('iframe');
-  ifr.src = `https://www.youtube.com/embed/${vid}?autoplay=1`;
-  ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  ifr.src = `https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0`;
+  ifr.title = title || 'YouTube 영상';
+  ifr.referrerPolicy = 'strict-origin-when-cross-origin';
+  ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
   ifr.allowFullscreen = true;
   box.appendChild(ifr);
 }
@@ -358,8 +372,10 @@ function renderDetail(key) {
   if (vid) {
     const em = el('div', 'reader-media');
     const ifr = document.createElement('iframe');
-    ifr.src = `https://www.youtube.com/embed/${vid}`;
-    ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    ifr.src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+    ifr.title = item.title || 'YouTube 영상';
+    ifr.referrerPolicy = 'strict-origin-when-cross-origin';
+    ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
     ifr.allowFullscreen = true;
     em.appendChild(ifr);
     reader.appendChild(em);
@@ -383,12 +399,18 @@ function renderDetail(key) {
   acts.appendChild(nq);
   reader.appendChild(acts);
 
-  const words = item.title.split(/\s+/).filter(w => w.length >= 2).slice(0, 3);
-  const matches = all.filter(x => x.key !== item.key && words.some(w => x.title.includes(w))).slice(0, 10);
+  const genericWords = new Set(['추천템','내돈내산','신상','인기','급상승','실시간','모음','특가','브랜드','2026','요즘','유행어','신조어','테스트']);
+  const words = item.title.split(/[\s,·—#]+/).filter(w => w.length >= 2 && !genericWords.has(w)).slice(0, 4);
+  let matches = words.length ? all.filter(x => x.key !== item.key && words.some(w => x.title.includes(w))).slice(0, 8) : [];
+  let relTitle = '연관 스토리';
+  if (!matches.length) {
+    relTitle = '함께 보는 실시간 트렌드';
+    matches = all.filter(x => x.key !== item.key && (x.key.startsWith('sb:') || x.key.startsWith('x:') || x.key.startsWith('vv:'))).slice(0, 6);
+  }
   if (matches.length) {
     const rel = el('section');
     const rhd = el('div', 'sec-hd');
-    rhd.appendChild(el('h2', null, '연관 스토리'));
+    rhd.appendChild(el('h2', null, relTitle));
     rhd.appendChild(el('span', 'sec-sub', matches.length + '건'));
     rel.appendChild(rhd);
     const list = el('div', 'ed-list');
@@ -397,14 +419,15 @@ function renderDetail(key) {
     reader.appendChild(rel);
   }
 
-  const ac = (d.autocomplete || []).find(a => item.title.includes(a.seed) || a.seed.includes(item.title));
-  if (ac && ac.suggestions && ac.suggestions.length) {
+  const ac = (d.autocomplete || []).find(a => item.title.includes(a.seed.trim()) || a.seed.includes(item.title));
+  const acList = ac && ac.suggestions ? ac.suggestions.filter(s => s !== item.title) : [];
+  if (acList.length) {
     const acSec = el('section');
     const ahd = el('div', 'sec-hd');
     ahd.appendChild(el('h2', null, '연관 검색어'));
     acSec.appendChild(ahd);
     const kw = el('div', 'kw-row');
-    ac.suggestions.forEach(s => {
+    acList.forEach(s => {
       const sp = el('span', 'kw', s);
       sp.onclick = () => openDetail({ key: 'kw:' + s, channel: '연관 검색', title: s, meta: ac.seed + ' 연관어', url: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(s) });
       kw.appendChild(sp);
@@ -455,6 +478,10 @@ function renderMagazine() {
 
   if (PIN_ONLY) {
     const sec = el('section');
+    const back = el('button', 'back-link', '← 매거진으로 돌아가기');
+    back.style.marginBottom = '16px';
+    back.onclick = () => togglePinFilter();
+    sec.appendChild(back);
     const hd = el('div', 'sec-hd');
     hd.appendChild(el('h2', null, '핀 저장함'));
     hd.appendChild(el('span', 'sec-sub', pins.length + '건'));
@@ -480,8 +507,9 @@ function renderMagazine() {
   const xItems = all.filter(x => x.key.startsWith('x:'));
   const cmItems = all.filter(x => x.key.startsWith('cm:'));
   const memeItems = all.filter(x => x.key.startsWith('meme:'));
-  const videoFeed = vvItems.length ? vvItems.concat(ytsItems) : ytItems.concat(ytsItems);
+  const videoFeed = vvItems.length ? vvItems : ytItems.concat(ytsItems);
   const feat = videoFeed[0] || gtItems.find(x => x.image);
+  const gridVideos = videoFeed.filter(x => !feat || x.key !== feat.key);
 
   const hero = el('section', 'hero');
   const hL = el('div');
@@ -509,13 +537,14 @@ function renderMagazine() {
     if (feat.vid) {
       const pf = el('button', 'play-fab');
       pf.appendChild(svgPlay());
-      pf.onclick = (e) => { e.stopPropagation(); mountEmbed(hv, feat.vid); };
+      pf.onclick = (e) => { e.stopPropagation(); mountEmbed(hv, feat.vid, feat.title); };
       hv.appendChild(pf);
     }
     hL.appendChild(hv);
   }
   hero.appendChild(hL);
 
+  const hCol = el('div', 'hero-right');
   const hR = el('div', 'briefs');
   [
     ['01', '바이럴 쇼핑템', ins.key_issues],
@@ -541,17 +570,34 @@ function renderMagazine() {
     bf.appendChild(ul);
     hR.appendChild(bf);
   });
-  hero.appendChild(hR);
+  hCol.appendChild(hR);
+  if (xItems.length || memeItems.length) {
+    const pulse = el('div', 'hero-pulse');
+    const phd = el('div', 'hero-pulse-hd');
+    phd.appendChild(el('strong', null, 'LIVE PULSE · 지금 뜨는 SNS · 유행어'));
+    phd.appendChild(el('span', null, 'X · 급등어'));
+    pulse.appendChild(phd);
+    const pkw = el('div', 'kw-row');
+    pkw.style.marginBottom = '0';
+    xItems.slice(0, 5).concat(memeItems.slice(0, 4)).forEach(it => {
+      const sp = el('span', 'kw', it.title);
+      sp.onclick = () => openDetail(it);
+      pkw.appendChild(sp);
+    });
+    pulse.appendChild(pkw);
+    hCol.appendChild(pulse);
+  }
+  hero.appendChild(hCol);
   app.appendChild(hero);
 
-  if (videoFeed.length) {
+  if (gridVideos.length) {
     const vSec = el('section');
     const vHd = el('div', 'sec-hd');
     vHd.appendChild(el('h2', null, '바이럴 쇼핑 · 하울 영상'));
-    vHd.appendChild(el('span', 'sec-sub', '추천템 · 내돈내산 · Shorts'));
+    vHd.appendChild(el('span', 'sec-sub', '추천템 · 내돈내산 · 하울'));
     vSec.appendChild(vHd);
     const vg = el('div', 'vgrid');
-    videoFeed.slice(0, 12).forEach(it => {
+    gridVideos.slice(0, 12).forEach(it => {
       const vc = el('article', 'vcard');
       const vt = el('div', 'vthumb');
       if (it.image) {
@@ -563,7 +609,7 @@ function renderMagazine() {
       if (it.vid) {
         const vp = el('button', 'vplay');
         vp.appendChild(svgPlay());
-        vp.onclick = (e) => { e.stopPropagation(); mountEmbed(vt, it.vid); };
+        vp.onclick = (e) => { e.stopPropagation(); mountEmbed(vt, it.vid, it.title); };
         vt.appendChild(vp);
       }
       vc.appendChild(vt);
@@ -585,8 +631,9 @@ function renderMagazine() {
   const c2 = el('div', 'cols2');
   const s1 = el('section');
   const h1 = el('div', 'sec-hd');
+  const has11st = sbItems.some(x => String(x.url || '').includes('11st.co.kr'));
   h1.appendChild(el('h2', null, sbItems.length ? '실시간 베스트 쇼핑템' : '실시간 검색 · 이슈'));
-  h1.appendChild(el('span', 'sec-sub', sbItems.length ? '11번가 베스트' : 'Google Trends KR'));
+  h1.appendChild(el('span', 'sec-sub', sbItems.length ? (has11st ? '11번가 베스트' : '네이버 쇼핑 · 바이럴 추천템') : 'Google Trends KR'));
   s1.appendChild(h1);
   const l1 = el('div', 'ed-list');
   (sbItems.length ? sbItems.slice(0, 14) : gtItems).forEach((it, idx) => l1.appendChild(editorialRow(it, idx + 1)));
@@ -595,8 +642,9 @@ function renderMagazine() {
 
   const s2 = el('section');
   const h2 = el('div', 'sec-hd');
+  const cmSrcs = [...new Set(cmItems.map(x => String(x.channel || '').toLowerCase()).filter(Boolean))];
   h2.appendChild(el('h2', null, '커뮤니티 · 화제'));
-  h2.appendChild(el('span', 'sec-sub', 'theqoo · clien · nate'));
+  h2.appendChild(el('span', 'sec-sub', cmSrcs.length ? cmSrcs.join(' · ') : 'community'));
   s2.appendChild(h2);
   const l2 = el('div', 'ed-list');
   cmItems.slice(0, 14).forEach((it, idx) => l2.appendChild(editorialRow(it, idx + 1)));
@@ -653,6 +701,12 @@ function render() {
 }
 
 window.addEventListener('hashchange', render);
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    if (location.hash.startsWith('#detail/')) location.hash = '';
+    else if (PIN_ONLY) togglePinFilter();
+  }
+});
 
 async function loadPath(path) {
   const r = await fetch(path + '?t=' + Date.now());
@@ -665,7 +719,8 @@ async function boot() {
   pinCountEl.textContent = getPins().length;
   try {
     const idx = await (await fetch('data/index.json?t=' + Date.now())).json();
-    const runs = idx.runs || [];
+    const badRx = /(15~32|50~95|매거진\s*제목|리드\s*요약|문장\s*\d|키워드\s*\d)/;
+    const runs = (idx.runs || []).filter(r => !badRx.test(r.headline || ''));
     runSelect.innerHTML = '';
     runs.forEach(r => {
       const opt = el('option', null, r.collected_at || r.run_id);
