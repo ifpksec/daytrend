@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-07 14:48 KST",
+ "updated_at": "2026-12-07 14:54 KST",
  "runs": [
+  {
+   "run_id": "20261207-1454",
+   "collected_at": "2026-12-07 14:54 KST",
+   "headline": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+   "engine": "llama-cli",
+   "path": "data/runs/20261207-1454.json"
+  },
   {
    "run_id": "20261207-1448",
    "collected_at": "2026-12-07 14:48 KST",
