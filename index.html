@@ -735,13 +735,17 @@ function buildFullArticleBody(data) {
     if (sr.confirmed && sr.confirmed.length) sumBox.appendChild(el('div', 'vsub', '[확인됨 — 직접 신호] ' + sr.confirmed.join(' · ')));
     if (sr.conditional && sr.conditional.length) sumBox.appendChild(el('div', 'vsub', '[조건부/제한적] ' + sr.conditional.join(' · ')));
     if (sr.excluded && sr.excluded.length) sumBox.appendChild(el('div', 'vsub', '[제외/분리] ' + sr.excluded.join(' · ')));
+    if (sr.loop_meta) {
+      sumBox.appendChild(el('div', 'bt-score', `llama-cli 누적 ${sr.loop_meta.actual_s}초 (${sr.loop_meta.passes}패스 · 평가/반성/개선 ${sr.loop_meta.iterations}회)`));
+    }
     body.appendChild(sumBox);
 
-    if (sr.eval_log && sr.eval_log.length) {
+    if ((sr.eval_log && sr.eval_log.length) || (sr.loop_trace && sr.loop_trace.length)) {
       const evBox = el('div', 'art-sec');
-      evBox.appendChild(el('h4', null, '02 · 소스 정리 및 반복 평가 로그 (Round 1 → Round 3)'));
+      evBox.appendChild(el('h4', null, '02 · 소스 정리 및 반복 평가·반성·개선 로그'));
       const eul = el('ul');
-      sr.eval_log.forEach(line => eul.appendChild(el('li', null, line)));
+      (sr.eval_log || []).forEach(line => eul.appendChild(el('li', null, line)));
+      (sr.loop_trace || []).forEach(line => eul.appendChild(el('li', null, line)));
       evBox.appendChild(eul);
       body.appendChild(evBox);
     }
@@ -752,7 +756,9 @@ function buildFullArticleBody(data) {
         const box = el('div', 'art-sec');
         box.appendChild(el('h4', null, c.name));
         if (c.signals && c.signals.length) box.appendChild(el('div', 'bt-score', c.signals.join(' · ')));
+        if (c.background) box.appendChild(el('div', 'vsub', `성립 배경: ${c.background}`));
         box.appendChild(el('div', null, c.insight));
+        if (c.reversal) box.appendChild(el('div', 'vsub', `약화 조건: ${c.reversal}`));
         cGrid.appendChild(box);
       });
       body.appendChild(cGrid);
