@@ -709,10 +709,13 @@ function buildFullArticleBody(data) {
     top.appendChild(el('strong', null, 'TODAY\'S MEME · 중심 축: ' + ins.anchor.term));
     const sb = el('button', 'share-btn', '핵심 요약 복사');
     sb.onclick = () => {
+      const sr = ins.shortform_report;
       const ib = ins.insight_brief;
-      const txt = ib
-        ? `[${ins.headline || ins.anchor.term}]\n결론: ${ib.thesis}\n\n근거:\n${(ib.evidence || []).map(x => '• ' + x).join('\n')}\n\n꺾일 조건: ${ib.reversal}\n\n실행안:\n• 숏폼: ${ib.actions?.shortform || ''}\n• 마케팅: ${ib.actions?.marketing || ''}\n• 소비 기준: ${ib.actions?.finance_check || ''}`
-        : `[오늘의 밈 · ${ins.anchor.term}]\n${ins.deck || ''}`;
+      const txt = sr
+        ? `[${ins.headline || ins.anchor.term}]\n${sr.summary}\n\n` + (sr.hashtag_packs || []).map(p => `[${p.scenario}]\n훅: ${p.hook_3s}\nDM: ${p.dm_copy}\n태그: ${(p.direct_tags || []).concat(p.format_tags || []).join(' ')}`).join('\n\n')
+        : (ib
+          ? `[${ins.headline || ins.anchor.term}]\n결론: ${ib.thesis}\n\n근거:\n${(ib.evidence || []).map(x => '• ' + x).join('\n')}`
+          : `[오늘의 밈 · ${ins.anchor.term}]\n${ins.deck || ''}`);
       navigator.clipboard?.writeText(txt).then(() => {
         sb.textContent = '복사됨 ✓';
         setTimeout(() => { sb.textContent = '핵심 요약 복사'; }, 1800);
@@ -722,6 +725,77 @@ function buildFullArticleBody(data) {
     ax.appendChild(top);
     ax.appendChild(document.createTextNode(ins.anchor.why_axis || ins.anchor.context || ''));
     body.appendChild(ax);
+  }
+
+  const sr = ins.shortform_report;
+  if (sr && sr.summary) {
+    const sumBox = el('div', 'art-sec');
+    sumBox.appendChild(el('h4', null, '01 · EXECUTIVE SUMMARY & 근거 등급'));
+    sumBox.appendChild(el('div', null, sr.summary));
+    if (sr.confirmed && sr.confirmed.length) sumBox.appendChild(el('div', 'vsub', '[확인됨 — 직접 신호] ' + sr.confirmed.join(' · ')));
+    if (sr.conditional && sr.conditional.length) sumBox.appendChild(el('div', 'vsub', '[조건부/제한적] ' + sr.conditional.join(' · ')));
+    if (sr.excluded && sr.excluded.length) sumBox.appendChild(el('div', 'vsub', '[제외/분리] ' + sr.excluded.join(' · ')));
+    body.appendChild(sumBox);
+
+    if (sr.eval_log && sr.eval_log.length) {
+      const evBox = el('div', 'art-sec');
+      evBox.appendChild(el('h4', null, '02 · 소스 정리 및 반복 평가 로그 (Round 1 → Round 3)'));
+      const eul = el('ul');
+      sr.eval_log.forEach(line => eul.appendChild(el('li', null, line)));
+      evBox.appendChild(eul);
+      body.appendChild(evBox);
+    }
+
+    if (sr.clusters && sr.clusters.length) {
+      const cGrid = el('div', 'art-grid');
+      sr.clusters.forEach(c => {
+        const box = el('div', 'art-sec');
+        box.appendChild(el('h4', null, c.name));
+        if (c.signals && c.signals.length) box.appendChild(el('div', 'bt-score', c.signals.join(' · ')));
+        box.appendChild(el('div', null, c.insight));
+        cGrid.appendChild(box);
+      });
+      body.appendChild(cGrid);
+    }
+
+    if (sr.hashtag_packs && sr.hashtag_packs.length) {
+      const pWrap = el('div', 'art-sec');
+      pWrap.appendChild(el('h4', null, '03 · 시나리오별 복붙용 해시태그 & 훅 세트'));
+      const pGrid = el('div', 'art-grid');
+      sr.hashtag_packs.forEach(p => {
+        const card = el('div', 'art-sec');
+        const head = el('div', 'ax-top');
+        head.appendChild(el('strong', null, p.scenario));
+        const allTags = (p.direct_tags || []).concat(p.format_tags || []);
+        const cp = el('button', 'share-btn', '태그·문구 복사');
+        cp.onclick = () => {
+          const packTxt = `훅: ${p.hook_3s}\nDM: ${p.dm_copy}\n${allTags.join(' ')}`;
+          navigator.clipboard?.writeText(packTxt).then(() => {
+            cp.textContent = '복사됨 ✓';
+            setTimeout(() => { cp.textContent = '태그·문구 복사'; }, 1800);
+          }).catch(() => {});
+        };
+        head.appendChild(cp);
+        card.appendChild(head);
+        card.appendChild(el('div', null, `3초 훅: "${p.hook_3s}"`));
+        if (p.dm_copy) card.appendChild(el('div', 'vsub', `DM/단톡: "${p.dm_copy}"`));
+        card.appendChild(el('div', 'bt-score', `직접 확인: ${(p.direct_tags || []).join(' ')} | 포맷: ${(p.format_tags || []).join(' ')}`));
+        pGrid.appendChild(card);
+      });
+      pWrap.appendChild(pGrid);
+      body.appendChild(pWrap);
+    }
+
+    const limBox = el('div', 'art-sec');
+    limBox.appendChild(el('h4', null, '04 · 한계 · 반전 조건 & 실행 권고'));
+    if (sr.reversal) limBox.appendChild(el('div', 'caution-box', `반전/수명 한계: ${sr.reversal}`));
+    if (sr.actions && sr.actions.length) {
+      const aul = el('ul');
+      sr.actions.forEach(a => aul.appendChild(el('li', null, a)));
+      limBox.appendChild(aul);
+    }
+    body.appendChild(limBox);
+    return body;
   }
 
   const ib = ins.insight_brief;
