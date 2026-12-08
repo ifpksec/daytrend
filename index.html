@@ -707,20 +707,50 @@ function buildFullArticleBody(data) {
     ax.style.marginBottom = '0';
     const top = el('div', 'axis-top');
     top.appendChild(el('strong', null, 'TODAY\'S MEME · 중심 축: ' + ins.anchor.term));
-    const sb = el('button', 'share-btn', '친구 공유용 복사');
+    const sb = el('button', 'share-btn', '핵심 요약 복사');
     sb.onclick = () => {
-      const m4 = ins.meme_4axes || {};
-      const sf = ins.shortform_pack || {};
-      const txt = `[오늘의 밈 · ${ins.anchor.term}]\n${m4.friend_opener || ins.deck || ''}\n\n• 언어/밈: ${m4.language_meme || ''}\n• 심리/관계: ${m4.psychology_relation || ''}\n• 확산: ${m4.platform_spread || ''}\n• 소비/일상: ${m4.consumption_daily || ''}\n${(sf.hashtags || []).join(' ')}`;
+      const ib = ins.insight_brief;
+      const txt = ib
+        ? `[${ins.headline || ins.anchor.term}]\n결론: ${ib.thesis}\n\n근거:\n${(ib.evidence || []).map(x => '• ' + x).join('\n')}\n\n꺾일 조건: ${ib.reversal}\n\n실행안:\n• 숏폼: ${ib.actions?.shortform || ''}\n• 마케팅: ${ib.actions?.marketing || ''}\n• 소비 기준: ${ib.actions?.finance_check || ''}`
+        : `[오늘의 밈 · ${ins.anchor.term}]\n${ins.deck || ''}`;
       navigator.clipboard?.writeText(txt).then(() => {
         sb.textContent = '복사됨 ✓';
-        setTimeout(() => { sb.textContent = '친구 공유용 복사'; }, 1800);
+        setTimeout(() => { sb.textContent = '핵심 요약 복사'; }, 1800);
       }).catch(() => {});
     };
     top.appendChild(sb);
     ax.appendChild(top);
     ax.appendChild(document.createTextNode(ins.anchor.why_axis || ins.anchor.context || ''));
     body.appendChild(ax);
+  }
+
+  const ib = ins.insight_brief;
+  if (ib && ib.thesis) {
+    const thBox = el('div', 'art-sec');
+    thBox.appendChild(el('h4', null, '01 · 오늘의 핵심 결론 (THESIS)'));
+    thBox.appendChild(el('div', null, ib.thesis));
+    body.appendChild(thBox);
+
+    const grid = el('div', 'art-grid');
+    const evBox = el('div', 'art-sec');
+    evBox.appendChild(el('h4', null, '02 · 연결 근거 & 꺾일 조건'));
+    const ul = el('ul');
+    (ib.evidence || []).forEach(e => ul.appendChild(el('li', null, e)));
+    evBox.appendChild(ul);
+    if (ib.reversal) evBox.appendChild(el('div', 'caution-box', `꺾일 조건: ${ib.reversal}`));
+    grid.appendChild(evBox);
+
+    const actBox = el('div', 'art-sec');
+    actBox.appendChild(el('h4', null, '03 · 바로 쓰는 실행안 (콘텐츠 · 마케팅 · 소비 기준)'));
+    const aul = el('ul');
+    const act = ib.actions || {};
+    if (act.shortform) aul.appendChild(el('li', null, `숏폼 훅: ${act.shortform}`));
+    if (act.marketing) aul.appendChild(el('li', null, `마케팅 적용: ${act.marketing}`));
+    if (act.finance_check) aul.appendChild(el('li', null, `소비 체크: ${act.finance_check}`));
+    actBox.appendChild(aul);
+    grid.appendChild(actBox);
+    body.appendChild(grid);
+    return body;
   }
 
   const m4 = ins.meme_4axes;
