@@ -246,6 +246,7 @@ let PIN_ONLY = false;
 let VIEW_MODE = 'feed';
 let FEED_PAGE = 1;
 let FEED_QUERY = '';
+let FEED_DAILY_ONLY = true;
 const FEED_PER_PAGE = 5;
 let REPORT_TAB = 'exec';
 let ALL_RUNS = [];
@@ -715,6 +716,9 @@ function renderFeed() {
   const hd = el('div', 'sec-hd');
   hd.appendChild(el('h2', null, 'RESEARCH ARTICLES · 리서치 보고서 목록'));
   const rCtrl = el('div', 'mast-nav');
+  const dBtn = el('button', 'nav-btn' + (FEED_DAILY_ONLY ? ' on' : ''), FEED_DAILY_ONLY ? '일별 대표 (1일 1편)' : '전체 실행 이력');
+  dBtn.onclick = () => { FEED_DAILY_ONLY = !FEED_DAILY_ONLY; FEED_PAGE = 1; renderFeed(); };
+  rCtrl.appendChild(dBtn);
   const qInp = document.createElement('input');
   qInp.type = 'search';
   qInp.className = 'ev-filter';
@@ -733,7 +737,18 @@ function renderFeed() {
   app.appendChild(hd);
 
   const q = FEED_QUERY.trim().toLowerCase();
-  const list = (ALL_RUNS.length ? ALL_RUNS : (d ? [{ run_id: d.run_id, date: String(d.collected_iso || '').slice(0, 10), collected_at: d.collected_at, headline: (d.insights || {}).headline, deck: (d.insights || {}).deck, path: 'data/latest.json' }] : []))
+  const baseRuns = ALL_RUNS.length ? ALL_RUNS : (d ? [{ run_id: d.run_id, date: String(d.collected_iso || '').slice(0, 10), collected_at: d.collected_at, headline: (d.insights || {}).headline, deck: (d.insights || {}).deck, path: 'data/latest.json' }] : []);
+  const deduped = (() => {
+    if (!FEED_DAILY_ONLY) return baseRuns;
+    const seenDays = new Set();
+    return baseRuns.filter(r => {
+      const dt = r.date || (r.run_id ? `${r.run_id.slice(0,4)}-${r.run_id.slice(4,6)}-${r.run_id.slice(6,8)}` : r.run_id);
+      if (seenDays.has(dt)) return false;
+      seenDays.add(dt);
+      return true;
+    });
+  })();
+  const list = deduped
     .filter(r => !q || String(r.headline || '').toLowerCase().includes(q) || String(r.deck || '').toLowerCase().includes(q) || String(r.collected_at || '').toLowerCase().includes(q));
 
   const totalPages = Math.max(1, Math.ceil(list.length / FEED_PER_PAGE));
