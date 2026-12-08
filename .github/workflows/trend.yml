@@ -19,7 +19,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     concurrency:
       group: daytrend-run
       cancel-in-progress: false
@@ -79,6 +79,7 @@ jobs:
         env:
           SITE_DIR: ${{ github.workspace }}/site
           DAYTREND_SKIP_LLM: ${{ inputs.skip_llm }}
+          DAYTREND_LLM_TARGET_SECONDS: '3400'
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           NCP_API_KEY_ID: ${{ secrets.NCP_API_KEY_ID }}
           NCP_API_KEY: ${{ secrets.NCP_API_KEY }}
