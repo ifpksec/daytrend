@@ -189,6 +189,19 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .bt-out{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:12px}
 .bt-item{padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);display:flex;flex-direction:column;gap:6px;font-size:13.5px}
 .bt-score{font-size:11.5px;color:var(--acc);font-weight:600}
+.feed-list{display:flex;flex-direction:column;gap:16px}
+.feed-card{padding:22px 24px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:border-color .15s}
+.feed-card:hover{border-color:var(--fg)}
+.feed-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--mut)}
+.feed-badge{padding:2px 9px;border-radius:999px;background:var(--soft);color:var(--acc);font-size:11px;font-weight:700;letter-spacing:.05em}
+.feed-title{font-family:var(--serif);font-size:clamp(19px,2.2vw,23px);font-weight:700;line-height:1.35;margin:0}
+.feed-deck{font-size:14px;line-height:1.6;color:var(--mut);margin:0}
+.feed-foot{display:flex;justify-content:space-between;align-items:center;padding-top:6px;font-size:12.5px;font-weight:600;color:var(--acc)}
+.rpt-meta-tbl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
+@media (max-width:720px){.rpt-meta-tbl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rpt-cell{display:flex;flex-direction:column;gap:2px}
+.rpt-cell span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.rpt-cell strong{font-size:13px;color:var(--fg)}
 </style>
 </head>
 <body>
@@ -204,6 +217,8 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
         <span class="brand-sub">MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서</span>
       </div>
       <nav class="mast-nav">
+        <button id="feedModeBtn" class="nav-btn on" onclick="setViewMode('feed')">아티클 피드</button>
+        <button id="reportModeBtn" class="nav-btn" onclick="setViewMode('report')">보고서 전문</button>
         <button id="pinFilterBtn" class="nav-btn" onclick="togglePinFilter()">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
           <span>핀 저장함</span>
@@ -228,12 +243,26 @@ const pinCountEl = document.getElementById('pinCount');
 
 let CURRENT = null;
 let PIN_ONLY = false;
+let VIEW_MODE = 'feed';
+let FEED_PAGE = 1;
+let FEED_QUERY = '';
+const FEED_PER_PAGE = 6;
 let ALL_RUNS = [];
 let ARCH_DAY = '';
 let ARCH_PAGE = 1;
 let EVIDENCE_TAB = 'overview';
 let EVIDENCE_QUERY = '';
 const DAYS_PER_PAGE = 7;
+
+function setViewMode(mode) {
+  VIEW_MODE = mode;
+  PIN_ONLY = false;
+  pinFilterBtn.classList.remove('on');
+  document.getElementById('feedModeBtn')?.classList.toggle('on', mode === 'feed');
+  document.getElementById('reportModeBtn')?.classList.toggle('on', mode === 'report');
+  if (location.hash.startsWith('#detail/')) location.hash = '';
+  render();
+}
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -653,6 +682,100 @@ function editorialRow(it, num) {
   return row;
 }
 
+function renderFeed() {
+  const d = CURRENT;
+  app.innerHTML = '';
+  const pins = getPins();
+  pinCountEl.textContent = pins.length;
+  metaTime.textContent = (d && (d.collected_at || d.run_id)) || '';
+
+  const hd = el('div', 'sec-hd');
+  hd.appendChild(el('h2', null, 'PUBLISHED REPORTS · 발행 보고서 아티클'));
+  const rCtrl = el('div', 'mast-nav');
+  const qInp = document.createElement('input');
+  qInp.type = 'search';
+  qInp.className = 'ev-filter';
+  qInp.placeholder = '보고서 제목 · 키워드 검색...';
+  qInp.value = FEED_QUERY;
+  qInp.oninput = (e) => {
+    FEED_QUERY = e.target.value;
+    FEED_PAGE = 1;
+    const pos = e.target.selectionStart;
+    renderFeed();
+    const ni = document.querySelector('#app .ev-filter');
+    if (ni) { ni.focus(); try { ni.setSelectionRange(pos, pos); } catch {} }
+  };
+  rCtrl.appendChild(qInp);
+  hd.appendChild(rCtrl);
+  app.appendChild(hd);
+
+  const q = FEED_QUERY.trim().toLowerCase();
+  const list = (ALL_RUNS.length ? ALL_RUNS : (d ? [{ run_id: d.run_id, date: String(d.collected_iso || '').slice(0, 10), collected_at: d.collected_at, headline: (d.insights || {}).headline, deck: (d.insights || {}).deck, path: 'data/latest.json' }] : []))
+    .filter(r => !q || String(r.headline || '').toLowerCase().includes(q) || String(r.deck || '').toLowerCase().includes(q) || String(r.collected_at || '').toLowerCase().includes(q));
+
+  const totalPages = Math.max(1, Math.ceil(list.length / FEED_PER_PAGE));
+  if (FEED_PAGE > totalPages) FEED_PAGE = totalPages;
+  if (FEED_PAGE < 1) FEED_PAGE = 1;
+  const pageItems = list.slice((FEED_PAGE - 1) * FEED_PER_PAGE, FEED_PAGE * FEED_PER_PAGE);
+
+  if (!pageItems.length) {
+    app.appendChild(el('div', 'empty', '조건에 맞는 보고서가 없습니다.'));
+    return;
+  }
+
+  const wrap = el('div', 'feed-list');
+  pageItems.forEach((r, idx) => {
+    const card = el('article', 'feed-card');
+    card.onclick = () => {
+      VIEW_MODE = 'report';
+      document.getElementById('feedModeBtn')?.classList.remove('on');
+      document.getElementById('reportModeBtn')?.classList.add('on');
+      if (r.path) {
+        runSelect.value = r.path;
+        loadPath(r.path);
+      } else {
+        render();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    const meta = el('div', 'feed-meta');
+    const leftM = el('div', 'mast-nav');
+    if (FEED_PAGE === 1 && idx === 0 && !q) leftM.appendChild(el('span', 'feed-badge', 'LATEST REPORT'));
+    else leftM.appendChild(el('span', 'feed-badge', 'REPORT'));
+    leftM.appendChild(el('span', null, r.collected_at || r.date || r.run_id));
+    meta.appendChild(leftM);
+    meta.appendChild(el('span', null, '#' + (r.run_id || '')));
+    card.appendChild(meta);
+    card.appendChild(el('h3', 'feed-title', r.headline || 'MZ 바이럴 · 트렌드 리서치 보고서'));
+    if (r.deck) card.appendChild(el('p', 'feed-deck', r.deck));
+    const foot = el('div', 'feed-foot');
+    foot.appendChild(el('span', null, '보고서 전문 열기 →'));
+    card.appendChild(foot);
+    wrap.appendChild(card);
+  });
+  app.appendChild(wrap);
+
+  const pgBar = el('div', 'arch-top');
+  pgBar.appendChild(el('span', 'sec-sub', `총 ${list.length}편 · ${FEED_PAGE} / ${totalPages} 페이지`));
+  const pg = el('div', 'arch-pg');
+  const prev = el('button', 'pg-btn', '◀ 이전');
+  prev.disabled = FEED_PAGE <= 1;
+  prev.onclick = () => { FEED_PAGE--; renderFeed(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  pg.appendChild(prev);
+  for (let p = 1; p <= totalPages; p++) {
+    if (totalPages > 7 && Math.abs(p - FEED_PAGE) > 2 && p !== 1 && p !== totalPages) continue;
+    const pb = el('button', 'pg-btn' + (p === FEED_PAGE ? ' on' : ''), String(p));
+    pb.onclick = () => { FEED_PAGE = p; renderFeed(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    pg.appendChild(pb);
+  }
+  const next = el('button', 'pg-btn', '다음 ▶');
+  next.disabled = FEED_PAGE >= totalPages;
+  next.onclick = () => { FEED_PAGE++; renderFeed(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  pg.appendChild(next);
+  pgBar.appendChild(pg);
+  app.appendChild(pgBar);
+}
+
 function renderMagazine() {
   const d = CURRENT;
   if (!d) return;
@@ -692,6 +815,10 @@ function renderMagazine() {
     app.appendChild(sec);
     return;
   }
+
+  const backFeed = el('button', 'back-link', '← 아티클 피드로 돌아가기');
+  backFeed.onclick = () => setViewMode('feed');
+  app.appendChild(backFeed);
 
   const ins = d.insights || {};
   const all = normalizeItems(d);
@@ -820,6 +947,20 @@ function renderMagazine() {
     hCol.appendChild(pulse);
   }
   hero.appendChild(hCol);
+  const rptTbl = el('div', 'rpt-meta-tbl');
+  [
+    ['REPORT ID', d.run_id || '-'],
+    ['PUBLISHED AT', d.collected_at || '-'],
+    ['ANALYSIS PASSES', (ins.passes || 1) + '단계 교차 추론'],
+    ['DATA SCOPE', (sbItems.length + videoFeed.length + xItems.length + cmItems.length + bzItems.length + memeItems.length) + '건 정제 표본'],
+  ].forEach(([k, v]) => {
+    const c = el('div', 'rpt-cell');
+    c.appendChild(el('span', null, k));
+    c.appendChild(el('strong', null, v));
+    rptTbl.appendChild(c);
+  });
+  app.appendChild(rptTbl);
+
   const jb = el('div', 'jump-bar');
   const jl = el('div', 'jump-links');
   [
@@ -1255,8 +1396,10 @@ function render() {
   if (!CURRENT) return;
   if (location.hash.startsWith('#detail/')) {
     renderDetail(decodeURIComponent(location.hash.slice(8)));
-  } else {
+  } else if (PIN_ONLY || VIEW_MODE === 'report') {
     renderMagazine();
+  } else {
+    renderFeed();
   }
 }
 
@@ -1288,7 +1431,13 @@ async function boot() {
       opt.value = r.path;
       runSelect.appendChild(opt);
     });
-    runSelect.onchange = () => { location.hash = ''; loadPath(runSelect.value); };
+    runSelect.onchange = () => {
+      location.hash = '';
+      VIEW_MODE = 'report';
+      document.getElementById('feedModeBtn')?.classList.remove('on');
+      document.getElementById('reportModeBtn')?.classList.add('on');
+      loadPath(runSelect.value);
+    };
     if (runs.length) await loadPath(runs[0].path);
     else await loadPath('data/latest.json');
   } catch {
