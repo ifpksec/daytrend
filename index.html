@@ -197,6 +197,12 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .feed-title{font-family:var(--serif);font-size:clamp(19px,2.2vw,23px);font-weight:700;line-height:1.35;margin:0}
 .feed-deck{font-size:14px;line-height:1.6;color:var(--mut);margin:0}
 .feed-foot{display:flex;justify-content:space-between;align-items:center;padding-top:6px;font-size:12.5px;font-weight:600;color:var(--acc)}
+.art-body{display:flex;flex-direction:column;gap:16px;padding-top:12px;border-top:1px solid var(--line)}
+.art-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.art-grid{grid-template-columns:1fr}}
+.art-sec{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.art-sec h4{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--acc)}
+.art-sec ul{margin:0;padding-left:16px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;line-height:1.55}
 .rpt-meta-tbl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:12.5px}
 @media (max-width:720px){.rpt-meta-tbl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .rpt-cell{display:flex;flex-direction:column;gap:2px}
@@ -246,8 +252,8 @@ let PIN_ONLY = false;
 let VIEW_MODE = 'feed';
 let FEED_PAGE = 1;
 let FEED_QUERY = '';
-let FEED_DAILY_ONLY = true;
-const FEED_PER_PAGE = 5;
+let FEED_DAILY_ONLY = false;
+const FEED_PER_PAGE = 3;
 let REPORT_TAB = 'exec';
 let ALL_RUNS = [];
 let ARCH_DAY = '';
@@ -706,7 +712,63 @@ function makePaginationBar(totalItems, totalPages) {
   return pgBar;
 }
 
-function renderFeed() {
+const RUN_CACHE = {};
+
+async function loadRunData(path) {
+  if (RUN_CACHE[path]) return RUN_CACHE[path];
+  const r = await fetch(path + '?t=' + Date.now());
+  if (!r.ok) return null;
+  const data = await r.json();
+  RUN_CACHE[path] = data;
+  return data;
+}
+
+function buildFullArticleBody(data) {
+  const ins = (data && data.insights) || {};
+  const body = el('div', 'art-body');
+  if (ins.anchor && ins.anchor.term) {
+    const ax = el('div', 'axis-box');
+    ax.style.marginBottom = '0';
+    ax.appendChild(el('strong', null, 'TODAY\'S MEME · 중심 축: ' + ins.anchor.term));
+    ax.appendChild(document.createTextNode(ins.anchor.why_axis || ins.anchor.context || ''));
+    body.appendChild(ax);
+  }
+  const grid = el('div', 'art-grid');
+  [
+    ['01 · 유래 · SNS 밈 시그널', ins.meme_signals],
+    ['02 · 소비 심리 · 바이럴 쇼핑', ins.key_issues],
+    ['03 · 크리에이터 · 숏폼 확산', ins.video_community],
+    ['04 · 검색 의도 · 활용 포인트', ins.shopping_search],
+  ].forEach(([lbl, arr]) => {
+    if (!arr || !arr.length) return;
+    const sec = el('div', 'art-sec');
+    sec.appendChild(el('h4', null, lbl));
+    const ul = el('ul');
+    arr.forEach(txt => ul.appendChild(el('li', null, txt)));
+    sec.appendChild(ul);
+    grid.appendChild(sec);
+  });
+  if (grid.children.length) body.appendChild(grid);
+  if ((ins.bm_actions && ins.bm_actions.length) || (ins.analyst_actions && ins.analyst_actions.length)) {
+    const aGrid = el('div', 'art-grid');
+    [
+      ['BM ACTION · 브랜드 마케팅 시사점', ins.bm_actions],
+      ['ANALYST NOTE · 트렌드 판별', ins.analyst_actions],
+    ].forEach(([lbl, arr]) => {
+      if (!arr || !arr.length) return;
+      const sec = el('div', 'art-sec');
+      sec.appendChild(el('h4', null, lbl));
+      const ul = el('ul');
+      arr.forEach(txt => ul.appendChild(el('li', null, txt)));
+      sec.appendChild(ul);
+      aGrid.appendChild(sec);
+    });
+    body.appendChild(aGrid);
+  }
+  return body;
+}
+
+async function renderFeed() {
   const d = CURRENT;
   app.innerHTML = '';
   const pins = getPins();
@@ -714,15 +776,12 @@ function renderFeed() {
   metaTime.textContent = (d && (d.collected_at || d.run_id)) || '';
 
   const hd = el('div', 'sec-hd');
-  hd.appendChild(el('h2', null, 'RESEARCH ARTICLES · 리서치 보고서 목록'));
+  hd.appendChild(el('h2', null, 'RESEARCH ARTICLES · 리서치 보고서 전문 피드'));
   const rCtrl = el('div', 'mast-nav');
-  const dBtn = el('button', 'nav-btn' + (FEED_DAILY_ONLY ? ' on' : ''), FEED_DAILY_ONLY ? '일별 대표 (1일 1편)' : '전체 실행 이력');
-  dBtn.onclick = () => { FEED_DAILY_ONLY = !FEED_DAILY_ONLY; FEED_PAGE = 1; renderFeed(); };
-  rCtrl.appendChild(dBtn);
   const qInp = document.createElement('input');
   qInp.type = 'search';
   qInp.className = 'ev-filter';
-  qInp.placeholder = '보고서 제목 · 키워드 검색...';
+  qInp.placeholder = '아티클 제목 · 키워드 검색...';
   qInp.value = FEED_QUERY;
   qInp.oninput = (e) => {
     FEED_QUERY = e.target.value;
@@ -738,17 +797,7 @@ function renderFeed() {
 
   const q = FEED_QUERY.trim().toLowerCase();
   const baseRuns = ALL_RUNS.length ? ALL_RUNS : (d ? [{ run_id: d.run_id, date: String(d.collected_iso || '').slice(0, 10), collected_at: d.collected_at, headline: (d.insights || {}).headline, deck: (d.insights || {}).deck, path: 'data/latest.json' }] : []);
-  const deduped = (() => {
-    if (!FEED_DAILY_ONLY) return baseRuns;
-    const seenDays = new Set();
-    return baseRuns.filter(r => {
-      const dt = r.date || (r.run_id ? `${r.run_id.slice(0,4)}-${r.run_id.slice(4,6)}-${r.run_id.slice(6,8)}` : r.run_id);
-      if (seenDays.has(dt)) return false;
-      seenDays.add(dt);
-      return true;
-    });
-  })();
-  const list = deduped
+  const list = baseRuns
     .filter(r => !q || String(r.headline || '').toLowerCase().includes(q) || String(r.deck || '').toLowerCase().includes(q) || String(r.collected_at || '').toLowerCase().includes(q));
 
   const totalPages = Math.max(1, Math.ceil(list.length / FEED_PER_PAGE));
@@ -763,12 +812,28 @@ function renderFeed() {
 
   app.appendChild(makePaginationBar(list.length, totalPages));
 
+  const loadedRuns = await Promise.all(pageItems.map(r => (r.path ? loadRunData(r.path).catch(() => null) : Promise.resolve(d))));
   const wrap = el('div', 'feed-list');
   pageItems.forEach((r, idx) => {
+    const fullData = loadedRuns[idx] || (d && d.run_id === r.run_id ? d : null);
     const card = el('article', 'feed-card');
-    card.onclick = () => {
+    card.style.cursor = 'default';
+    const meta = el('div', 'feed-meta');
+    const leftM = el('div', 'mast-nav');
+    if (FEED_PAGE === 1 && idx === 0 && !q) leftM.appendChild(el('span', 'feed-badge', 'LATEST'));
+    leftM.appendChild(el('span', null, r.collected_at || r.date || r.run_id));
+    meta.appendChild(leftM);
+    meta.appendChild(el('span', null, '#' + (r.run_id || '')));
+    card.appendChild(meta);
+    card.appendChild(el('h3', 'feed-title', (fullData && fullData.insights && fullData.insights.headline) || r.headline || 'MZ 바이럴 · 트렌드 리서치 보고서'));
+    const deckTxt = (fullData && fullData.insights && fullData.insights.deck) || r.deck;
+    if (deckTxt) card.appendChild(el('p', 'feed-deck', deckTxt));
+    if (fullData) card.appendChild(buildFullArticleBody(fullData));
+    const foot = el('div', 'feed-foot');
+    const openBtn = el('button', 'more-btn', '근거 데이터 · 브랜드 번역기 열기 →');
+    openBtn.onclick = () => {
       VIEW_MODE = 'report';
-      REPORT_TAB = 'exec';
+      REPORT_TAB = 'evidence';
       document.getElementById('feedModeBtn')?.classList.remove('on');
       document.getElementById('reportModeBtn')?.classList.add('on');
       if (r.path) {
@@ -779,17 +844,7 @@ function renderFeed() {
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
-    const meta = el('div', 'feed-meta');
-    const leftM = el('div', 'mast-nav');
-    if (FEED_PAGE === 1 && idx === 0 && !q) leftM.appendChild(el('span', 'feed-badge', 'LATEST'));
-    leftM.appendChild(el('span', null, r.collected_at || r.date || r.run_id));
-    meta.appendChild(leftM);
-    meta.appendChild(el('span', null, '#' + (r.run_id || '')));
-    card.appendChild(meta);
-    card.appendChild(el('h3', 'feed-title', r.headline || 'MZ 바이럴 · 트렌드 리서치 보고서'));
-    if (r.deck) card.appendChild(el('p', 'feed-deck', r.deck));
-    const foot = el('div', 'feed-foot');
-    foot.appendChild(el('span', null, '보고서 전문 읽기 →'));
+    foot.appendChild(openBtn);
     card.appendChild(foot);
     wrap.appendChild(card);
   });
