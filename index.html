@@ -788,12 +788,15 @@ function buildFullArticleBody(data) {
     }
     if (ir && ir.insights_detail && ir.insights_detail.length) {
       const sec = el('div', 'art-sec');
-      sec.appendChild(el('h4', null, 'ITERATIVE REPORT · 근거 등급 & 반전 조건'));
+      sec.appendChild(el('h4', null, 'ITERATIVE REPORT · 근거 등급 · 반전 조건 · 체크리스트'));
       const eg = ir.evidence_grades || {};
       if (eg.confirmed && eg.confirmed.length) sec.appendChild(el('div', 'vsub', '[확인됨] ' + eg.confirmed.join(' · ')));
+      if (eg.conditional && eg.conditional.length) sec.appendChild(el('div', 'vsub', '[조건부] ' + eg.conditional.join(' · ')));
       const ul = el('ul');
-      ir.insights_detail.forEach(it => ul.appendChild(el('li', null, `${it.title} (꺾일 조건: ${it.reversal})`)));
+      ir.insights_detail.forEach(it => ul.appendChild(el('li', null, `${it.title} — 배경: ${it.background} | 꺾일 조건: ${it.reversal}`)));
       sec.appendChild(ul);
+      if (ir.eval_log && ir.eval_log.length) sec.appendChild(el('div', 'vsub', ir.eval_log.join(' / ')));
+      if (ir.checklist && ir.checklist.length) sec.appendChild(el('div', 'vsub', '체크리스트: ' + ir.checklist.join(' · ')));
       aGrid.appendChild(sec);
     }
     body.appendChild(aGrid);
