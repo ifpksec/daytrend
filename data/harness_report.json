@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "report_title": "DAYTREND: MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서",
+    "as_of_date": "2026-12-08",
+    "run_id": "20261208-2306",
+    "collection_round": 2,
+    "coverage_gaps": [],
+    "sources_checked": [
+      "google_trends",
+      "clien_jirum",
+      "shopping_best",
+      "viral_videos",
+      "youtube_trending",
+      "youtube_shorts",
+      "x_trends",
+      "theqoo",
+      "nate",
+      "mz_buzz_videos",
+      "mz_buzzwords",
+      "naver_datalab",
+      "naver_autocomplete"
+    ],
+    "data_mode": "live"
+  },
+  "primary_axis": {
+    "axis_type": "shortform_or_meme",
+    "axis_label": "늙크크",
+    "source_context": "'영크크'가 최신 유행어로 변한 이유와 실용적인 쇼핑 리뷰의 소비가 꾸준히 이루어짐.",
+    "usage_caution": "원문 맥락·팬덤·인물 이슈 분리 후 활용",
+    "linked_angles": [
+      "반응형 유행어",
+      "크리에이터 리뷰",
+      "실용 쇼핑 리뷰",
+      "Shorts 패턴"
+    ]
+  },
+  "gate_metrics": {
+    "stage1_passed": true,
+    "stage2_passed": true,
+    "stage3_passed": true,
+    "retries": 0,
+    "placeholder_count": 0,
+    "missing_section_count": 0,
+    "rejected_noise_count": 0
+  },
+  "sections": {
+    "headline_lead_cross_keywords": {
+      "headline": "늗크크 유행어와 크리에이터 리뷰 확산",
+      "lead": "오늘의 숏폼 생태계에서 늗크크 중심의 반응형 유행어와 크리에이터 리뷰가 확산되고 있습니다.",
+      "cross_keywords": [
+        "반응형 유행어",
+        "크리에이터 리뷰",
+        "실용 쇼핑 리뷰",
+        "Shorts 패턴"
+      ]
+    },
+    "viral_shopping_3": [
+      {
+        "rank": 1,
+        "topic": "반응형 밈·유행어: 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 조선일보",
+        "angle": [
+          "가성비"
+        ]
+      },
+      {
+        "rank": 2,
+        "topic": "크리에이터·리뷰·일상 코드: 실사용 장바구니·비교 리뷰처럼 저장해 두고 따라 사기 좋은 실용 숏폼이 꾸준히 소비돼요.",
+        "angle": [
+          "가성비"
+        ]
+      }
+    ],
+    "sns_meme_signals_3": [
+      {
+        "rank": 1,
+        "signal": "오늘의 숏폼 생태계에서는 ' 늗크크 ' 중심의 반응형 유행어와 크리에이터 리뷰·일상 코드가 함께 확산되고 있어요.",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      }
+    ],
+    "creator_haul_3": [
+      {
+        "rank": 1,
+        "observation": "유튜브 신조어 퀴즈·숏폼 릴스를 타고 댓글 변주와 함께 빠르게 확산 중이에요."
+      },
+      {
+        "rank": 2,
+        "observation": "크리에이터 하울(9건) 내돈내산·가성비 검증 흐름"
+      }
+    ],
+    "search_intent_3": [
+      {
+        "rank": 1,
+        "intent": "'요즘 유행어': 요즘 유행어 2026, 요즘 유행어 뜻"
+      },
+      {
+        "rank": 2,
+        "intent": "'MZ 신조어': mz 신조어 퀴즈, mz 신조어 모음"
+      }
+    ]
+  },
+  "audit_summary": {
+    "clickbait_removed": true,
+    "guardrail_enforced": true,
+    "final_output_clean": true
+  }
+}
