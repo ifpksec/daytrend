@@ -1,7 +1,7 @@
 {
- "run_id": "20261208-2012",
- "collected_at": "2026-12-08 20:12 KST",
- "collected_iso": "2026-12-08T20:12:44.159233+09:00",
+ "run_id": "20261208-2026",
+ "collected_at": "2026-12-08 20:26 KST",
+ "collected_iso": "2026-12-08T20:26:03.653463+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -21,7 +21,7 @@
   },
   "youtube_shorts": {
    "ok": true,
-   "count": 10
+   "count": 5
   },
   "x_trends": {
    "ok": true,
@@ -41,11 +41,11 @@
   },
   "mz_buzz_videos": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "mz_buzzwords": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "naver_datalab": {
    "ok": true,
@@ -84,13 +84,13 @@
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
-   "title": "MLT-R706 드럼 삼성전자 SL-K7400LX K7600LX X7500LX",
-   "price": "245,000원",
+   "title": "스포타임 플레이테이프 5cm 체육관 바닥 라인 크레이프 테이프 기초체력운동",
+   "price": "10,040원",
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
-   "title": "투명 미니 집게 명찰만들기 냉장고 서류 사원증 사무 번호표 인쇄",
-   "price": "1,000원",
+   "title": "대원제약 대원헬스 면역 장대원 키즈 프로바이오틱스 유산균(6박스/6개월분)MKS060",
+   "price": "53,840원",
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
@@ -174,13 +174,13 @@
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
-   "title": "(열린화방) 민신 쌍유통(80번)",
-   "price": "14,000원",
+   "title": "다우리 육상 던지기공 200g 던지기시합 연습공 투척용",
+   "price": "14,880원",
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
-   "title": "갤럭시노트10.1 2014 에디션 고투명 보호필름",
-   "price": "4,500원",
+   "title": "NFC착즙 100% 석류즙 1L x 1병 / 석류원액주스",
+   "price": "9,270원",
    "url": "https://www.11st.co.kr/browsing/BestSeller.tmall?method=getBestSellerMain"
   },
   {
@@ -246,29 +246,29 @@
  ],
  "viral_videos": [
   {
-   "id": "iwEaNgFglsc",
-   "query": "올리브영 추천템 내돈내산",
-   "title": "올영세일 쇼핑 전에 보세요 진짜 잘 쓰는 내돈내산 올리브영 추천템 14가지 (메이크업·헤어·생활템)",
-   "channel": "",
-   "views": 0,
-   "thumb": "https://i.ytimg.com/vi/iwEaNgFglsc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=iwEaNgFglsc"
-  },
-  {
    "id": "J1klbqNf_xI",
    "query": "올리브영 추천템 내돈내산",
    "title": "30만 뷰티 유튜버는 올영세일 때 뭐 살까..? 올영 고인물의 찐 장바구니 털이",
-   "channel": "",
-   "views": 0,
+   "channel": "오션 OCEAN",
+   "views": 93618,
    "thumb": "https://i.ytimg.com/vi/J1klbqNf_xI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=J1klbqNf_xI"
+  },
+  {
+   "id": "iwEaNgFglsc",
+   "query": "올리브영 추천템 내돈내산",
+   "title": "올영세일 쇼핑 전에 보세요 진짜 잘 쓰는 내돈내산 올리브영 추천템 14가지 (메이크업·헤어·생활템)",
+   "channel": "Minjeong Park",
+   "views": 38151,
+   "thumb": "https://i.ytimg.com/vi/iwEaNgFglsc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=iwEaNgFglsc"
   },
   {
    "id": "NnfYolNjq7o",
    "query": "올리브영 추천템 내돈내산",
    "title": "이래야 돈 쓰지;; 화장품이 넘쳐나도 #내돈내산 하는 올영템ㅣ2026 올리브영 베스트ㅣ초보자용, 쌩얼치트키 등",
-   "channel": "",
-   "views": 0,
+   "channel": "하이예나 Hiyena",
+   "views": 15417,
    "thumb": "https://i.ytimg.com/vi/NnfYolNjq7o/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=NnfYolNjq7o"
   },
@@ -277,7 +277,7 @@
    "query": "다이소 신상 꿀템 2026",
    "title": "역대급 패치&단추코어 신상이 다이소에? 다이소 패치워크 시리즈 12/5(토) 출시! 하트 패치가 포인트인 북커버부터 단추 덕후 설레게 하는 단추 스티커까지!",
    "channel": "다이소",
-   "views": 50491,
+   "views": 50577,
    "thumb": "https://i.ytimg.com/vi/K8-Os_9MGMc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=K8-Os_9MGMc"
   },
@@ -286,7 +286,7 @@
    "query": "다이소 신상 꿀템 2026",
    "title": "최근 가장 핫한 난리난 다이소 꿀템 10가지 다이소추천템 다이소꿀템 다이소신상",
    "channel": "담고사고",
-   "views": 13262,
+   "views": 13276,
    "thumb": "https://i.ytimg.com/vi/MX0GkyHqlzU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=MX0GkyHqlzU"
   },
@@ -302,9 +302,9 @@
   {
    "id": "Pm52kpq-eOg",
    "query": "무신사 패션 하울 20대",
-   "title": "겨울 코디 고민 끝! 9가지 니트 코디 추천꾸안꾸 겨울 코디ㅣ겨울 스커트 패션하울ㅣ레이어드 연말룩 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 쇼핑몰 추천 에이블리 세일 블프",
+   "title": "매일 입고 싶은 겨울 니트 & 이너 코디 9가지데일리룩부터 연말룩까지ㅣ패션하울 패션룩북 겨울 스커트 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 쇼핑몰 추천 에이블리 세일 블프",
    "channel": "희다 he_eda",
-   "views": 6619,
+   "views": 6651,
    "thumb": "https://i.ytimg.com/vi/Pm52kpq-eOg/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Pm52kpq-eOg"
   },
@@ -313,7 +313,7 @@
    "query": "무신사 패션 하울 20대",
    "title": "4만원 대 ~ 헤비 아우터와 겨울 이너 템 + 코디 팁 까지 갓성비 끝판왕 겨울 데일리 룩 모음집 ..",
    "channel": "HYOMIN KOO구효민",
-   "views": 11679,
+   "views": 11691,
    "thumb": "https://i.ytimg.com/vi/Ck8aTnoYc9U/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Ck8aTnoYc9U"
   },
@@ -328,6 +328,38 @@
   }
  ],
  "google_trends": [
+  {
+   "keyword": "현대위아",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlYPqRFmmB_dw3bfFvbIeZfqDLQMo-Ir7rNrb88zWfVmy84wvKqkINGujJk5U",
+   "news_headline": "현대위아, 글로벌 기후변화 대응평가 3년 연속 최고 등급",
+   "news_url": "https://www.mt.co.kr/industry/2026/12/08/2026120817225460676",
+   "published": "Tue, 8 Dec 2026 02:20:00 -0800"
+  },
+  {
+   "keyword": "회사",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW727aA_FLiFrnEyc4g4NRsUjmNX8gc6VoiWd2Ikj_WYJI7aHQJlM2sn4cm-M",
+   "news_headline": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
+   "news_url": "https://www.yna.co.kr/view/AKR20261208177000004",
+   "published": "Tue, 8 Dec 2026 02:20:00 -0800"
+  },
+  {
+   "keyword": "김용림",
+   "traffic": "100+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSALE_c7bJaq_5s5SrNqGQLh1-XTi8HBEveuJ3fJZl4g6lTV_w8TR0i5dtNapA",
+   "news_headline": "김용림, 남편 故 남일우 빈자리에 '눈물'…\"너무 이상하더라\"",
+   "news_url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120811084537238",
+   "published": "Tue, 8 Dec 2026 02:10:00 -0800"
+  },
+  {
+   "keyword": "대동",
+   "traffic": "100+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSenZ94ycriL-In9fjWnYf1OGZrnQF1_AQ1ffYp_Tmerte4RuxcggmsjgrxIHs",
+   "news_headline": "대동, 재무 부담 해소 위해 희망퇴직·주 4일제 도입",
+   "news_url": "https://www.edaily.co.kr/News/Read?newsId=04008166645676552&mediaCodeNo=257",
+   "published": "Tue, 8 Dec 2026 02:10:00 -0800"
+  },
   {
    "keyword": "안양 정관장 대 울산 현대모비스",
    "traffic": "500+",
@@ -361,52 +393,12 @@
    "published": "Tue, 8 Dec 2026 01:40:00 -0800"
   },
   {
-   "keyword": "해고",
-   "traffic": "200+",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW727aA_FLiFrnEyc4g4NRsUjmNX8gc6VoiWd2Ikj_WYJI7aHQJlM2sn4cm-M",
-   "news_headline": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
-   "news_url": "https://www.yna.co.kr/view/AKR20261208177000004",
-   "published": "Tue, 8 Dec 2026 01:30:00 -0800"
-  },
-  {
    "keyword": "박성한",
    "traffic": "200+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI0KNJGnOyCY9ueREklQVw0ihSeyN7JmKI2iuYfa5tH94f1quXMH6wSpuaxfg",
-   "news_headline": "유격수 부문 골든글러브 수상한 박성한",
-   "news_url": "https://mobile.newsis.com/photo/NISI20261208_0021560841",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvlOSkEkhVEBgSJvgedu3NzneYtbIvlbz785ijAr7o0irGfrJbDMD90GhxdCE",
+   "news_headline": "SSG 박성한 유격수 부문 골든글러브 수상",
+   "news_url": "https://mobile.newsis.com/photo/NISI20261208_0021560842",
    "published": "Tue, 8 Dec 2026 01:10:00 -0800"
-  },
-  {
-   "keyword": "솔비",
-   "traffic": "200+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_sqNkQvZxY5Wv_NkXw6H_noRRwBxm_cAnVvfg6U6j_8RygZGDs8BSWIRNM4A",
-   "news_headline": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
-   "news_url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130",
-   "published": "Tue, 8 Dec 2026 00:40:00 -0800"
-  },
-  {
-   "keyword": "미스터 트롯 4",
-   "traffic": "2000+",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIhEgHA5Jcj3K1A0UqWSTkjhNdDZFwFzZlWJ6_A4UbrVYhPTOwdvYKg-tHbyo",
-   "news_headline": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
-   "news_url": "https://www.yna.co.kr/view/AKR20261207065800005",
-   "published": "Tue, 8 Dec 2026 00:30:00 -0800"
-  },
-  {
-   "keyword": "ott 서비스",
-   "traffic": "2000+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2smc9fR6xjzP42q7hhiudw6vH-CWpNroyizXh-XnB6hihFdWZ2L5IAZALZ2w",
-   "news_headline": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
-   "news_url": "https://www.hankyung.com/article/202612086208g",
-   "published": "Tue, 8 Dec 2026 00:20:00 -0800"
-  },
-  {
-   "keyword": "김용림",
-   "traffic": "100+",
-   "image": "",
-   "news_headline": "",
-   "news_url": "",
-   "published": "Tue, 8 Dec 2026 02:10:00 -0800"
   }
  ],
  "youtube_trending": [
@@ -414,7 +406,7 @@
    "id": "DejkQA-2lcs",
    "title": "[인기급상승] 🇰🇷 대한민국 영화광 1위!! 🎬 타이틀 보유로는 라이벌 자체가 없다는 구독자 님~ 5년 전에 GLV가 시공한 곳을 가볼까요~?",
    "channel": "Fullrange",
-   "views": 63642,
+   "views": 64217,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/DejkQA-2lcs/hqdefault.jpg",
@@ -464,7 +456,7 @@
    "id": "N9eiD9tnARU",
    "title": "고창에서왔어요 - 장민 (김현) #장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 103,
+   "views": 105,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/N9eiD9tnARU/hqdefault.jpg",
@@ -544,73 +536,33 @@
    "id": "ftytrByeEnk",
    "title": "The toilet is clogged!😱 #shorts",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 1790164,
+   "views": 1794135,
    "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
-  },
-  {
-   "id": "vshP7U5GDPk",
-   "title": "#shorts 공룡 아파트 4 | 층간소음 공룡은 누구!? | 공룡동요 | 어린이 인기동요 ★ 티디키즈",
-   "channel": "티디키즈 (인기 동요・동화)",
-   "views": 1610464,
-   "thumb": "https://i.ytimg.com/vi/vshP7U5GDPk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=vshP7U5GDPk"
   },
   {
    "id": "EFQoLdMkxYw",
    "title": "Catch the Siren Thief!😱 #shorts",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 1684194,
+   "views": 1694195,
    "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
   },
   {
-   "id": "UlF9rfdRE8E",
-   "title": "☀️뜨거워 VS 차가워❄️ 온도를 배워요! #Shorts #Cocobi #쇼츠",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 606611,
-   "thumb": "https://i.ytimg.com/vi/UlF9rfdRE8E/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=UlF9rfdRE8E"
-  },
-  {
-   "id": "xtPlQfelQfE",
-   "title": "위키드 초록 마녀가 나타났다!😱 #Shorts #Cocobi #쇼츠",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 449088,
-   "thumb": "https://i.ytimg.com/vi/xtPlQfelQfE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=xtPlQfelQfE"
-  },
-  {
-   "id": "yvOs7Fnooao",
-   "title": "삐걱 삐걱! 좀비 숨바꼭질 댄스🧟👻 #동요 #Shorts #Cocobi #쇼츠",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 890823,
-   "thumb": "https://i.ytimg.com/vi/yvOs7Fnooao/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=yvOs7Fnooao"
+   "id": "vshP7U5GDPk",
+   "title": "#shorts 공룡 아파트 4 | 층간소음 공룡은 누구!? | 공룡동요 | 어린이 인기동요 ★ 티디키즈",
+   "channel": "티디키즈 (인기 동요・동화)",
+   "views": 1613556,
+   "thumb": "https://i.ytimg.com/vi/vshP7U5GDPk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vshP7U5GDPk"
   },
   {
    "id": "WBS87xj2VIg",
    "title": "아기상어 핑크퐁 와플 #shorts",
    "channel": "핑크퐁! 아기상어 올리",
-   "views": 41844681,
+   "views": 41844933,
    "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
-  },
-  {
-   "id": "1Vl7hPSHoeM",
-   "title": "내 옷이 도망가요!😭 #Shorts #Cocobi #쇼츠",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 309651,
-   "thumb": "https://i.ytimg.com/vi/1Vl7hPSHoeM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=1Vl7hPSHoeM"
-  },
-  {
-   "id": "igKEwXca-Zg",
-   "title": "시끄럽게 해서 아기가 깼잖아!😭#Shorts #Cocobi #쇼츠",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 15787546,
-   "thumb": "https://i.ytimg.com/vi/igKEwXca-Zg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=igKEwXca-Zg"
   }
  ],
  "x_trends": [
@@ -700,13 +652,19 @@
    "term": "늙크크",
    "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
    "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보"
+   "context": "[한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 - 연합뉴스 — [한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 연합뉴스"
   },
   {
    "term": "밤티",
    "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
    "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
    "context": "“밤티 몰라요? 밤티나네”…20대 신조어, 40대는 16주 뒤 검색 - 이데일리TV — “밤티 몰라요? 밤티나네”…20대 신조어, 40대는 16주 뒤 검색 이데일리TV"
+  },
+  {
+   "term": "야르",
+   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
+   "context": "[소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' - 연합뉴스 — [소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' 연합뉴스"
   },
   {
    "term": "올크크",
@@ -725,12 +683,6 @@
    "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
    "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk",
    "context": "“막나귀? 무슨 동물이야?”… 맥락없는 신조어에 ‘피로감’ 커진다 - 문화일보 — “막나귀? 무슨 동물이야?”… 맥락없는 신조어에 ‘피로감’ 커진다 문화일보"
-  },
-  {
-   "term": "야르",
-   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
-   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "context": "[소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' - 연합뉴스 — [소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' 연합뉴스"
   }
  ],
  "community": {
@@ -880,60 +832,11 @@
  ],
  "emerging_memes": [
   {
-   "term": "쇼츠",
-   "today_count": 6,
-   "past_avg": 0.0,
-   "surge_ratio": 12.0,
-   "score": 23.35
-  },
-  {
-   "term": "Shorts",
-   "today_count": 6,
-   "past_avg": 0.0,
-   "surge_ratio": 12.0,
-   "score": 23.35
-  },
-  {
    "term": "뚜레쥬르",
    "today_count": 5,
    "past_avg": 0.0,
    "surge_ratio": 10.0,
    "score": 17.92
-  },
-  {
-   "term": "Cocobi",
-   "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
-  },
-  {
-   "term": "Shorts Cocobi",
-   "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
-  },
-  {
-   "term": "Cocobi 쇼츠",
-   "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
-  },
-  {
-   "term": "겨울",
-   "today_count": 5,
-   "past_avg": 0.14,
-   "surge_ratio": 7.78,
-   "score": 13.94
-  },
-  {
-   "term": "코디",
-   "today_count": 4,
-   "past_avg": 0.0,
-   "surge_ratio": 8.0,
-   "score": 12.88
   },
   {
    "term": "shorts",
@@ -957,6 +860,13 @@
    "score": 8.32
   },
   {
+   "term": "겨울",
+   "today_count": 4,
+   "past_avg": 0.29,
+   "surge_ratio": 5.09,
+   "score": 8.19
+  },
+  {
    "term": "하는",
    "today_count": 3,
    "past_avg": 0.14,
@@ -966,9 +876,9 @@
   {
    "term": "뉴진스",
    "today_count": 3,
-   "past_avg": 0.14,
-   "surge_ratio": 4.67,
-   "score": 6.47
+   "past_avg": 0.43,
+   "surge_ratio": 3.23,
+   "score": 4.48
   },
   {
    "term": "장수",
@@ -983,55 +893,95 @@
    "past_avg": 0.0,
    "surge_ratio": 4.0,
    "score": 4.39
+  },
+  {
+   "term": "국내산",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "상하세트",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "홀리데이",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "뚜레쥬르 홀리데이",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "제품교환권",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "뚜레쥬르 제품교환권",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
   }
  ],
  "insights": {
   "engine": "llama-cli",
   "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
   "passes": 7,
-  "elapsed_s": 656.9,
-  "headline": "영크크가 된 늙크크, 오늘의 유행어와 함께 쇼핑 트렌드 살펴보기",
-  "deck": "오늘의 유행어 '늙크크'가 '영크크'를 이어가며 40대의 새로운 표현법을 제시하고 있습니다. 이는 온라인 쇼핑에서도 새로운 트렌드를 만들어내고 있습니다.",
+  "elapsed_s": 453.9,
+  "headline": "노인 청년 문화 격차, MZ 신조어 유행으로 소비 패턴 변화",
+  "deck": "'늙크크'와 '두쫀쿠' 등 신조어가 유행하면서 MZ세대의 소비 패턴이 변화하고 있다. 올리브영 추천템도 다양해졌다.",
   "anchor": {
    "term": "늙크크",
-   "context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보",
+   "context": "[한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 - 연합뉴스 — [한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 연합뉴스",
    "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "why_axis": "오늘의 유행어 '늙크크'는 40대의 새로운 소비 트렌드를 반영하며, 이를 통해 쇼핑과 SNS에서의 변화를 이해할 수 있습니다."
+   "why_axis": "신조어 유행은 MZ세대의 소비 패턴 변화를 보여주며, 이는 기성세대와의 문화 격차를 비꼬는 신조어가 소비 트렌드에 영향을 미치고 있다."
   },
   "key_issues": [
-   "쿡솜씨 한탕식 얼큰국밥 5종 세트 냉동 밀키트 25,520원",
-   "풀토래 닭가슴살 10팩 맛보기세트국내산 16,650원",
-   "뚜레쥬르 홀리데이 스트로베리 퀸 28,500원"
+   "쿡솜씨 한탕식 얼큰국밥 5종 세트, 25,520원",
+   "풀토래 닭가슴살 10팩 맛보기세트, 16,650원",
+   "대원제약 면역유산균 키즈 프로바이오틱스, 53,840원"
   ],
   "meme_signals": [
-   "유행어 '늙크크' 확산 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 (원문 맥락 확인 후 활용)",
-   "유행어 '두쫀쿠' 확산 — 두쫀쿠가 뭐길래···오픈런·조기품절·DIY까지 국내 열풍 이유는 - 경향신문 (원문 맥락 확인 후 활용)"
+   "노인과 청년의 문화 격차를 비꼬는 '늙크크'가 유행 중이다.",
+   "DIY 열풍으로 인해 '두쫀쿠'라는 신조어가 생겨났다.",
+   "KBO에서 울먹이며 수상소감을 말한 구자욱의 모습이 화제다."
   ],
   "video_community": [
-   "올영의 메이크업·헤어·생활템 추천",
-   "다이소 패치워크 시리즈 출시",
-   "1,000원대 연말 꿀템 추천"
+   "올영세일 때 뭐 살까? 오션 OCEAN의 찐 장바구니",
+   "다이소 패치워크 시리즈, 하트 패치가 포인트인 북커버",
+   "겨울 니트 & 이너 코디 9가지, 연말룩까지"
   ],
   "shopping_search": [
-   "올리브영 추천템 내돈내산",
-   "다이소 신상 스티커",
-   "쿠팡 추천템 식품"
+   "'요즘 유행어': 요즘 유행어 2026, 요즘 유행어 뜻 검색 증가",
+   "'MZ 신조어': MZ 신조어 퀴즈, MZ 신조어 모음 검색 증가"
   ],
   "cross_keywords": [
-   "영크크",
-   "노는 40대",
-   "유행어",
-   "온라인 쇼핑"
+   "신조어",
+   "소비패턴"
   ],
   "bm_actions": [
-   "쿡솜씨 한탕식 얼큰국밥 5종 세트 냉동 밀키트 25,520원으로 건강한 저녁 준비하세요.",
-   "뚜레쥬르 홀리데이 스트로베리 퀸 28,500원으로 겨울 특별한 간식을 즐겨보세요.",
-   "올리브영 추천템 내돈내산으로 품질 좋은 화장품을 저렴하게 쇼핑하세요."
+   "쿡솜씨 한탕식 얼큰국밥 5종 세트를 출시하여 MZ 세대의 DIY 열풍에 맞춘 제품으로 선보입니다.",
+   "노인과 청년의 문화 격차를 비꼬는 '늙크크' 트렌드를 반영하여 관련 콘텐츠를 제작합니다.",
+   "올리브영 추천템 내돈내산 캠페인을 진행하여 40대 소비자들의 관심을 끌 것입니다."
   ],
   "analyst_actions": [
-   "영크크가 된 늙크크, '두쫀쿠'와 함께 쇼핑 트렌드를 살펴보세요.",
-   "유행어 '늙크크' 확산으로 '영크크' 모르면 당신도 '늙크크'가 될 수 있어요.",
-   "다이소 패치워크 시리즈 출시로 크리에이티브한 생활템을 찾아보세요."
+   "풀토래 닭가슴살 10팩 맛보기세트를 통해 MZ 세대의 새로운 트렌드를 탐색합니다.",
+   "KBO에서 울먹이며 수상소감을 말한 구자욱의 모습을 바탕으로 관련 콘텐츠를 제작합니다.",
+   "올영세일 때 뭐 살까? 오션 OCEAN의 찐 장바구니를 통해 소비 패턴 변화를 분석합니다."
   ]
  }
 }
