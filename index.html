@@ -893,6 +893,23 @@ function renderMagazine() {
   btHd.appendChild(el('span', 'sec-sub', 'parse → drop → score → translate → format'));
   btSec.appendChild(btHd);
   const btBox = el('div', 'bt-box');
+  const presetRow = el('div', 'jump-links');
+  [
+    ['AFPK · 금융권 취준생', { brand: '한국재무설계협회 AFPK', category: '금융 자격인증 · 커리어', target: '금융권·재무 직무 취준생', tone: '진정성·실전형 멘토', goal: 'CONTENT_HOOK', forbidden: '합격률 보장, 연봉 단정, 자극적 밈 직역' }],
+    ['AFPK · 직장인 입문자', { brand: '한국재무설계협회 AFPK', category: '생활 재무설계 · 돈 관리', target: '2030 직장인 · 사회초년생', tone: '담백·실용적 멘토', goal: 'TONE_GUIDE', forbidden: '확정 수익, 원금 보장, 단기 급등' }],
+    ['AFPK · 경력전환/생애설계', { brand: '한국재무설계협회 AFPK', category: '은퇴·생애설계 · 실무 역량', target: '경력전환자 · 금융/상담 실무자', tone: '신뢰·전문 파트너', goal: 'DELTA_WATCH', forbidden: '소득 보장, 교육 면제 일반화, 가십 밈' }],
+  ].forEach(([plbl, pcfg]) => {
+    const pb = el('button', 'jump-pill', plbl);
+    pb.onclick = () => {
+      btGrid.querySelectorAll('input[data-bt-key]').forEach(i => {
+        if (pcfg[i.dataset.btKey] != null) i.value = pcfg[i.dataset.btKey];
+      });
+      gSel.value = pcfg.goal;
+      runBtn.click();
+    };
+    presetRow.appendChild(pb);
+  });
+  btBox.appendChild(presetRow);
   const btGrid = el('div', 'bt-grid');
   const btCfg = (() => {
     try { return JSON.parse(localStorage.getItem('daytrend_bt_cfg') || 'null') || {}; } catch { return {}; }
