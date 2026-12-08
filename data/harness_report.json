@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "report_title": "DAYTREND: MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서",
+    "as_of_date": "2026-12-08",
+    "run_id": "20261208-2125",
+    "collection_round": 2,
+    "coverage_gaps": [],
+    "sources_checked": [
+      "google_trends",
+      "shopping_best",
+      "viral_videos",
+      "youtube_trending",
+      "youtube_shorts",
+      "x_trends",
+      "theqoo",
+      "nate",
+      "clien_jirum",
+      "mz_buzz_videos",
+      "mz_buzzwords",
+      "naver_datalab",
+      "naver_autocomplete"
+    ],
+    "data_mode": "live"
+  },
+  "primary_axis": {
+    "axis_type": "shortform_or_meme",
+    "axis_label": "늙크크",
+    "source_context": "'늙크크'가 유행하면서 쇼핑과 소비 패턴이 변화하고 있어, 이에 따른 트렌드를 이해하는 것이 중요합니다.",
+    "usage_caution": "원문 맥락·팬덤·인물 이슈 분리 후 활용",
+    "linked_angles": [
+      "노는세대",
+      "영크크",
+      "노는세대",
+      "ederland"
+    ]
+  },
+  "gate_metrics": {
+    "stage1_passed": true,
+    "stage2_passed": true,
+    "stage3_passed": true,
+    "retries": 0,
+    "placeholder_count": 0,
+    "missing_section_count": 0,
+    "rejected_noise_count": 2
+  },
+  "sections": {
+    "headline_lead_cross_keywords": {
+      "headline": "노는 세대, '늙크크'와 함께하는 유행어 트렌드",
+      "lead": "'영크크'를 모르면 '늙크크'가 되는 시대, 쇼핑과 소비 팁을 함께 알아보세요. 오늘의 유행어와 함께 트렌드를 잡아보세요!",
+      "cross_keywords": [
+        "노는세대",
+        "영크크",
+        "노는세대",
+        "ederland"
+      ]
+    },
+    "viral_shopping_3": [
+      {
+        "rank": 1,
+        "topic": "쿡솜씨 한탕식 얼큰국밥 5종 세트 냉동 밀키트, 25,520원",
+        "angle": [
+          "가성비"
+        ]
+      },
+      {
+        "rank": 2,
+        "topic": "풀토래 닭가슴살 10팩 맛보기세트 국내산, 16,650원",
+        "angle": [
+          "가성비"
+        ]
+      },
+      {
+        "rank": 3,
+        "topic": "뚜레쥬르 홀리데이 스트로베리 퀸, 28,500원",
+        "angle": [
+          "가성비"
+        ]
+      }
+    ],
+    "sns_meme_signals_3": [
+      {
+        "rank": 1,
+        "signal": "유행어 '늙크크' 확산 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 (원문 맥락 확인 후 활용)",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      },
+      {
+        "rank": 2,
+        "signal": "유행어 '야르' 확산 — 소셜 \"신조어 아니었네\"20년만에 돌아와 세대 잇는 '야르' - 연합뉴스 (원문 맥락 확인 후 활용)",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      }
+    ],
+    "creator_haul_3": [
+      {
+        "rank": 1,
+        "observation": "올영의 메이크업·헤어·생활템 추천"
+      },
+      {
+        "rank": 2,
+        "observation": "다이소 패치워크 시리즈 12/5 출시"
+      },
+      {
+        "rank": 3,
+        "observation": "겨울 니트 & 이너 활용 코디"
+      }
+    ],
+    "search_intent_3": [
+      {
+        "rank": 1,
+        "intent": "'요즘 유행어': 요즘 유행어 2026, 요즘 유행어 뜻 검색 증가"
+      },
+      {
+        "rank": 2,
+        "intent": "'MZ 신조어': MZ 신조어 퀴즈, MZ 신조어 모음 검색 증가"
+      }
+    ]
+  },
+  "audit_summary": {
+    "clickbait_removed": true,
+    "guardrail_enforced": true,
+    "final_output_clean": true
+  }
+}

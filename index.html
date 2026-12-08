@@ -222,6 +222,16 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
         <h1 class="brand">DAYTREND</h1>
         <span class="brand-sub">MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서</span>
       </div>
+      <nav class="mast-nav">
+        <button id="feedModeBtn" class="nav-btn on" onclick="setViewMode('feed')">아티클 피드</button>
+        <button id="reportModeBtn" class="nav-btn" onclick="setViewMode('report')">보고서 전문</button>
+        <button id="pinFilterBtn" class="nav-btn" onclick="togglePinFilter()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>핀 저장함</span>
+          <span id="pinCount">0</span>
+        </button>
+        <select id="runSelect" class="run-sel" aria-label="리포트 회차 선택"></select>
+      </nav>
     </div>
   </header>
   <main id="app"><div class="empty">최신 리서치 리포트를 불러오는 중입니다.</div></main>
@@ -232,10 +242,10 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 </div>
 <script>
 const app = document.getElementById('app');
-const runSelect = { value: '' };
+const runSelect = document.getElementById('runSelect');
 const metaTime = document.getElementById('metaTime');
-const pinFilterBtn = null;
-const pinCountEl = { textContent: '' };
+const pinFilterBtn = document.getElementById('pinFilterBtn');
+const pinCountEl = document.getElementById('pinCount');
 
 let CURRENT = null;
 let PIN_ONLY = false;
@@ -255,6 +265,9 @@ const DAYS_PER_PAGE = 7;
 function setViewMode(mode) {
   VIEW_MODE = mode;
   PIN_ONLY = false;
+  pinFilterBtn.classList.remove('on');
+  document.getElementById('feedModeBtn')?.classList.toggle('on', mode === 'feed');
+  document.getElementById('reportModeBtn')?.classList.toggle('on', mode === 'report');
   if (location.hash.startsWith('#detail/')) location.hash = '';
   render();
 }
@@ -326,8 +339,13 @@ function openDetail(item) {
   window.scrollTo(0, 0);
 }
 
-function makePinBtn() {
-  return document.createTextNode('');
+function makePinBtn(item) {
+  const on = isPinned(item.key);
+  const b = el('button', 'pin-icon-btn' + (on ? ' on' : ''));
+  b.title = on ? '핀 해제' : '핀 저장';
+  b.appendChild(svgBookmark(on));
+  b.onclick = (e) => { e.stopPropagation(); togglePin(item); };
+  return b;
 }
 
 function normalizeItems(d) {
@@ -1458,12 +1476,21 @@ async function boot() {
     const badRx = /(15~32|50~95|매거진\s*제목|리드\s*요약|문장\s*\d|키워드\s*\d)/;
     const runs = (idx.runs || []).filter(r => !badRx.test(r.headline || ''));
     ALL_RUNS = runs;
-    if (runs.length) {
-      runSelect.value = runs[0].path;
-      await loadPath(runs[0].path);
-    } else {
-      await loadPath('data/latest.json');
-    }
+    runSelect.innerHTML = '';
+    runs.forEach(r => {
+      const opt = el('option', null, r.collected_at || r.run_id);
+      opt.value = r.path;
+      runSelect.appendChild(opt);
+    });
+    runSelect.onchange = () => {
+      location.hash = '';
+      VIEW_MODE = 'report';
+      document.getElementById('feedModeBtn')?.classList.remove('on');
+      document.getElementById('reportModeBtn')?.classList.add('on');
+      loadPath(runSelect.value);
+    };
+    if (runs.length) await loadPath(runs[0].path);
+    else await loadPath('data/latest.json');
   } catch {
     try { await loadPath('data/latest.json'); }
     catch { app.innerHTML = '<div class="empty">아직 발행된 매거진이 없습니다.</div>'; }
