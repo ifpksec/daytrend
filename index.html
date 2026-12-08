@@ -30,7 +30,7 @@ button,select{font:inherit;color:inherit}
 .wrap{max-width:1280px;margin:0 auto;padding:0 24px}
 @media (max-width:640px){.wrap{padding:0 16px}}
 
-.masthead{padding:28px 0 18px;border-bottom:1px solid var(--fg);margin-bottom:32px}
+.masthead{padding:18px 0 14px;border-bottom:1px solid var(--fg);margin-bottom:24px}
 .mast-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
 @media (max-width:640px){.mast-meta{font-size:10px;letter-spacing:.06em}}
 .mast-bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
@@ -213,15 +213,9 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 <body>
 <div class="wrap">
   <header class="masthead">
-    <div class="mast-meta">
-      <span>TREND RESEARCH REPORT · MZ CONSUMER &amp; VIRAL STUDY</span>
-      <span id="metaTime">LOADING</span>
-    </div>
     <div class="mast-bar">
-      <div class="brand-wrap">
-        <h1 class="brand">DAYTREND</h1>
-        <span class="brand-sub">MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서</span>
-      </div>
+      <h1 class="brand">DAYTREND</h1>
+      <span id="metaTime" class="sec-sub">LOADING</span>
     </div>
   </header>
   <main id="app"><div class="empty">최신 리서치 리포트를 불러오는 중입니다.</div></main>
@@ -711,27 +705,99 @@ function buildFullArticleBody(data) {
   if (ins.anchor && ins.anchor.term) {
     const ax = el('div', 'axis-box');
     ax.style.marginBottom = '0';
-    ax.appendChild(el('strong', null, 'TODAY\'S MEME · 중심 축: ' + ins.anchor.term));
+    const top = el('div', 'axis-top');
+    top.appendChild(el('strong', null, 'TODAY\'S MEME · 중심 축: ' + ins.anchor.term));
+    const sb = el('button', 'share-btn', '친구 공유용 복사');
+    sb.onclick = () => {
+      const m4 = ins.meme_4axes || {};
+      const sf = ins.shortform_pack || {};
+      const txt = `[오늘의 밈 · ${ins.anchor.term}]\n${m4.friend_opener || ins.deck || ''}\n\n• 언어/밈: ${m4.language_meme || ''}\n• 심리/관계: ${m4.psychology_relation || ''}\n• 확산: ${m4.platform_spread || ''}\n• 소비/일상: ${m4.consumption_daily || ''}\n${(sf.hashtags || []).join(' ')}`;
+      navigator.clipboard?.writeText(txt).then(() => {
+        sb.textContent = '복사됨 ✓';
+        setTimeout(() => { sb.textContent = '친구 공유용 복사'; }, 1800);
+      }).catch(() => {});
+    };
+    top.appendChild(sb);
+    ax.appendChild(top);
     ax.appendChild(document.createTextNode(ins.anchor.why_axis || ins.anchor.context || ''));
     body.appendChild(ax);
   }
-  const grid = el('div', 'art-grid');
-  [
-    ['01 · 유래 · SNS 밈 시그널', ins.meme_signals],
-    ['02 · 소비 심리 · 바이럴 쇼핑', ins.key_issues],
-    ['03 · 크리에이터 · 숏폼 확산', ins.video_community],
-    ['04 · 검색 의도 · 활용 포인트', ins.shopping_search],
-  ].forEach(([lbl, arr]) => {
-    if (!arr || !arr.length) return;
-    const sec = el('div', 'art-sec');
-    sec.appendChild(el('h4', null, lbl));
-    const ul = el('ul');
-    arr.forEach(txt => ul.appendChild(el('li', null, txt)));
-    sec.appendChild(ul);
-    grid.appendChild(sec);
-  });
-  if (grid.children.length) body.appendChild(grid);
-  if ((ins.bm_actions && ins.bm_actions.length) || (ins.analyst_actions && ins.analyst_actions.length)) {
+
+  const m4 = ins.meme_4axes;
+  if (m4) {
+    const grid = el('div', 'art-grid');
+    [
+      ['① 언어·밈 축 (말맛과 다의성)', m4.language_meme],
+      ['② 심리·관계 축 (공감과 완충)', m4.psychology_relation],
+      ['③ 플랫폼·확산 축 (짤·댓글 변주)', m4.platform_spread],
+      ['④ 소비·일상 축 (예산·지출 연결)', m4.consumption_daily],
+    ].forEach(([lbl, txt]) => {
+      if (!txt) return;
+      const sec = el('div', 'art-sec');
+      sec.appendChild(el('h4', null, lbl));
+      sec.appendChild(el('div', null, txt));
+      grid.appendChild(sec);
+    });
+    if (grid.children.length) body.appendChild(grid);
+    if (m4.usage_caution || m4.friend_opener) {
+      const cb = el('div', 'caution-box');
+      cb.innerHTML = `<strong>활용 주의 & 친구에게 건넬 한마디</strong><div>${m4.usage_caution || ''}</div>` + (m4.friend_opener ? `<div style="margin-top:6px;color:var(--acc);font-weight:600">"${m4.friend_opener}"</div>` : '');
+      body.appendChild(cb);
+    }
+  } else {
+    const grid = el('div', 'art-grid');
+    [
+      ['01 · 유래 · SNS 밈 시그널', ins.meme_signals],
+      ['02 · 소비 심리 · 바이럴 쇼핑', ins.key_issues],
+      ['03 · 크리에이터 · 숏폼 확산', ins.video_community],
+      ['04 · 검색 의도 · 활용 포인트', ins.shopping_search],
+    ].forEach(([lbl, arr]) => {
+      if (!arr || !arr.length) return;
+      const sec = el('div', 'art-sec');
+      sec.appendChild(el('h4', null, lbl));
+      const ul = el('ul');
+      arr.forEach(txt => ul.appendChild(el('li', null, txt)));
+      sec.appendChild(ul);
+      grid.appendChild(sec);
+    });
+    if (grid.children.length) body.appendChild(grid);
+  }
+
+  const sf = ins.shortform_pack;
+  if (sf && (sf.hook_3s || (sf.hashtags && sf.hashtags.length))) {
+    const sfBox = el('div', 'art-sec');
+    sfBox.appendChild(el('h4', null, '숏폼 실전 훅 & 복붙용 해시태그'));
+    if (sf.hook_3s) sfBox.appendChild(el('div', null, `3초 자막 훅: "${sf.hook_3s}"`));
+    if (sf.dm_copy) sfBox.appendChild(el('div', 'vsub', `카톡/DM 멘트: "${sf.dm_copy}"`));
+    if (sf.hashtags && sf.hashtags.length) sfBox.appendChild(el('div', 'bt-score', sf.hashtags.join(' ')));
+    body.appendChild(sfBox);
+  }
+
+  const bt = ins.brand_translation;
+  const ir = ins.iterative_report;
+  if ((bt && bt.signals && bt.signals.length) || (ir && ir.insights_detail && ir.insights_detail.length)) {
+    const aGrid = el('div', 'art-grid');
+    if (bt && bt.signals && bt.signals.length) {
+      const sec = el('div', 'art-sec');
+      sec.appendChild(el('h4', null, 'BRAND TRANSLATION · 브랜드 마케팅 시그널'));
+      if (bt.dropped_summary) sec.appendChild(el('div', 'vsub', bt.dropped_summary));
+      const ul = el('ul');
+      bt.signals.forEach(s => ul.appendChild(el('li', null, `${s.source} → ${s.translation} | 적용: ${s.idea}`)));
+      sec.appendChild(ul);
+      aGrid.appendChild(sec);
+    }
+    if (ir && ir.insights_detail && ir.insights_detail.length) {
+      const sec = el('div', 'art-sec');
+      sec.appendChild(el('h4', null, 'ITERATIVE REPORT · 근거 등급 & 반전 조건'));
+      const eg = ir.evidence_grades || {};
+      if (eg.confirmed && eg.confirmed.length) sec.appendChild(el('div', 'vsub', '[확인됨] ' + eg.confirmed.join(' · ')));
+      const ul = el('ul');
+      ir.insights_detail.forEach(it => ul.appendChild(el('li', null, `${it.title} (꺾일 조건: ${it.reversal})`)));
+      sec.appendChild(ul);
+      aGrid.appendChild(sec);
+    }
+    body.appendChild(aGrid);
+  } else if ((ins.bm_actions && ins.bm_actions.length) || (ins.analyst_actions && ins.analyst_actions.length)) {
     const aGrid = el('div', 'art-grid');
     [
       ['BM ACTION · 브랜드 마케팅 시사점', ins.bm_actions],
