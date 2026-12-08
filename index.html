@@ -179,6 +179,16 @@ main{padding-bottom:80px;display:flex;flex-direction:column;gap:44px}
 .rel-ins{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);display:flex;flex-direction:column;gap:8px}
 .rel-ins-lbl{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--acc);text-transform:uppercase}
 .rel-ins ul{margin:0;padding-left:16px;display:flex;flex-direction:column;gap:5px;font-size:13.5px}
+.bt-box{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-direction:column;gap:14px}
+.bt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:800px){.bt-grid{grid-template-columns:1fr}}
+.bt-field{display:flex;flex-direction:column;gap:4px}
+.bt-field label{font-size:11.5px;color:var(--mut);font-weight:600}
+.bt-field input,.bt-field select{height:34px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font-size:13px}
+.bt-acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bt-out{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:12px}
+.bt-item{padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+.bt-score{font-size:11.5px;color:var(--acc);font-weight:600}
 </style>
 </head>
 <body>
@@ -405,6 +415,86 @@ function mountEmbed(box, vid, title) {
   ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
   ifr.allowFullscreen = true;
   box.appendChild(ifr);
+}
+
+function runBrandTranslator(d, cfg) {
+  const ins = d.insights || {};
+  const signals = [];
+  (ins.meme_signals || []).forEach(t => signals.push({ group: '밈/유행어', text: t }));
+  (d.mz_buzzwords || []).slice(0, 5).forEach(b => signals.push({ group: '밈/유행어', text: b.term + (b.context ? ' — ' + b.context : '') }));
+  (ins.key_issues || []).forEach(t => signals.push({ group: '쇼핑/핫딜', text: t }));
+  (d.shopping_best || []).slice(0, 5).forEach(s => signals.push({ group: '쇼핑/핫딜', text: s.title + (s.price ? ' (' + s.price + ')' : '') }));
+  (ins.video_community || []).forEach(t => signals.push({ group: '콘텐츠/하울', text: t }));
+  (d.x_trends || []).slice(0, 4).forEach(x => signals.push({ group: '커뮤니티/X', text: x.keyword }));
+
+  const forb = (cfg.forbidden || '').split(/[,，\n]+/).map(s => s.trim().toLowerCase()).filter(Boolean);
+  const catToks = (cfg.category || '').split(/[/,\s]+/).map(s => s.trim().toLowerCase()).filter(w => w.length >= 2);
+  const tgtToks = (cfg.target || '').split(/[/,\s·~]+/).map(s => s.trim().toLowerCase()).filter(w => w.length >= 2);
+
+  const dropped = [];
+  const kept = [];
+  signals.forEach(sig => {
+    const low = sig.text.toLowerCase();
+    if (forb.some(f => low.includes(f))) { dropped.push({ ...sig, reason: '금지 소재 해당' }); return; }
+    if (sig.group === '커뮤니티/X' && sig.text.length < 4) { dropped.push({ ...sig, reason: '맥락 불명확 단발 키워드' }); return; }
+    if (sig.group === '밈/유행어' && /정치|혐오|사건/.test(sig.text)) { dropped.push({ ...sig, reason: '리스크 소재' }); return; }
+    let rel = 3;
+    if (catToks.some(c => low.includes(c)) || /올리브영|다이소|쿠팡|무신사|가성비|성분|저당|식품|뷰티|리빙|테크/.test(low)) rel += 1;
+    if (tgtToks.some(t => low.includes(t)) || /mz|2030|내돈내산|직장인|자취/.test(low)) rel += 1;
+    let act = sig.group === '쇼핑/핫딜' || sig.group === '콘텐츠/하울' ? 4 : 3;
+    if (cfg.goal === 'CONTENT_HOOK' && (sig.group === '밈/유행어' || sig.group === '콘텐츠/하울')) act = 5;
+    if (cfg.goal === 'PROMO_TIMING' && sig.group === '쇼핑/핫딜') act = 5;
+    if (cfg.goal === 'TONE_GUIDE' && sig.group === '밈/유행어') act = 5;
+    const safe = /#|투수|클리닉|팬덤/.test(sig.text) ? 3 : 5;
+    kept.push({ ...sig, rel: Math.min(5, rel), act: Math.min(5, act), safe, total: Math.min(5, rel) + Math.min(5, act) + safe });
+  });
+
+  kept.sort((a, b) => b.total - a.total);
+  const top = kept.slice(0, 4);
+  const brand = cfg.brand || '우리 브랜드';
+  const tone = cfg.tone || '담백·실용적';
+
+  const translated = top.map(it => {
+    let angle = '가성비·실용 검증 소비 맥락';
+    let idea = `${brand} 핵심 제품/혜택을 '${tone}' 톤으로 1컷 카드뉴스 제작`;
+    let caution = '과잉 편승이나 어색한 밈 직역을 피하고 브랜드 본래 강점에 연결하세요.';
+    if (it.group === '밈/유행어') {
+      angle = '가벼운 공감·심야 소통·반전 리액션 정서 코드';
+      idea = cfg.goal === 'TONE_GUIDE'
+        ? `[${cfg.goal}] 유행어 직역 대신 '공감 한마디·리액션' 정서만 차용해 ${brand} 캡션 가이드에 반영`
+        : `[${cfg.goal}] "${brand}도 요즘 이 포인트에 진심" — 밈의 상황 코드만 빌린 ${tone} 숏폼 훅 1건 기획`;
+      caution = '신조어 원형을 억지로 쓰지 말고, 팬덤/인물 맥락 충돌 여부를 발행 전 점검하세요.';
+    } else if (it.group === '쇼핑/핫딜') {
+      angle = '체감 혜택·소용량·대체(듀프)·쟁여템 구매 트리거';
+      idea = cfg.goal === 'PROMO_TIMING'
+        ? `[${cfg.goal}] '${cfg.category || '주력'}' 입문용 소용량/번들 구성으로 체감 혜택 타이밍 프로모션 집행`
+        : `[${cfg.goal}] ${brand} 가격·성분 대비 체감 가치를 비교표 1장으로 시각화해 ${cfg.target || '타깃'} 설득`;
+    } else if (it.group === '콘텐츠/하울') {
+      angle = '광고 배제 내돈내산 검증·사용 루틴 공유 포맷';
+      idea = `[${cfg.goal}] 완벽한 연출 대신 실사용 1주 후기·장바구니 루틴 포맷으로 ${brand} 콘텐츠 구성`;
+    }
+    return { ...it, angle, idea, caution };
+  });
+
+  return {
+    droppedSummary: dropped.length
+      ? `총 ${dropped.length}건 제외 (${[...new Set(dropped.map(x => x.reason))].join(', ')})`
+      : '금지 소재·단발 무맥락 노이즈 사전 필터링 후 브랜드 적합도 상위 시그널만 선별했습니다.',
+    translated,
+  };
+}
+
+function buildBrandPromptText(d, cfg) {
+  const ins = d.insights || {};
+  const rawReport = [
+    `# ${ins.headline || ''}`,
+    ins.deck || '',
+    '## 핵심 쇼핑/핫딜', ...(ins.key_issues || []),
+    '## 밈/유행어', ...(ins.meme_signals || []),
+    '## 크리에이터/하울', ...(ins.video_community || []),
+    '## 검색 의도', ...(ins.shopping_search || []),
+  ].filter(Boolean).join('\n');
+  return `[BRAND_TREND_FILTER_PROMPT]\n- BRAND_NAME: "${cfg.brand}"\n- CATEGORY: "${cfg.category}"\n- TARGET_AUDIENCE: "${cfg.target}"\n- BRAND_TONE: "${cfg.tone}"\n- GOAL_TYPE: "${cfg.goal}"\n- FORBIDDEN_TERMS: "${cfg.forbidden}"\n- RAW_REPORT: """\n${rawReport}\n"""`;
 }
 
 function renderDetail(key) {
@@ -796,6 +886,92 @@ function renderMagazine() {
     });
     app.appendChild(actGrid);
   }
+
+  const btSec = el('section');
+  const btHd = el('div', 'sec-hd');
+  btHd.appendChild(el('h2', null, 'BRAND TREND FILTER · 브랜드 마케팅 시그널 번역기'));
+  btHd.appendChild(el('span', 'sec-sub', 'parse → drop → score → translate → format'));
+  btSec.appendChild(btHd);
+  const btBox = el('div', 'bt-box');
+  const btGrid = el('div', 'bt-grid');
+  const btCfg = (() => {
+    try { return JSON.parse(localStorage.getItem('daytrend_bt_cfg') || 'null') || {}; } catch { return {}; }
+  })();
+  const mkField = (lbl, key, ph, val) => {
+    const f = el('div', 'bt-field');
+    f.appendChild(el('label', null, lbl));
+    const inp = document.createElement('input');
+    inp.value = btCfg[key] != null ? btCfg[key] : val;
+    inp.placeholder = ph;
+    inp.dataset.btKey = key;
+    f.appendChild(inp);
+    return f;
+  };
+  btGrid.appendChild(mkField('브랜드명 (BRAND_NAME)', 'brand', '예: 데이트렌드', ''));
+  btGrid.appendChild(mkField('업종/카테고리 (CATEGORY)', 'category', '예: 뷰티 / 식음료 / 리빙', '라이프스타일 / 뷰티'));
+  btGrid.appendChild(mkField('핵심 타깃 (TARGET_AUDIENCE)', 'target', '예: 2030 직장인 · 1인 가구', '2030 직장인 · 가성비 중시'));
+  btGrid.appendChild(mkField('브랜드 톤 (BRAND_TONE)', 'tone', '예: 담백·실용적 / 위트·친근함', '담백·실용적'));
+  const gField = el('div', 'bt-field');
+  gField.appendChild(el('label', null, '활용 목적 (GOAL_TYPE)'));
+  const gSel = document.createElement('select');
+  ['CONTENT_HOOK', 'PROMO_TIMING', 'TONE_GUIDE', 'DELTA_WATCH'].forEach(optV => {
+    const o = el('option', null, optV);
+    o.value = optV;
+    if ((btCfg.goal || 'CONTENT_HOOK') === optV) o.selected = true;
+    gSel.appendChild(o);
+  });
+  gField.appendChild(gSel);
+  btGrid.appendChild(gField);
+  btGrid.appendChild(mkField('금지 소재 (FORBIDDEN_TERMS)', 'forbidden', '예: 자극적 밈 직역, 과장 할인', '과장 할인, 정치 이슈'));
+  btBox.appendChild(btGrid);
+
+  const btActs = el('div', 'bt-acts');
+  const runBtn = el('button', 'cta-btn', '마케팅 시그널 번역 실행');
+  const copyPromptBtn = el('button', 'ghost-btn', '프롬프트+리포트 복사');
+  const btOut = el('div', 'bt-out');
+  btOut.style.display = 'none';
+
+  const readCfg = () => {
+    const c = { goal: gSel.value };
+    btGrid.querySelectorAll('input[data-bt-key]').forEach(i => { c[i.dataset.btKey] = i.value.trim(); });
+    try { localStorage.setItem('daytrend_bt_cfg', JSON.stringify(c)); } catch {}
+    return c;
+  };
+
+  runBtn.onclick = () => {
+    const cfg = readCfg();
+    const res = runBrandTranslator(d, cfg);
+    btOut.innerHTML = '';
+    btOut.style.display = 'flex';
+    const drop = el('div', 'caution-box');
+    drop.innerHTML = `<strong>버린 시그널 요약</strong>${res.droppedSummary}`;
+    btOut.appendChild(drop);
+    res.translated.forEach(it => {
+      const card = el('div', 'bt-item');
+      card.appendChild(el('div', 'bt-score', `[${it.group}] 적합도 ${it.total}/15 (관련 ${it.rel} · 실행 ${it.act} · 안전 ${it.safe})`));
+      const orig = el('div');
+      orig.innerHTML = `<strong>${it.text}</strong> → ${it.angle}`;
+      card.appendChild(orig);
+      card.appendChild(el('div', null, `적용 아이디어 (${cfg.goal}): ${it.idea}`));
+      card.appendChild(el('div', 'vsub', `주의점: ${it.caution}`));
+      btOut.appendChild(card);
+    });
+  };
+
+  copyPromptBtn.onclick = () => {
+    const txt = buildBrandPromptText(d, readCfg());
+    navigator.clipboard?.writeText(txt).then(() => {
+      copyPromptBtn.textContent = '프롬프트 복사됨 ✓';
+      setTimeout(() => { copyPromptBtn.textContent = '프롬프트+리포트 복사'; }, 1800);
+    }).catch(() => {});
+  };
+
+  btActs.appendChild(runBtn);
+  btActs.appendChild(copyPromptBtn);
+  btBox.appendChild(btActs);
+  btBox.appendChild(btOut);
+  btSec.appendChild(btBox);
+  app.appendChild(btSec);
 
   const lHead = el('div', 'layer-hd');
   lHead.id = 'sec-evidence';
