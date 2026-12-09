@@ -1,11 +1,11 @@
 {
- "run_id": "20261209-0850",
- "collected_at": "2026-12-09 08:50 KST",
- "collected_iso": "2026-12-09T08:50:39.915004+09:00",
+ "run_id": "20261209-1002",
+ "collected_at": "2026-12-09 10:02 KST",
+ "collected_iso": "2026-12-09T10:02:16.342512+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "clien_jirum": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "youtube_shorts": {
    "ok": true,
-   "count": 3
+   "count": 5
   },
   "x_trends": {
    "ok": true,
@@ -209,25 +209,25 @@
    "query": "올리브영 추천템 내돈내산",
    "title": "30만 뷰티 유튜버는 올영세일 때 뭐 살까..? 올영 고인물의 찐 장바구니 털이",
    "channel": "오션 OCEAN",
-   "views": 94864,
+   "views": 94996,
    "thumb": "https://i.ytimg.com/vi/J1klbqNf_xI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=J1klbqNf_xI"
   },
   {
-   "id": "NnfYolNjq7o",
+   "id": "F8wRtHisrmw",
    "query": "올리브영 추천템 내돈내산",
-   "title": "이래야 돈 쓰지;; 화장품이 넘쳐나도 #내돈내산 하는 올영템ㅣ2026 올리브영 베스트ㅣ초보자용, 쌩얼치트키 등",
-   "channel": "하이예나 Hiyena",
-   "views": 15493,
-   "thumb": "https://i.ytimg.com/vi/NnfYolNjq7o/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=NnfYolNjq7o"
+   "title": "등짝 맞으며 쟁인 연영과 붓기·색조 찐템! 골드올리브 올영세일 추천템",
+   "channel": "디어린",
+   "views": 913,
+   "thumb": "https://i.ytimg.com/vi/F8wRtHisrmw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=F8wRtHisrmw"
   },
   {
    "id": "KWD7gFS_xJ8",
    "query": "다이소 신상 꿀템 2026",
-   "title": "무조건 사야되는 다이소 꿀템 10가지 다이소추천템 다이소꿀템 다이소신상",
-   "channel": "담고사고",
-   "views": 316,
+   "title": "반드시 사야되는 다이소 꿀템 10가지 다이소추천템 다이소꿀템 다이소신상",
+   "channel": "",
+   "views": 0,
    "thumb": "https://i.ytimg.com/vi/KWD7gFS_xJ8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=KWD7gFS_xJ8"
   },
@@ -235,8 +235,8 @@
    "id": "PlQzalyzdF4",
    "query": "다이소 신상 꿀템 2026",
    "title": "이제 웬만한 가전은 다이소로 가세요. 마트가면 5만원인데 단돈 5000원 됐다는 신상 가전 다이소 추천템 10가지",
-   "channel": "슬이뷰",
-   "views": 4026,
+   "channel": "",
+   "views": 0,
    "thumb": "https://i.ytimg.com/vi/PlQzalyzdF4/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=PlQzalyzdF4"
   },
@@ -244,17 +244,17 @@
    "id": "K8-Os_9MGMc",
    "query": "다이소 신상 꿀템 2026",
    "title": "역대급 패치&단추코어 신상이 다이소에? 다이소 패치워크 시리즈 12/5(토) 출시! 하트 패치가 포인트인 북커버부터 단추 덕후 설레게 하는 단추 스티커까지!",
-   "channel": "다이소",
-   "views": 52161,
+   "channel": "",
+   "views": 0,
    "thumb": "https://i.ytimg.com/vi/K8-Os_9MGMc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=K8-Os_9MGMc"
   },
   {
    "id": "Pm52kpq-eOg",
    "query": "무신사 패션 하울 20대",
-   "title": "겨울에 뭐 입지? 9가지 니트 & 이너 활용 코디 추천20대 30대 겨울 코디ㅣ겨울 스커트 레이어드템ㅣ연말룩 패션하울 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 에이블리",
+   "title": "겨울 코디 고민 끝! 9가지 니트 코디 추천꾸안꾸 겨울 코디ㅣ겨울 스커트 패션하울ㅣ레이어드 연말룩 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 쇼핑몰 추천 에이블리 세일 블프",
    "channel": "희다 he_eda",
-   "views": 9437,
+   "views": 9728,
    "thumb": "https://i.ytimg.com/vi/Pm52kpq-eOg/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Pm52kpq-eOg"
   },
@@ -263,7 +263,7 @@
    "query": "무신사 패션 하울 20대",
    "title": "4만원 대 ~ 헤비 아우터와 겨울 이너 템 + 코디 팁 까지 갓성비 끝판왕 겨울 데일리 룩 모음집 ..",
    "channel": "HYOMIN KOO구효민",
-   "views": 12224,
+   "views": 12236,
    "thumb": "https://i.ytimg.com/vi/Ck8aTnoYc9U/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Ck8aTnoYc9U"
   },
@@ -272,83 +272,100 @@
    "query": "무신사 패션 하울 20대",
    "title": "11월에 산 거 . . . 자다 일어나서 언박싱 하는 영상",
    "channel": "이잔",
-   "views": 1460,
+   "views": 1455,
    "thumb": "https://i.ytimg.com/vi/vs1kVdwcnFs/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=vs1kVdwcnFs"
+  },
+  {
+   "id": "Nh4ZTDoY-0o",
+   "query": "올리브영 추천템 내돈내산",
+   "title": "전 올영 메이트의 올영 세일 추천템 피부 구원템부터 광명템까지 N통째 쓰고 있는 애착 화장품 소개 100% 내돈내산, 광고 #올영세일추천",
+   "channel": "며면",
+   "views": 822,
+   "thumb": "https://i.ytimg.com/vi/Nh4ZTDoY-0o/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Nh4ZTDoY-0o"
   }
  ],
  "google_trends": [
   {
-   "keyword": "노화",
+   "keyword": "국시원",
    "traffic": "200+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyK-44g4OHc9ZFgJaVhjrO0-qhqggeD6SORrLnGhwvXojq-229yYONb6JVD9Q",
-   "news_headline": "‘저속노화’위한 단백질 섭취법…“아침 식사가 중요해” [닥터한방]",
-   "news_url": "https://news.kbs.co.kr/news/view.do?ncd=8731181",
-   "published": "Tue, 8 Dec 2026 14:40:00 -0800"
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3ZurxojNvgUVG5jwqJvY3NAxZ5UnAAVeLoYLqTH0dTKRVgE7mOQcOuvRP-TM",
+   "news_headline": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
+   "news_url": "https://www.yna.co.kr/view/AKR20261208134900530",
+   "published": "Tue, 8 Dec 2026 15:50:00 -0800"
   },
   {
-   "keyword": "김재환",
-   "traffic": "1000+",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSauEJQCfWXYWXK7Ht8M3Fowt_XkbxfbR8g2LcRrB_-7HBHA_rijU50O313a8",
-   "news_headline": "'제발 남아달라' 30억 마다하고 두산 떠났는데...구자욱 유탄, 김재환 자리가 없다",
-   "news_url": "https://www.chosun.com/sports/baseball/2026/12/09/G43WMMBVGEYDKNRWMEZTKY3BGE/",
-   "published": "Tue, 8 Dec 2026 14:30:00 -0800"
+   "keyword": "렛츠런파크 영천",
+   "traffic": "100+",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA",
+   "news_headline": "‘말 산업 1번지’ 고삐 당기는 지자체들",
+   "news_url": "https://go.seoul.co.kr/news/newsView.php?id=20261209019004",
+   "published": "Tue, 8 Dec 2026 15:40:00 -0800"
   },
   {
-   "keyword": "ลำดับของ แมนยู พบ แอร์เบ ไลพ์ซิช",
+   "keyword": "메이저 리그 사커",
+   "traffic": "100+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd6uYWL01j_3UlmslNGEoJfQyHfRcmpwsNSDAzC6uFNI6ohv0vTHqyrXiZ6fo",
+   "news_headline": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
+   "news_url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726",
+   "published": "Tue, 8 Dec 2026 15:40:00 -0800"
+  },
+  {
+   "keyword": "청송군",
    "traffic": "200+",
    "image": "",
    "news_headline": "",
    "news_url": "",
-   "published": "Tue, 8 Dec 2026 14:30:00 -0800"
+   "published": "Tue, 8 Dec 2026 15:20:00 -0800"
   },
   {
-   "keyword": "히밥",
-   "traffic": "100+",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA00G-mN5-H974eH7XJaPvCKPDl_rlhZOCxIfjMNHkkwhxFlX9DAOL28lVyco",
-   "news_headline": "'먹방 유튜버' 히밥, 식당에 광고비 5000만원 요구?...\"터무니없다\"",
-   "news_url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120817260765990",
-   "published": "Tue, 8 Dec 2026 14:30:00 -0800"
-  },
-  {
-   "keyword": "김치찌개",
-   "traffic": "1000+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlK6P1057Z2hdi9xCcRHrikpzYr5PsjKahPnl2_kykpwopm6YRTvh1LhgQa30",
-   "news_headline": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
-   "news_url": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html",
-   "published": "Tue, 8 Dec 2026 14:20:00 -0800"
-  },
-  {
-   "keyword": "fc barcelona vs man city standings",
+   "keyword": "아성다이소",
    "traffic": "500+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF8yT5OFwAsNI4odjfNEHW--zOmrSODLUPVyZfsgNqPfP7jTd-cptO5hX1GCA",
-   "news_headline": "Man City player ratings vs Barcelona: Erling Haaland strikes in vain as Maresca's side slip out of top eight",
-   "news_url": "https://twaslnews1.twaslnews.com/9151390/",
-   "published": "Tue, 8 Dec 2026 14:20:00 -0800"
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnHq0ad3KoQx91wFKOOgHmkzDPWtBlXKgsiom6yaxte7MyPu4sYUvB2_Q9fuU",
+   "news_headline": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
+   "news_url": "https://weekly.chosun.com/news/articleView.html?idxno=60526",
+   "published": "Tue, 8 Dec 2026 15:20:00 -0800"
   },
   {
-   "keyword": "한화 이글스",
-   "traffic": "1000+",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGy5ecEF9fFdYP6teZBVdkAgrr3p4ul8MEdt25Upu3jqXtxF70WywX-XkRsO4",
-   "news_headline": "한화 팬들은 '14승 에이스' 잊은 적 없다…몇 번이고 무너져도 다시 일어서는 이유 \"공 하나라도, 그냥 다시 던져보고 싶다\"",
-   "news_url": "https://www.mt.co.kr/sports/2026/12/08/202612080154772944O",
-   "published": "Tue, 8 Dec 2026 14:20:00 -0800"
-  },
-  {
-   "keyword": "성리",
-   "traffic": "200+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6lU6DdS6nqoSTDLeO6Hii6wcIHuaYxfHmW-94D7QaO6V7EV_Pu6MbWNk-iYg",
-   "news_headline": "가수 성리, ‘전국노래자랑’ 유튜브 영상 10만 뷰 돌파…뜨거운 인기 입증",
-   "news_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090397",
-   "published": "Tue, 8 Dec 2026 14:20:00 -0800"
-  },
-  {
-   "keyword": "lpba 당구",
+   "keyword": "5세대 이동 통신",
    "traffic": "100+",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6rfdXe7jfQe8wXt8Qh8PeVbHR9Dfr9l7PxXGl5CcTDB1Ev51KT9Hs8Kko9u4",
-   "news_headline": "이상대, 애버리지 4.462로 PBA 64강행…강동궁·조재호 합류",
-   "news_url": "https://www.yna.co.kr/view/AKR20261208036400007",
-   "published": "Tue, 8 Dec 2026 14:20:00 -0800"
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2wJx2ne-LVR1-vx28hIA_87ymxp8rAAVaG_rZ6TPuWMri-zXsTmPdHaOy14",
+   "news_headline": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+   "news_url": "https://zdnet.co.kr/view/?no=20261208152554",
+   "published": "Tue, 8 Dec 2026 15:20:00 -0800"
+  },
+  {
+   "keyword": "러블리즈",
+   "traffic": "500+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAFx5BSChZ01AWulprTD-AwMFmcXqTi7th2k3qxW9HJXtjmXSAMTqWW-JjykU",
+   "news_headline": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
+   "news_url": "https://www.newsis.com/view/NISX20261209_0003901079",
+   "published": "Tue, 8 Dec 2026 15:10:00 -0800"
+  },
+  {
+   "keyword": "thứ hạng của barcelona gặp man city",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyQswkxNPzBkDiVgOOCo0JRnFDzVf0I2kBu5IqImC7BoDCMSiD6kTfNQVHVqM",
+   "news_headline": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
+   "news_url": "https://twaslnews1.twaslnews.com/9150881/",
+   "published": "Tue, 8 Dec 2026 15:10:00 -0800"
+  },
+  {
+   "keyword": "모덱서스",
+   "traffic": "1000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7kXRtbb-qf6mYM946YbYwS8cDotTFV9klu0dyEoqRBeqMK6qsqhnC_uMUpwU",
+   "news_headline": "삼성전자, '역대 최대' 19조원 빅딜…AI 공조에 미래 건다(종합)",
+   "news_url": "https://www.edaily.co.kr/News/Read?newsId=01964726645676880&mediaCodeNo=257",
+   "published": "Tue, 8 Dec 2026 15:00:00 -0800"
+  },
+  {
+   "keyword": "이현경",
+   "traffic": "500+",
+   "image": "",
+   "news_headline": "",
+   "news_url": "",
+   "published": "Tue, 8 Dec 2026 14:50:00 -0800"
   }
  ],
  "youtube_trending": [
@@ -356,21 +373,11 @@
    "id": "DejkQA-2lcs",
    "title": "[인기급상승] 🇰🇷 대한민국 영화광 1위!! 🎬 타이틀 보유로는 라이벌 자체가 없다는 구독자 님~ 5년 전에 GLV가 시공한 곳을 가볼까요~?",
    "channel": "Fullrange",
-   "views": 80993,
+   "views": 81622,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/DejkQA-2lcs/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DejkQA-2lcs"
-  },
-  {
-   "id": "zq8Mqbr53d4",
-   "title": "인기급상승떡볶이 로제떡볶이 옥수수고로케 김말이 먹방ASMR",
-   "channel": "옥돌이okdol",
-   "views": 1401,
-   "likes": 0,
-   "tags": [],
-   "thumb": "https://i.ytimg.com/vi/zq8Mqbr53d4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=zq8Mqbr53d4"
   },
   {
    "id": "E_H5SyBlq4Y",
@@ -386,21 +393,11 @@
    "id": "c1eqrwtL-LU",
    "title": "꼬마인형 - 하리 (최진희)#장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 460,
+   "views": 466,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/c1eqrwtL-LU/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=c1eqrwtL-LU"
-  },
-  {
-   "id": "aqsjsoCNtXU",
-   "title": "둥지 - 장민 (남진) #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #장민음악 #효사랑",
-   "channel": "장민 음악",
-   "views": 236,
-   "likes": 0,
-   "tags": [],
-   "thumb": "https://i.ytimg.com/vi/aqsjsoCNtXU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=aqsjsoCNtXU"
   },
   {
    "id": "N9eiD9tnARU",
@@ -471,6 +468,26 @@
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/gb8Pf1H12Q4/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=gb8Pf1H12Q4"
+  },
+  {
+   "id": "haXHehVNPd8",
+   "title": "너를 지우는일 #인기급상승 #인기영상",
+   "channel": "엘로",
+   "views": 14,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/haXHehVNPd8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=haXHehVNPd8"
+  },
+  {
+   "id": "7WuiYsPbB08",
+   "title": "첫인상 #인기급상승 #인기영상",
+   "channel": "엘로",
+   "views": 15,
+   "likes": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/7WuiYsPbB08/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7WuiYsPbB08"
   }
  ],
  "youtube_shorts": [
@@ -478,25 +495,41 @@
    "id": "GGuX8KV6SEA",
    "title": "🌈종이접기 인기 쇼츠 모음집 / Origami Shorts Compilation🌈",
    "channel": "Jina World 지나쌤",
-   "views": 112278,
+   "views": 112289,
    "thumb": "https://i.ytimg.com/vi/GGuX8KV6SEA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GGuX8KV6SEA"
+  },
+  {
+   "id": "TWTvr9yZHj8",
+   "title": "\"연수익 1700억\"…전 세계 유튜브 조회수 1위는 한국인 [포크뉴스]",
+   "channel": "MBN News",
+   "views": 1351005,
+   "thumb": "https://i.ytimg.com/vi/TWTvr9yZHj8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=TWTvr9yZHj8"
+  },
+  {
+   "id": "EFQoLdMkxYw",
+   "title": "Catch the Siren Thief!😱 #shorts",
+   "channel": "코코비 - 인기 동요・동화",
+   "views": 2213513,
+   "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
   },
   {
    "id": "ftytrByeEnk",
    "title": "The toilet is clogged!😱 #shorts",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 2001949,
+   "views": 2025050,
    "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
   },
   {
-   "id": "WBS87xj2VIg",
-   "title": "아기상어 핑크퐁 와플 #shorts",
-   "channel": "핑크퐁! 아기상어 (인기 동요・놀이)",
-   "views": 41853114,
-   "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
+   "id": "Q1saN4n2J9w",
+   "title": "인기쇼츠모임 4번째 (그냥틀어두고반복하세요) #영어 #영어공부 #영어회화 #영어표현",
+   "channel": "킹받는 영어",
+   "views": 2223,
+   "thumb": "https://i.ytimg.com/vi/Q1saN4n2J9w/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Q1saN4n2J9w"
   }
  ],
  "x_trends": [
@@ -505,12 +538,12 @@
    "url": "https://twitter.com/search?q=%EB%B3%B4%EA%B3%A0%20%EC%B0%A8%EB%8B%A8"
   },
   {
-   "keyword": "#포토그레이",
-   "url": "https://twitter.com/search?q=%23%ED%8F%AC%ED%86%A0%EA%B7%B8%EB%A0%88%EC%9D%B4"
-  },
-  {
    "keyword": "꼬들 1803",
    "url": "https://twitter.com/search?q=%EA%BC%AC%EB%93%A4%201803"
+  },
+  {
+   "keyword": "#포토그레이",
+   "url": "https://twitter.com/search?q=%23%ED%8F%AC%ED%86%A0%EA%B7%B8%EB%A0%88%EC%9D%B4"
   },
   {
    "keyword": "절대 차단",
@@ -519,6 +552,10 @@
   {
    "keyword": "가요대전",
    "url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
+  },
+  {
+   "keyword": "랜선 여행",
+   "url": "https://twitter.com/search?q=%EB%9E%9C%EC%84%A0%20%EC%97%AC%ED%96%89"
   },
   {
    "keyword": "개인정보",
@@ -533,20 +570,12 @@
    "url": "https://twitter.com/search?q=%EC%8B%B8%EC%9D%B4%EC%BD%94%ED%8C%A8%EC%8A%A4"
   },
   {
+   "keyword": "모덱서스",
+   "url": "https://twitter.com/search?q=%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4"
+  },
+  {
    "keyword": "#피해자의_저항이아닌_동의가_기준이다",
    "url": "https://twitter.com/search?q=%23%ED%94%BC%ED%95%B4%EC%9E%90%EC%9D%98_%EC%A0%80%ED%95%AD%EC%9D%B4%EC%95%84%EB%8B%8C_%EB%8F%99%EC%9D%98%EA%B0%80_%EA%B8%B0%EC%A4%80%EC%9D%B4%EB%8B%A4"
-  },
-  {
-   "keyword": "홀리데이 업데이트",
-   "url": "https://twitter.com/search?q=%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8"
-  },
-  {
-   "keyword": "벤치마크",
-   "url": "https://twitter.com/search?q=%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC"
-  },
-  {
-   "keyword": "오야스미 오토",
-   "url": "https://twitter.com/search?q=%EC%98%A4%EC%95%BC%EC%8A%A4%EB%AF%B8%20%EC%98%A4%ED%86%A0"
   },
   {
    "keyword": "#세계훈끼의날",
@@ -557,48 +586,62 @@
    "url": "https://twitter.com/search?q=%23HAPPY_SUNGHOON_DAY"
   },
   {
+   "keyword": "벤치마크",
+   "url": "https://twitter.com/search?q=%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC"
+  },
+  {
    "keyword": "#청동_요원의_매우_단_꿀팁",
    "url": "https://twitter.com/search?q=%23%EC%B2%AD%EB%8F%99_%EC%9A%94%EC%9B%90%EC%9D%98_%EB%A7%A4%EC%9A%B0_%EB%8B%A8_%EA%BF%80%ED%8C%81"
+  },
+  {
+   "keyword": "오야스미 오토",
+   "url": "https://twitter.com/search?q=%EC%98%A4%EC%95%BC%EC%8A%A4%EB%AF%B8%20%EC%98%A4%ED%86%A0"
+  },
+  {
+   "keyword": "왕전 상금",
+   "url": "https://twitter.com/search?q=%EC%99%95%EC%A0%84%20%EC%83%81%EA%B8%88"
   },
   {
    "keyword": "동의없는성관계",
    "url": "https://twitter.com/search?q=%EB%8F%99%EC%9D%98%EC%97%86%EB%8A%94%EC%84%B1%EA%B4%80%EA%B3%84"
   },
   {
+   "keyword": "뉴진스 민지",
+   "url": "https://twitter.com/search?q=%EB%89%B4%EC%A7%84%EC%8A%A4%20%EB%AF%BC%EC%A7%80"
+  },
+  {
    "keyword": "주의 절반",
    "url": "https://twitter.com/search?q=%EC%A3%BC%EC%9D%98%20%EC%A0%88%EB%B0%98"
   },
   {
-   "keyword": "우선입장권",
-   "url": "https://twitter.com/search?q=%EC%9A%B0%EC%84%A0%EC%9E%85%EC%9E%A5%EA%B6%8C"
+   "keyword": "오하욘사",
+   "url": "https://twitter.com/search?q=%EC%98%A4%ED%95%98%EC%9A%98%EC%82%AC"
   },
   {
-   "keyword": "둥근 얼음",
-   "url": "https://twitter.com/search?q=%EB%91%A5%EA%B7%BC%20%EC%96%BC%EC%9D%8C"
+   "keyword": "글항아리",
+   "url": "https://twitter.com/search?q=%EA%B8%80%ED%95%AD%EC%95%84%EB%A6%AC"
   },
   {
-   "keyword": "니키 생일",
-   "url": "https://twitter.com/search?q=%EB%8B%88%ED%82%A4%20%EC%83%9D%EC%9D%BC"
+   "keyword": "미국 데이터센터",
+   "url": "https://twitter.com/search?q=%EB%AF%B8%EA%B5%AD%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0"
+  },
+  {
+   "keyword": "서울예전",
+   "url": "https://twitter.com/search?q=%EC%84%9C%EC%9A%B8%EC%98%88%EC%A0%84"
   }
  ],
  "mz_buzzwords": [
   {
-   "term": "늙크크",
-   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
-   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "context": "[한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 - 연합뉴스 — [한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 연합뉴스"
+   "term": "올크크",
+   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E",
+   "context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보"
   },
   {
-   "term": "밤티",
-   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
-   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "context": "“밤티 몰라요? 밤티나네”…20대 신조어, 40대는 16주 뒤 검색 - 이데일리TV — “밤티 몰라요? 밤티나네”…20대 신조어, 40대는 16주 뒤 검색 이데일리TV"
-  },
-  {
-   "term": "야르",
-   "source_title": "[신조어 퀴즈 1탄] 요즘 아이들 유행어 20문제! 늙크크·밤티·야르, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
-   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "context": "[소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' - 연합뉴스 — [소셜＋] \"신조어 아니었네\"…20년만에 돌아와 세대 잇는 '야르' 연합뉴스"
+   "term": "두쫀쿠",
+   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E",
+   "context": "‘두쫀쿠’가 뭐길래···오픈런·조기품절·DIY까지 국내 열풍 이유는 - 경향신문 — ‘두쫀쿠’가 뭐길래···오픈런·조기품절·DIY까지 국내 열풍 이유는 경향신문"
   },
   {
    "term": "스불재",
@@ -613,14 +656,40 @@
    "context": "\"'샤갈'이 뭐길래?\" 요즘 세대의 한마디, 신조어가 일상이 됐다 [라이프 포커스] - 포커스타임즈 — \"'샤갈'이 뭐길래?\" 요즘 세대의 한마디, 신조어가 일상이 됐다 [라이프 포커스] 포커스타임즈"
   },
   {
-   "term": "올크크",
-   "source_title": "[신조어 퀴즈 2탄] 요즘 아이들 유행어 20문제! 올크크·숏셜링·두쫀쿠, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
-   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E",
-   "context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보"
+   "term": "막나귀",
+   "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk",
+   "context": "“막나귀? 무슨 동물이야?”… 맥락없는 신조어에 ‘피로감’ 커진다 - 문화일보 — “막나귀? 무슨 동물이야?”… 맥락없는 신조어에 ‘피로감’ 커진다 문화일보"
+  },
+  {
+   "term": "스시자로",
+   "source_title": "[신조어 퀴즈 3탄] 요즘 아이들 유행어 20문제! 경도·막나귀·스시자로, 몇 개나 알아들을까요? (3초 카운트다운 퀴즈)",
+   "url": "https://www.youtube.com/watch?v=N9Zyl4aqXSk",
+   "context": "’스시자로’ 원정 구매 열풍에…제조사도 우려 - 연합뉴스TV — ’스시자로’ 원정 구매 열풍에…제조사도 우려 연합뉴스TV"
   }
  ],
  "community": {
   "theqoo": [
+   {
+    "source": "theqoo",
+    "title": "곰신카페에 '전역통장'이라는 문화 있는 거 나만 몰랐나.",
+    "url": "https://theqoo.net/hot/4432056800"
+   },
+   {
+    "source": "theqoo",
+    "title": "개인카페 6개월 일하고 육휴에 퇴직금 500만원 챙김",
+    "url": "https://theqoo.net/hot/4432047458"
+   },
+   {
+    "source": "theqoo",
+    "title": "썩은 커뮤에서도 욕쳐먹은 이삭 알바영상 욕한 글",
+    "url": "https://theqoo.net/hot/4432039164"
+   },
+   {
+    "source": "theqoo",
+    "title": "로다주 시무 리우 인종차별 논란이 억까인 이유",
+    "url": "https://theqoo.net/hot/4432035147"
+   },
    {
     "source": "theqoo",
     "title": "와… 쿠팡… 포장 센스 진짜 대박이다… 산타 지금 완전 화났어요 🎅",
@@ -633,40 +702,20 @@
    },
    {
     "source": "theqoo",
+    "title": "중딩 때 학폭 당했는데 혼자서 해결한 썰",
+    "url": "https://theqoo.net/hot/4431972249"
+   },
+   {
+    "source": "theqoo",
     "title": "시그널 시즌2에서 그저 웃음만 나오는 대사",
     "url": "https://theqoo.net/hot/4431947662"
-   },
-   {
-    "source": "theqoo",
-    "title": "다 맘에 드는데 정치색 다른 남자친구와 결혼해도 괜찮을까요? 라는 고민에 답변해주는 하말넘많",
-    "url": "https://theqoo.net/hot/4431944268"
-   },
-   {
-    "source": "theqoo",
-    "title": "슴티알(SM 남자 연습생들) 스토킹하는 평소 중국사생들.jpg",
-    "url": "https://theqoo.net/hot/4431912331"
-   },
-   {
-    "source": "theqoo",
-    "title": "네페 46원",
-    "url": "https://theqoo.net/hot/4431894269"
-   },
-   {
-    "source": "theqoo",
-    "title": "네이버페이12원+10원+10원+1원+1원+1원+1원+1원+1원+랜덤 눌러봐👆+🐶👋+10원+눌러눌러 보험랜덤👆+보험랜덤 하나더✌️+👀라이브미리보고13원받기+2원",
-    "url": "https://theqoo.net/hot/4431888796"
-   },
-   {
-    "source": "theqoo",
-    "title": "변비대장 원덬이가 유산균 없이 변비 타파한 법",
-    "url": "https://theqoo.net/hot/4431876766"
    }
   ],
   "nate": [
    {
     "source": "nate",
-    "title": "결혼식에 남자친구가 전여친을 불렀어요",
-    "url": "https://pann.nate.com/talk/375759822"
+    "title": "아일릿 원희 이거 무슨일이야??",
+    "url": "https://pann.nate.com/talk/375760262"
    },
    {
     "source": "nate",
@@ -675,13 +724,13 @@
    },
    {
     "source": "nate",
-    "title": "아일릿 원희 이거 무슨일이야??",
-    "url": "https://pann.nate.com/talk/375760262"
+    "title": "결혼식에 남자친구가 전여친을 불렀어요",
+    "url": "https://pann.nate.com/talk/375759822"
    },
    {
     "source": "nate",
-    "title": "보고싶다 많이",
-    "url": "https://pann.nate.com/talk/375760731"
+    "title": "동료 와이프 도시락 보고 나서 저만 못난 놈 됐습니다",
+    "url": "https://pann.nate.com/talk/375759854"
    },
    {
     "source": "nate",
@@ -690,8 +739,8 @@
    },
    {
     "source": "nate",
-    "title": "동료 와이프 도시락 보고 나서 저만 못난 놈 됐습니다",
-    "url": "https://pann.nate.com/talk/375759854"
+    "title": "보고싶다 많이",
+    "url": "https://pann.nate.com/talk/375760731"
    },
    {
     "source": "nate",
@@ -772,11 +821,11 @@
  ],
  "emerging_memes": [
   {
-   "term": "1원",
-   "today_count": 6,
+   "term": "추천템",
+   "today_count": 5,
    "past_avg": 0.0,
-   "surge_ratio": 12.0,
-   "score": 23.35
+   "surge_ratio": 10.0,
+   "score": 17.92
   },
   {
    "term": "다이소",
@@ -786,35 +835,28 @@
    "score": 17.92
   },
   {
-   "term": "1원 1원",
-   "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
-  },
-  {
-   "term": "추천템",
+   "term": "코디",
    "today_count": 4,
    "past_avg": 0.0,
    "surge_ratio": 8.0,
    "score": 12.88
   },
   {
-   "term": "쿠팡",
-   "today_count": 3,
-   "past_avg": 0.0,
-   "surge_ratio": 6.0,
-   "score": 8.32
+   "term": "겨울",
+   "today_count": 5,
+   "past_avg": 0.43,
+   "surge_ratio": 5.38,
+   "score": 9.65
   },
   {
-   "term": "올리브영",
-   "today_count": 3,
-   "past_avg": 0.0,
-   "surge_ratio": 6.0,
-   "score": 8.32
+   "term": "1원",
+   "today_count": 6,
+   "past_avg": 0.86,
+   "surge_ratio": 4.42,
+   "score": 8.6
   },
   {
-   "term": "내돈내산",
+   "term": "추천",
    "today_count": 3,
    "past_avg": 0.0,
    "surge_ratio": 6.0,
@@ -828,32 +870,32 @@
    "score": 8.32
   },
   {
-   "term": "하는",
+   "term": "올영세일",
    "today_count": 3,
    "past_avg": 0.0,
    "surge_ratio": 6.0,
    "score": 8.32
   },
   {
-   "term": "코디",
+   "term": "1원 1원",
+   "today_count": 5,
+   "past_avg": 0.71,
+   "surge_ratio": 4.12,
+   "score": 7.38
+  },
+  {
+   "term": "쿠팡",
    "today_count": 3,
-   "past_avg": 0.0,
-   "surge_ratio": 6.0,
-   "score": 8.32
+   "past_avg": 0.14,
+   "surge_ratio": 4.67,
+   "score": 6.47
   },
   {
    "term": "10원",
    "today_count": 3,
-   "past_avg": 0.0,
-   "surge_ratio": 6.0,
-   "score": 8.32
-  },
-  {
-   "term": "겨울",
-   "today_count": 4,
-   "past_avg": 0.29,
-   "surge_ratio": 5.09,
-   "score": 8.19
+   "past_avg": 0.43,
+   "surge_ratio": 3.23,
+   "score": 4.48
   },
   {
    "term": "149",
@@ -875,35 +917,42 @@
    "past_avg": 0.0,
    "surge_ratio": 4.0,
    "score": 4.39
+  },
+  {
+   "term": "올리브영",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
   }
  ],
  "insights": {
   "engine": "llama-cli",
-  "headline": "신조어와 일상 트렌드, 감성적 표현의 상승세",
-  "deck": "노들크크, 올크크 등 신조어와 일상 쇼핑, 감성적 표현이 주요 트렌드로 확인",
+  "headline": "'올크크'로 읽는 오늘의 밈과 MZ 실속 소비",
+  "deck": "영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 조선일보",
   "anchor": {
-   "term": "늙크크",
-   "context": "[한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 - 연합뉴스 — [한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 연합뉴스",
-   "url": "https://www.youtube.com/watch?v=sbElB6SCXbE",
-   "why_axis": "신조어는 사회적 변화를 반영하며, 일상 쇼핑은 개인 만족감을 높이고, 감성적 표현은 소비자와 브랜드 간 연결을 강화"
+   "term": "올크크",
+   "context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보",
+   "url": "https://www.youtube.com/watch?v=RG3uMu4B65E",
+   "why_axis": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보"
   },
   "meme_4axes": {
-   "language_meme": "'늙크크' 표현은 짧은 말맛으로 세대 간 소통·반응을 압축해 전달해요.",
+   "language_meme": "'올크크' 표현은 짧은 말맛으로 세대 간 소통·반응을 압축해 전달해요.",
    "psychology_relation": "부담 없는 자조·공감 코드로 지인 사이 대화를 여는 가벼운 완충 역할을 해요.",
    "platform_spread": "유튜브 신조어 퀴즈·숏폼 릴스를 타고 댓글 변주와 함께 빠르게 확산 중이에요.",
    "consumption_daily": "유행 소비 속에서도 '내돈내산'·가성비 기준을 함께 따지는 실속 루틴과 맞물려요.",
    "usage_caution": "원문 맥락(보도·커뮤니티)과 팬덤·인물 태그를 구분해 과도한 직역 사용은 피해야 해요.",
-   "friend_opener": "요즘 '늙크크' 얘기 많이 나오던데, 네 생각은 어때?"
+   "friend_opener": "요즘 '올크크' 얘기 많이 나오던데, 네 생각은 어때?"
   },
   "shortform_pack": {
    "hashtags": [
-    "#늙크크",
+    "#올크크",
     "#요즘밈",
     "#릴스",
     "#숏폼"
    ],
-   "hook_3s": "요즘 다들 '늙크크' 모르면 대화 안 된다던데 진짜야?",
-   "dm_copy": "이거 보고 오늘 '늙크크' 뜻 바로 이해함 ㅋㅋ"
+   "hook_3s": "요즘 다들 '올크크' 모르면 대화 안 된다던데 진짜야?",
+   "dm_copy": "이거 보고 오늘 '올크크' 뜻 바로 이해함 ㅋㅋ"
   },
   "brand_translation": {
    "dropped_summary": "정치·사건·비MZ 상품 및 원문 맥락이 확인되지 않은 단편 신조어를 제외하고 선별했습니다.",
@@ -921,7 +970,7 @@
      "caution": "단기 품절 공포나 과소비 조장 표현 금지"
     },
     {
-     "source": "X 버즈: 보고 차단, #포토그레이, 꼬들 1803",
+     "source": "X 버즈: 보고 차단, 꼬들 1803, #포토그레이",
      "translation": "단기 화제성 vs 지속 소비 코드 분리",
      "idea": "유행어 직역 대신 공감 정서만 차용한 담백한 캡션 훅 적용",
      "caution": "팬덤·인물·다의적 표현 원문 확인 전 편승 금지"
@@ -931,8 +980,8 @@
   "iterative_report": {
    "evidence_grades": {
     "confirmed": [
-     "유행어 '늙크크' 및 '밤티' 뉴스·유튜브 맥락 확인",
-     "쇼핑 핫딜 27건 및 크리에이터 하울 영상 9건 수집"
+     "유행어 '올크크' 및 '두쫀쿠' 뉴스·유튜브 맥락 확인",
+     "쇼핑 핫딜 27건 및 크리에이터 하울 영상 10건 수집"
     ],
     "conditional": [
      "X 실시간 트렌드·커뮤니티 화제어는 단기 변동성이 커 6시간 단위 재검증 필요"
@@ -948,7 +997,7 @@
    ],
    "insights_detail": [
     {
-     "title": "'늙크크' 중심의 짧은 밈 확산과 실용 소비 병행",
+     "title": "'올크크' 중심의 짧은 밈 확산과 실용 소비 병행",
      "background": "숏폼을 타고 세대·공감형 신조어가 빠르게 퍼지는 한편, 지출에서는 내돈내산·핫딜 비교가 동시에 강해지고 있어요.",
      "reversal": "단발 유행어는 수명이 짧아 새 밈이 등장하면 검색·언급이 빠르게 꺾일 수 있어요.",
      "implication": "유행어를 억지로 넣기보다 소비자가 공감하는 '실속·검증' 정서에 연결하는 편이 안전해요."
@@ -967,70 +1016,54 @@
    ]
   },
   "shortform_report": {
-   "summary": "이번 레포트에서는 '노들크크', '스불재', '올크크'와 같은 신조어, '올영세일', '화장품', '내돈내산', '다이소', '겨울 코디'와 같은 일상적 주제, 그리고 '보고싶다 많이'과 같은 감성적인 표현들이 주요 트렌드로 확인되었습니다.",
+   "summary": "오늘 숏폼 생태계에서는 '올크크' 중심의 반응형 유행어와 크리에이터 리뷰·일상 코드가 함께 확산되고 있어요.",
    "confirmed": [
-    "F&B와 일상 관련 콘텐츠의 인기",
-    "감성적인 표현의 중요성"
+    "유행어 '올크크' 및 '두쫀쿠' 유튜브·뉴스 맥락 확인",
+    "인기 쇼츠 및 크리에이터 리뷰 영상 10건 수집"
    ],
    "conditional": [
-    "샘플 기반 정성 분석",
-    "실시간 API 직접 수집 불가"
+    "릴스·틱톡·쇼츠 간 문법 차이로 동일 해시태그의 노출 효율은 플랫폼마다 다를 수 있어요."
    ],
    "excluded": [
     "전자제품·생필품 일반 핫딜 및 맥락 미확인 단편어는 숏폼 트렌드 신호에서 분리했어요."
    ],
    "eval_log": [
-    "Round 1: 신조어와 일상 쇼핑, 감성적 표현의 중요성 파악",
-    "Round 2: 신조어 사용 제한, 소비 패턴 변화 가능성 고려",
-    "Round 3: 감성적 표현의 과장 사용 주의, 콘텐츠 공감도 향상"
+    "Round 1 (초기 수집 및 1차 분류): 유행어 '올크크' 및 쇼츠·크리에이터 영상 10건을 반응형 밈과 일상·리뷰 군집으로 분류했습니다.",
+    "Round 2 (근거 감사 및 정제): 전자제품 일반 핫딜과 맥락 미확인 단편어를 제외하고 직접 확인된 키워드만 남겼습니다.",
+    "Round 3 (수렴 검증 및 실무 구조화): 각 군집에 성립 배경·꺾일 조건과 바로 복붙할 4~5개 해시태그 세트를 연결했습니다."
    ],
    "clusters": [
     {
-     "name": "신조어 군집",
+     "name": "① 반응형 밈·유행어",
      "signals": [
-      "노들크크",
-      "스불재",
-      "올크크"
+      "올크크",
+      "두쫀쿠",
+      "스불재"
      ],
-     "background": "기성세대와 청년세대 간의 언어 차이를 반영하며, 새로운 문화적 현상을 나타냅니다.",
-     "insight": "신조어는 젊은 세대의 언어적 혁신을 보여주며, 사회적 변화를 반영합니다.",
-     "reversal": "기성세대의 이해 부족으로 인해 신조어의 사용이 제한될 수 있습니다."
+     "insight": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보"
     },
     {
-     "name": "F&B와 일상 군집",
+     "name": "② 크리에이터·리뷰·일상 코드",
      "signals": [
-      "올영세일",
-      "화장품",
-      "내돈내산",
-      "다이소"
+      "올영세일 쇼핑 전에 보세요 진짜 잘 쓰는 내돈내산 ",
+      "30만 뷰티 유튜버는 올영세일 때 뭐 살까..? 올"
      ],
-     "background": "소비자들의 일상적인 쇼핑과 라이프스타일을 중심으로 한 콘텐츠가 인기를 얻고 있습니다.",
-     "insight": "소비자들은 일상적인 쇼핑과 라이프스타일을 통해 개인적인 만족감을 찾고 있습니다.",
-     "reversal": "신종 코로나바이러스 감염증의 영향으로 소비 패턴이 변화할 수 있습니다."
-    },
-    {
-     "name": "감성적 표현 군집",
-     "signals": [
-      "보고싶다 많이"
-     ],
-     "background": "감성적인 표현은 소비자들의 감정적 연결을 강화하며, 콘텐츠의 공감도를 높입니다.",
-     "insight": "감성적인 표현은 소비자와 브랜드 간의 강한 연결을 구축하는 데 중요합니다.",
-     "reversal": "감성적 표현이 지나치게 과장되거나 부적절하게 사용될 경우, 소비자들의 반응이 부정적으로 변할 수 있습니다."
+     "insight": "실사용 장바구니·비교 리뷰처럼 저장해 두고 따라 사기 좋은 실용 숏폼이 꾸준히 소비돼요."
     }
    ],
    "hashtag_packs": [
     {
      "scenario": "친구 단톡방·DM 공감 밈 클립",
      "direct_tags": [
-      "#늙크크",
+      "#올크크",
       "#요즘밈"
      ],
      "format_tags": [
       "#릴스",
       "#숏폼"
      ],
-     "hook_3s": "요즘 다들 '늙크크' 모르면 대화 안 된다던데 진짜야?",
-     "dm_copy": "이거 보고 오늘 '늙크크' 뜻 바로 이해함 ㅋㅋ"
+     "hook_3s": "요즘 다들 '올크크' 모르면 대화 안 된다던데 진짜야?",
+     "dm_copy": "이거 보고 오늘 '올크크' 뜻 바로 이해함 ㅋㅋ"
     },
     {
      "scenario": "일상·F&B·내돈내산 리뷰 클립",
@@ -1046,51 +1079,42 @@
      "dm_copy": "세일 끝나기 전에 이거 후기 먼저 보고 고르자!"
     }
    ],
-   "reversal": "기성세대의 이해 부족으로 인해 신조어의 사용이 제한될 수 있습니다.",
+   "reversal": "단발성 유행어는 신규 밈 등장 시 1~2주 내 언급이 빠르게 꺾이고, 시즌성 리뷰는 행사 종료 직후 관심도가 이동해요.",
    "actions": [
     "직접 확인된 트렌드 태그 2~3개와 포맷/플랫폼 태그 2개를 섞어 4~5개 이내로 유지하세요.",
     "유행어 원문 맥락과 무관한 상품에 억지로 밈을 붙이지 말고, 첫 3초 자막 훅과 본문 내용을 일치시키세요."
    ],
-   "loop_trace": [
-    "Loop 1 (85점 · 414.0s): 반성=이번 회차에서 전자제품 관련 정보를 제외하지 않은 점과 인사이트에서 동어반복을 발견한 점에 대해 반성하였습니다. → 개선=문장·태그 정제",
-    "Loop 2 (85점 · 423.0s): 반성=이번 회차에서는 군집별 성립 배경과 약화 조건을 더 세밀하게 분석하고, 추상적인 요약을 피하기 위해 구체적인 내용을 더 포함시켜야 함을 인지하였습니다. → 개선=문장·태그 정제",
-    "Loop 3 (85점 · 419.6s): 반성=이번 회차에서 군집별 성립 배경과 약화 조건을 명확히 하지 못한 점이 발견되었습니다. → 개선=문장·태그 정제",
-    "Loop 4 (85점 · 431.8s): 반성=이번 회차에서 전자제품 핫딜과 관련된 콘텐츠가 포함되어 전자제품 핫딜의 잡음을 혼입한 점과 태그 수가 3~5개 원칙을 초과한 점을 반성합니다. → 개선=문장·태그 정제",
-    "Loop 5 (85점 · 417.7s): 반성=이번 회차에서 신조어 군집과 감성적 표현 군집의 반전 조건이 동일하게 요약되어 있어 추상적이고 동일 반복이 발생했습니다. → 개선=문장·태그 정제",
-    "Loop 6 (85점 · 394.3s): 반성=이번 회차에서는 전자제품 핫딜 관련 내용을 제거하지 않았으며, 추상적인 요약이 포함되어 있어 개선이 필요했습니다. → 개선=문장·태그 정제",
-    "Loop 7 (85점 · 404.7s): 반성=이번 회차에서 인사이트의 반복이 발견되어 이를 개선해야 합니다. → 개선=문장·태그 정제"
-   ],
+   "loop_trace": [],
    "loop_meta": {
     "target_s": 3400,
-    "actual_s": 3566.8,
-    "iterations": 7,
-    "passes": 21
+    "actual_s": 0.0,
+    "iterations": 1,
+    "passes": 0
    }
   },
   "insight_brief": {
-   "thesis": "오늘 대중은 '늙크크' 같은 짧은 공감 밈에 반응하는 한편, 지출에서는 내돈내산·할인 비교로 실속을 챙기고 있어요.",
+   "thesis": "오늘 대중은 '올크크' 같은 짧은 공감 밈에 반응하는 한편, 지출에서는 내돈내산·할인 비교로 실속을 챙기고 있어요.",
    "evidence": [
-    "밈/콘텐츠: '늙크크' 맥락([한글날100돌] 밤티·늙크크…기성세대는 어려운 신조어 세계 - 연합뉴스 — [한글날100돌] 밤티·늙크크…)이 SNS·영상에서 빠르게 소비되고 있어요.",
-    "소비/지출: 핫딜(27건)과 리뷰 영상(9건)에서 단가·혜택 검증 수요가 함께 확인됐어요."
+    "밈/콘텐츠: '올크크' 맥락(‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은)이 SNS·영상에서 빠르게 소비되고 있어요.",
+    "소비/지출: 핫딜(27건)과 리뷰 영상(10건)에서 단가·혜택 검증 수요가 함께 확인됐어요."
    ],
    "reversal": "단발 유행어는 새 밈 등장 시 1~2주 내 언급이 급감하고, 세일 품목은 프로모션 종료와 함께 관심이 꺾여요.",
    "actions": {
-    "shortform": "\"요즘 다들 '늙크크' 모르면 대화 안 된다던데 진짜야?\" (#늙크크 #MZ트렌드 #내돈내산 #가성비루틴 #쇼츠)",
+    "shortform": "\"요즘 다들 '올크크' 모르면 대화 안 된다던데 진짜야?\" (#올크크 #MZ트렌드 #내돈내산 #가성비루틴 #쇼츠)",
     "marketing": "유행어를 억지로 넣기보다 소비자가 바로 체감할 '실속·검증 기준' 1가지를 전면에 두세요.",
     "finance_check": "지금 장바구니에 담은 상품이 세일·유행이 끝난 한 달 뒤에도 실제로 쓸 물건인가요?"
    }
   },
   "key_issues": [
-   "신조어 군집: 신조어는 젊은 세대의 언어적 혁신을 보여주며, 사회적 변화를 반영합니다.",
-   "F&B와 일상 군집: 소비자들은 일상적인 쇼핑과 라이프스타일을 통해 개인적인 만족감을 찾고 있습니다.",
-   "감성적 표현 군집: 감성적인 표현은 소비자와 브랜드 간의 강한 연결을 구축하는 데 중요합니다."
+   "반응형 밈·유행어: 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 조선일보",
+   "크리에이터·리뷰·일상 코드: 실사용 장바구니·비교 리뷰처럼 저장해 두고 따라 사기 좋은 실용 숏폼이 꾸준히 소비돼요."
   ],
   "meme_signals": [
-   "이번 레포트에서는 '노들크크', '스불재', '올크크'와 같은 신조어, '올영세일', '화장품', '내돈내산', '다이소', '겨울 코디'와 같은 일상적 주제, 그리고 '보고싶다 많이'과 같은 감성적인 표현들이 주요 트렌드로 확인되었습니다."
+   "오늘 숏폼 생태계에서는 '올크크' 중심의 반응형 유행어와 크리에이터 리뷰·일상 코드가 함께 확산되고 있어요."
   ],
   "video_community": [
    "유튜브 신조어 퀴즈·숏폼 릴스를 타고 댓글 변주와 함께 빠르게 확산 중이에요.",
-   "크리에이터 하울(9건) 내돈내산·가성비 검증 흐름"
+   "크리에이터 하울(10건) 내돈내산·가성비 검증 흐름"
   ],
   "shopping_search": [
    "'요즘 유행어': 요즘 유행어 2026, 요즘 유행어 뜻",
@@ -1101,17 +1125,26 @@
    "유행어 원문 맥락과 무관한 상품에 억지로 밈을 붙이지 말고, 첫 3초 자막 훅과 본문 내용을 일치시키세요."
   ],
   "analyst_actions": [
-   "기성세대의 이해 부족으로 인해 신조어의 사용이 제한될 수 있습니다."
+   "단발성 유행어는 신규 밈 등장 시 1~2주 내 언급이 빠르게 꺾이고, 시즌성 리뷰는 행사 종료 직후 관심도가 이동해요."
   ],
   "cross_keywords": [
-   "신조어",
-   "일상 쇼핑",
-   "감성적 표현",
-   "소비 패턴 변화"
+   "올크크",
+   "내돈내산",
+   "가성비",
+   "숏폼밈"
   ],
-  "model": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
-  "passes": 21,
-  "elapsed_s": 3566.8,
-  "errors": []
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "passes": 1,
+  "elapsed_s": 0.0,
+  "errors": [
+   "p1_buzz:no json object in llama-cli output",
+   "p1_shorts:no json object in llama-cli output",
+   "p1_viral:no json object in llama-cli output",
+   "p1_xcomm:no json object in llama-cli output",
+   "p2a_draft:no json object in llama-cli output",
+   "p2b_packs:no json object in llama-cli output",
+   "r1_eval:no json object in llama-cli output",
+   "p4_final:no json object in llama-cli output"
+  ]
  }
 }
