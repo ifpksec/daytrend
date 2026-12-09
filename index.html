@@ -1602,7 +1602,50 @@ function renderMagazine() {
     aSec.appendChild(box);
     app.appendChild(aSec);
   }
+  renderAfpkSection(d);
 }
+function renderAfpkSection(d) {
+  const afpk = (d && d.afpk_assets) || (d && d.insights && d.insights.afpk_assets);
+  if (!afpk || typeof afpk !== 'object') return;
+  const sec = el('section', 'sec');
+  sec.style.marginTop = '24px';
+  sec.appendChild(el('h2', null, 'AFPK · 생애 재무설계 캠페인 자산'));
+
+  const brief = afpk.campaign_brief || {};
+  const bBox = el('div', 'ed-list');
+  [
+    ['목표', brief.objective],
+    ['타깃', brief.target_segment],
+    ['3E 연계', brief.afpk_3e_link],
+    ['혜택·유지 안내', brief.benefit_hook],
+    ['컴플라이언스', brief.compliance_note],
+  ].forEach(([k, v]) => {
+    if (v) bBox.appendChild(el('div', 'ed-row', `${k}: ${v}`));
+  });
+  sec.appendChild(bBox);
+
+  const sf = afpk.shortform_script_3s || {};
+  const cuts = Array.isArray(sf.cuts) ? sf.cuts : [];
+  if (sf.hook_3s || cuts.length) {
+    sec.appendChild(el('h3', 'sec-sub', `3초 훅(${sf.total_duration_sec || 30}s): ${sf.hook_3s || ''}`));
+    const cList = el('div', 'ed-list');
+    cuts.forEach(c => {
+      cList.appendChild(el('div', 'ed-row', `[${c.sec_range || ''}] ${c.narration || ''} (${c.tag || ''})`));
+    });
+    sec.appendChild(cList);
+  }
+
+  const banners = Array.isArray(afpk.event_banner_hooks) ? afpk.event_banner_hooks : [];
+  if (banners.length) {
+    const gBox = el('div', 'ed-list');
+    banners.forEach(b => {
+      gBox.appendChild(el('div', 'ed-row', `[${b.slot || 'banner'}] ${b.headline || ''} — ${b.subcopy || ''} (${b.cta || ''})`));
+    });
+    sec.appendChild(gBox);
+  }
+  app.appendChild(sec);
+}
+
 
 function render() {
   if (!CURRENT) return;
