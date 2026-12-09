@@ -26,8 +26,9 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       LLAMA_TAG: b12803
-      MODEL_REPO: bartowski/Qwen2.5-7B-Instruct-GGUF
-      MODEL_FILE: Qwen2.5-7B-Instruct-Q4_K_M.gguf
+      MODEL_REPO: unsloth/Qwen3.5-9B-GGUF
+      MODEL_FILE: Qwen3.5-9B-Q4_K_M.gguf
+      DAYTREND_CTX_SIZE: '16384'
     steps:
       - uses: actions/checkout@v4
         with:
