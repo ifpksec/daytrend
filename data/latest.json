@@ -1,7 +1,7 @@
 {
- "run_id": "20261209-1002",
- "collected_at": "2026-12-09 10:02 KST",
- "collected_iso": "2026-12-09T10:02:16.342512+09:00",
+ "run_id": "20261209-1042",
+ "collected_at": "2026-12-09 10:42 KST",
+ "collected_iso": "2026-12-09T10:42:29.764165+09:00",
  "sources_status": {
   "google_trends": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "youtube_shorts": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "x_trends": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "mz_buzz_videos": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "mz_buzzwords": {
    "ok": true,
@@ -209,72 +209,9 @@
    "query": "올리브영 추천템 내돈내산",
    "title": "30만 뷰티 유튜버는 올영세일 때 뭐 살까..? 올영 고인물의 찐 장바구니 털이",
    "channel": "오션 OCEAN",
-   "views": 94996,
+   "views": 95057,
    "thumb": "https://i.ytimg.com/vi/J1klbqNf_xI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=J1klbqNf_xI"
-  },
-  {
-   "id": "F8wRtHisrmw",
-   "query": "올리브영 추천템 내돈내산",
-   "title": "등짝 맞으며 쟁인 연영과 붓기·색조 찐템! 골드올리브 올영세일 추천템",
-   "channel": "디어린",
-   "views": 913,
-   "thumb": "https://i.ytimg.com/vi/F8wRtHisrmw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=F8wRtHisrmw"
-  },
-  {
-   "id": "KWD7gFS_xJ8",
-   "query": "다이소 신상 꿀템 2026",
-   "title": "반드시 사야되는 다이소 꿀템 10가지 다이소추천템 다이소꿀템 다이소신상",
-   "channel": "",
-   "views": 0,
-   "thumb": "https://i.ytimg.com/vi/KWD7gFS_xJ8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=KWD7gFS_xJ8"
-  },
-  {
-   "id": "PlQzalyzdF4",
-   "query": "다이소 신상 꿀템 2026",
-   "title": "이제 웬만한 가전은 다이소로 가세요. 마트가면 5만원인데 단돈 5000원 됐다는 신상 가전 다이소 추천템 10가지",
-   "channel": "",
-   "views": 0,
-   "thumb": "https://i.ytimg.com/vi/PlQzalyzdF4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=PlQzalyzdF4"
-  },
-  {
-   "id": "K8-Os_9MGMc",
-   "query": "다이소 신상 꿀템 2026",
-   "title": "역대급 패치&단추코어 신상이 다이소에? 다이소 패치워크 시리즈 12/5(토) 출시! 하트 패치가 포인트인 북커버부터 단추 덕후 설레게 하는 단추 스티커까지!",
-   "channel": "",
-   "views": 0,
-   "thumb": "https://i.ytimg.com/vi/K8-Os_9MGMc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=K8-Os_9MGMc"
-  },
-  {
-   "id": "Pm52kpq-eOg",
-   "query": "무신사 패션 하울 20대",
-   "title": "겨울 코디 고민 끝! 9가지 니트 코디 추천꾸안꾸 겨울 코디ㅣ겨울 스커트 패션하울ㅣ레이어드 연말룩 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 쇼핑몰 추천 에이블리 세일 블프",
-   "channel": "희다 he_eda",
-   "views": 9728,
-   "thumb": "https://i.ytimg.com/vi/Pm52kpq-eOg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Pm52kpq-eOg"
-  },
-  {
-   "id": "Ck8aTnoYc9U",
-   "query": "무신사 패션 하울 20대",
-   "title": "4만원 대 ~ 헤비 아우터와 겨울 이너 템 + 코디 팁 까지 갓성비 끝판왕 겨울 데일리 룩 모음집 ..",
-   "channel": "HYOMIN KOO구효민",
-   "views": 12236,
-   "thumb": "https://i.ytimg.com/vi/Ck8aTnoYc9U/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Ck8aTnoYc9U"
-  },
-  {
-   "id": "vs1kVdwcnFs",
-   "query": "무신사 패션 하울 20대",
-   "title": "11월에 산 거 . . . 자다 일어나서 언박싱 하는 영상",
-   "channel": "이잔",
-   "views": 1455,
-   "thumb": "https://i.ytimg.com/vi/vs1kVdwcnFs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=vs1kVdwcnFs"
   },
   {
    "id": "Nh4ZTDoY-0o",
@@ -284,15 +221,102 @@
    "views": 822,
    "thumb": "https://i.ytimg.com/vi/Nh4ZTDoY-0o/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Nh4ZTDoY-0o"
+  },
+  {
+   "id": "KWD7gFS_xJ8",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "무조건 사야되는 다이소 꿀템 10가지 다이소추천템 다이소꿀템 다이소신상",
+   "channel": "담고사고",
+   "views": 1842,
+   "thumb": "https://i.ytimg.com/vi/KWD7gFS_xJ8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=KWD7gFS_xJ8"
+  },
+  {
+   "id": "K8-Os_9MGMc",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "역대급 패치&단추코어 신상이 다이소에? 다이소 패치워크 시리즈 12/5(토) 출시! 하트 패치가 포인트인 북커버부터 단추 덕후 설레게 하는 단추 스티커까지!",
+   "channel": "다이소",
+   "views": 52312,
+   "thumb": "https://i.ytimg.com/vi/K8-Os_9MGMc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=K8-Os_9MGMc"
+  },
+  {
+   "id": "C9TmhkyWhL8",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "다이소 1,500원 연말 살림꿀템 18가지, 12번은 보이면 바로 담으세요",
+   "channel": "쿠폰 오딧세이",
+   "views": 1353,
+   "thumb": "https://i.ytimg.com/vi/C9TmhkyWhL8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=C9TmhkyWhL8"
+  },
+  {
+   "id": "Ck8aTnoYc9U",
+   "query": "무신사 패션 하울 20대",
+   "title": "4만원 대 ~ 헤비 아우터와 겨울 이너 템 + 코디 팁 까지 갓성비 끝판왕 겨울 데일리 룩 모음집 ..",
+   "channel": "HYOMIN KOO구효민",
+   "views": 12224,
+   "thumb": "https://i.ytimg.com/vi/Ck8aTnoYc9U/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Ck8aTnoYc9U"
+  },
+  {
+   "id": "Pm52kpq-eOg",
+   "query": "무신사 패션 하울 20대",
+   "title": "겨울 코디 고민 끝! 9가지 니트 코디 추천꾸안꾸 겨울 코디ㅣ겨울 스커트 패션하울ㅣ레이어드 연말룩 스트레이트체형ㅣ대학생 직장인 출근룩ㅣ지그재그 쇼핑몰 추천 에이블리 세일 블프",
+   "channel": "희다 he_eda",
+   "views": 9884,
+   "thumb": "https://i.ytimg.com/vi/Pm52kpq-eOg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Pm52kpq-eOg"
+  },
+  {
+   "id": "vs1kVdwcnFs",
+   "query": "무신사 패션 하울 20대",
+   "title": "11월에 산 거 . . . 자다 일어나서 언박싱 하는 영상",
+   "channel": "이잔",
+   "views": 1460,
+   "thumb": "https://i.ytimg.com/vi/vs1kVdwcnFs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vs1kVdwcnFs"
+  },
+  {
+   "id": "PlQzalyzdF4",
+   "query": "다이소 신상 꿀템 2026",
+   "title": "이제 웬만한 가전은 다이소로 가세요. 마트가면 5만원인데 단돈 5000원 됐다는 신상 가전 다이소 추천템 10가지",
+   "channel": "슬이뷰",
+   "views": 4545,
+   "thumb": "https://i.ytimg.com/vi/PlQzalyzdF4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=PlQzalyzdF4"
   }
  ],
  "google_trends": [
   {
-   "keyword": "국시원",
+   "keyword": "싼타페",
    "traffic": "200+",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXXm7C8cHrYD8wfE9TA3Hw5O6bQi7aaVzcEJ-En-dHgILCrahGpNfNYkl7EIk",
+   "news_headline": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹",
+   "news_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal",
+   "published": "Tue, 8 Dec 2026 16:20:00 -0800"
+  },
+  {
+   "keyword": "국시원",
+   "traffic": "1000+",
    "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3ZurxojNvgUVG5jwqJvY3NAxZ5UnAAVeLoYLqTH0dTKRVgE7mOQcOuvRP-TM",
    "news_headline": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
    "news_url": "https://www.yna.co.kr/view/AKR20261208134900530",
+   "published": "Tue, 8 Dec 2026 15:50:00 -0800"
+  },
+  {
+   "keyword": "교수",
+   "traffic": "200+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShVoueOjLGwp1u-jv3B0OmU5Ah9CZZJY1KTV177xv-f6dndx6gyHc_Rqrkdrk",
+   "news_headline": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+   "news_url": "https://www.khan.co.kr/article/202612071106001",
+   "published": "Tue, 8 Dec 2026 15:50:00 -0800"
+  },
+  {
+   "keyword": "위원장",
+   "traffic": "100+",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScL7djGcJdOg2NHqdXKr4ef6_fuF_sn0HbckbM6XMyV4PazIh8P9zGvGHIoCk",
+   "news_headline": "與 자본시장특위 \"내년 주총 시즌 전 개혁 법안 처리\"",
+   "news_url": "https://www.yna.co.kr/view/AKR20261208071600001",
    "published": "Tue, 8 Dec 2026 15:50:00 -0800"
   },
   {
@@ -306,9 +330,9 @@
   {
    "keyword": "메이저 리그 사커",
    "traffic": "100+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd6uYWL01j_3UlmslNGEoJfQyHfRcmpwsNSDAzC6uFNI6ohv0vTHqyrXiZ6fo",
-   "news_headline": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
-   "news_url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJF-wrcxPJf4UjK_zQ-zoDW6XstqcWl4R1VdNL_06aQJwJMM3oJh3L9jtMOEA",
+   "news_headline": "'이제야 제대로 된 감독 만나나 했더니' 美언론 \"압박+활동량 부족한 손흥민, 새로 부임한 낭시 감독과 안맞을 수 있어\" 충격 분석→새로운 스타 영입 제기+재계약 협상도 지지 부진",
+   "news_url": "https://www.chosun.com/sports/world-football/2026/12/09/MZRTONZTMJRGKZBZHEYGIOJYGM/",
    "published": "Tue, 8 Dec 2026 15:40:00 -0800"
   },
   {
@@ -344,28 +368,12 @@
    "published": "Tue, 8 Dec 2026 15:10:00 -0800"
   },
   {
-   "keyword": "thứ hạng của barcelona gặp man city",
-   "traffic": "200+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyQswkxNPzBkDiVgOOCo0JRnFDzVf0I2kBu5IqImC7BoDCMSiD6kTfNQVHVqM",
-   "news_headline": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
-   "news_url": "https://twaslnews1.twaslnews.com/9150881/",
-   "published": "Tue, 8 Dec 2026 15:10:00 -0800"
-  },
-  {
-   "keyword": "모덱서스",
-   "traffic": "1000+",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7kXRtbb-qf6mYM946YbYwS8cDotTFV9klu0dyEoqRBeqMK6qsqhnC_uMUpwU",
-   "news_headline": "삼성전자, '역대 최대' 19조원 빅딜…AI 공조에 미래 건다(종합)",
-   "news_url": "https://www.edaily.co.kr/News/Read?newsId=01964726645676880&mediaCodeNo=257",
-   "published": "Tue, 8 Dec 2026 15:00:00 -0800"
-  },
-  {
-   "keyword": "이현경",
-   "traffic": "500+",
-   "image": "",
-   "news_headline": "",
-   "news_url": "",
-   "published": "Tue, 8 Dec 2026 14:50:00 -0800"
+   "keyword": "모덱 서스",
+   "traffic": "2000+",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUq4jlgvuAf3WSRFBQMBRhBCtA09-AwucGxfJp95WPi05wFm-Jf-lv7Z_74Vo",
+   "news_headline": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
+   "news_url": "https://imnews.imbc.com/news/2026/econo/article/6872028_36932.html",
+   "published": "Tue, 8 Dec 2026 16:40:00 -0800"
   }
  ],
  "youtube_trending": [
@@ -373,7 +381,7 @@
    "id": "DejkQA-2lcs",
    "title": "[인기급상승] 🇰🇷 대한민국 영화광 1위!! 🎬 타이틀 보유로는 라이벌 자체가 없다는 구독자 님~ 5년 전에 GLV가 시공한 곳을 가볼까요~?",
    "channel": "Fullrange",
-   "views": 81622,
+   "views": 82088,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/DejkQA-2lcs/hqdefault.jpg",
@@ -393,7 +401,7 @@
    "id": "c1eqrwtL-LU",
    "title": "꼬마인형 - 하리 (최진희)#장민음악 #트로트 #인기급상승 #신나는트로트 #낭만트로트 #가수장민 #뽕짝트로트 #감성트롯",
    "channel": "장민 음악",
-   "views": 466,
+   "views": 460,
    "likes": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/c1eqrwtL-LU/hqdefault.jpg",
@@ -493,49 +501,67 @@
  "youtube_shorts": [
   {
    "id": "GGuX8KV6SEA",
+   "query": "인기 쇼츠",
    "title": "🌈종이접기 인기 쇼츠 모음집 / Origami Shorts Compilation🌈",
    "channel": "Jina World 지나쌤",
-   "views": 112289,
+   "views": 112278,
    "thumb": "https://i.ytimg.com/vi/GGuX8KV6SEA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GGuX8KV6SEA"
   },
   {
-   "id": "TWTvr9yZHj8",
-   "title": "\"연수익 1700억\"…전 세계 유튜브 조회수 1위는 한국인 [포크뉴스]",
-   "channel": "MBN News",
-   "views": 1351005,
-   "thumb": "https://i.ytimg.com/vi/TWTvr9yZHj8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=TWTvr9yZHj8"
+   "id": "WBS87xj2VIg",
+   "query": "인기 쇼츠",
+   "title": "아기상어 핑크퐁 와플 #shorts",
+   "channel": "핑크퐁! 아기상어 (인기 동요・놀이)",
+   "views": 41854339,
+   "thumb": "https://i.ytimg.com/vi/WBS87xj2VIg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=WBS87xj2VIg"
   },
   {
-   "id": "EFQoLdMkxYw",
-   "title": "Catch the Siren Thief!😱 #shorts",
+   "id": "UlF9rfdRE8E",
+   "query": "인기 쇼츠",
+   "title": "☀️뜨거워 VS 차가워❄️ 온도를 배워요! #Shorts #Cocobi #쇼츠",
    "channel": "코코비 - 인기 동요・동화",
-   "views": 2213513,
-   "thumb": "https://i.ytimg.com/vi/EFQoLdMkxYw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=EFQoLdMkxYw"
+   "views": 606621,
+   "thumb": "https://i.ytimg.com/vi/UlF9rfdRE8E/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=UlF9rfdRE8E"
   },
   {
-   "id": "ftytrByeEnk",
-   "title": "The toilet is clogged!😱 #shorts",
-   "channel": "코코비 - 인기 동요・동화",
-   "views": 2025050,
-   "thumb": "https://i.ytimg.com/vi/ftytrByeEnk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ftytrByeEnk"
+   "id": "xW_HJ5fVPXQ",
+   "query": "인기 쇼츠",
+   "title": "곰 세 마리 🎶 | 곰 세 마리가 한 집에 있어 🧸🧸🧸🏠 | 인기동요 | 어린이동요 | 학습동요 | 다나랜드 | DANALAND",
+   "channel": "다나랜드 / 인기 동요・동화",
+   "views": 3588337,
+   "thumb": "https://i.ytimg.com/vi/xW_HJ5fVPXQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=xW_HJ5fVPXQ"
   },
   {
-   "id": "Q1saN4n2J9w",
-   "title": "인기쇼츠모임 4번째 (그냥틀어두고반복하세요) #영어 #영어공부 #영어회화 #영어표현",
-   "channel": "킹받는 영어",
-   "views": 2223,
-   "thumb": "https://i.ytimg.com/vi/Q1saN4n2J9w/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Q1saN4n2J9w"
+   "id": "pu22fevgdZ4",
+   "query": "릴스 밈 유행",
+   "title": "2026 6월 랜덤플레이댄스 #틱톡 #릴스 #쇼츠 #랜덤플레이댄스",
+   "channel": "끼랑🐘🦣",
+   "views": 240587,
+   "thumb": "https://i.ytimg.com/vi/pu22fevgdZ4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=pu22fevgdZ4"
+  },
+  {
+   "id": "7ZmiScVqqdA",
+   "query": "릴스 밈 유행",
+   "title": "2024 인기 댄스챌린지 모음ㅣ2024 Dance Challenge Compilation",
+   "channel": "춤선생SIMBA",
+   "views": 789346,
+   "thumb": "https://i.ytimg.com/vi/7ZmiScVqqdA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7ZmiScVqqdA"
   }
  ],
  "x_trends": [
   {
    "keyword": "보고 차단",
    "url": "https://twitter.com/search?q=%EB%B3%B4%EA%B3%A0%20%EC%B0%A8%EB%8B%A8"
+  },
+  {
+   "keyword": "오하욘사",
+   "url": "https://twitter.com/search?q=%EC%98%A4%ED%95%98%EC%9A%98%EC%82%AC"
   },
   {
    "keyword": "꼬들 1803",
@@ -554,12 +580,16 @@
    "url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
   },
   {
-   "keyword": "랜선 여행",
-   "url": "https://twitter.com/search?q=%EB%9E%9C%EC%84%A0%20%EC%97%AC%ED%96%89"
+   "keyword": "모덱서스",
+   "url": "https://twitter.com/search?q=%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4"
   },
   {
    "keyword": "개인정보",
    "url": "https://twitter.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
+  },
+  {
+   "keyword": "글항아리",
+   "url": "https://twitter.com/search?q=%EA%B8%80%ED%95%AD%EC%95%84%EB%A6%AC"
   },
   {
    "keyword": "골든글러브",
@@ -570,12 +600,16 @@
    "url": "https://twitter.com/search?q=%EC%8B%B8%EC%9D%B4%EC%BD%94%ED%8C%A8%EC%8A%A4"
   },
   {
-   "keyword": "모덱서스",
-   "url": "https://twitter.com/search?q=%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4"
+   "keyword": "뉴진스 민지",
+   "url": "https://twitter.com/search?q=%EB%89%B4%EC%A7%84%EC%8A%A4%20%EB%AF%BC%EC%A7%80"
   },
   {
    "keyword": "#피해자의_저항이아닌_동의가_기준이다",
    "url": "https://twitter.com/search?q=%23%ED%94%BC%ED%95%B4%EC%9E%90%EC%9D%98_%EC%A0%80%ED%95%AD%EC%9D%B4%EC%95%84%EB%8B%8C_%EB%8F%99%EC%9D%98%EA%B0%80_%EA%B8%B0%EC%A4%80%EC%9D%B4%EB%8B%A4"
+  },
+  {
+   "keyword": "랜선 여행",
+   "url": "https://twitter.com/search?q=%EB%9E%9C%EC%84%A0%20%EC%97%AC%ED%96%89"
   },
   {
    "keyword": "#세계훈끼의날",
@@ -590,40 +624,12 @@
    "url": "https://twitter.com/search?q=%EB%B2%A4%EC%B9%98%EB%A7%88%ED%81%AC"
   },
   {
-   "keyword": "#청동_요원의_매우_단_꿀팁",
-   "url": "https://twitter.com/search?q=%23%EC%B2%AD%EB%8F%99_%EC%9A%94%EC%9B%90%EC%9D%98_%EB%A7%A4%EC%9A%B0_%EB%8B%A8_%EA%BF%80%ED%8C%81"
-  },
-  {
-   "keyword": "오야스미 오토",
-   "url": "https://twitter.com/search?q=%EC%98%A4%EC%95%BC%EC%8A%A4%EB%AF%B8%20%EC%98%A4%ED%86%A0"
-  },
-  {
-   "keyword": "왕전 상금",
-   "url": "https://twitter.com/search?q=%EC%99%95%EC%A0%84%20%EC%83%81%EA%B8%88"
-  },
-  {
-   "keyword": "동의없는성관계",
-   "url": "https://twitter.com/search?q=%EB%8F%99%EC%9D%98%EC%97%86%EB%8A%94%EC%84%B1%EA%B4%80%EA%B3%84"
-  },
-  {
-   "keyword": "뉴진스 민지",
-   "url": "https://twitter.com/search?q=%EB%89%B4%EC%A7%84%EC%8A%A4%20%EB%AF%BC%EC%A7%80"
-  },
-  {
-   "keyword": "주의 절반",
-   "url": "https://twitter.com/search?q=%EC%A3%BC%EC%9D%98%20%EC%A0%88%EB%B0%98"
-  },
-  {
-   "keyword": "오하욘사",
-   "url": "https://twitter.com/search?q=%EC%98%A4%ED%95%98%EC%9A%98%EC%82%AC"
-  },
-  {
-   "keyword": "글항아리",
-   "url": "https://twitter.com/search?q=%EA%B8%80%ED%95%AD%EC%95%84%EB%A6%AC"
-  },
-  {
    "keyword": "미국 데이터센터",
    "url": "https://twitter.com/search?q=%EB%AF%B8%EA%B5%AD%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0"
+  },
+  {
+   "keyword": "#청동_요원의_매우_단_꿀팁",
+   "url": "https://twitter.com/search?q=%23%EC%B2%AD%EB%8F%99_%EC%9A%94%EC%9B%90%EC%9D%98_%EB%A7%A4%EC%9A%B0_%EB%8B%A8_%EA%BF%80%ED%8C%81"
   },
   {
    "keyword": "서울예전",
@@ -672,6 +678,21 @@
   "theqoo": [
    {
     "source": "theqoo",
+    "title": "SSG 야구선수 308억 영입에 성명문 낸 스벅노조",
+    "url": "https://theqoo.net/hot/4432104034"
+   },
+   {
+    "source": "theqoo",
+    "title": "모든 비극을 다 이겨낸 부부.jpg",
+    "url": "https://theqoo.net/hot/4432079996"
+   },
+   {
+    "source": "theqoo",
+    "title": "번역 시장에서 결국 터질 일이 터졌다는 일",
+    "url": "https://theqoo.net/hot/4432065240"
+   },
+   {
+    "source": "theqoo",
     "title": "곰신카페에 '전역통장'이라는 문화 있는 거 나만 몰랐나.",
     "url": "https://theqoo.net/hot/4432056800"
    },
@@ -694,21 +715,6 @@
     "source": "theqoo",
     "title": "와… 쿠팡… 포장 센스 진짜 대박이다… 산타 지금 완전 화났어요 🎅",
     "url": "https://theqoo.net/hot/4432026073"
-   },
-   {
-    "source": "theqoo",
-    "title": "힐튼가문이자 로스차일드 상속자랑 결혼한 패리스힐튼 여동생이 빡친이유: 자기 애들 봐주는 보모가 랍스터샐러드를 시켜서",
-    "url": "https://theqoo.net/hot/4431986814"
-   },
-   {
-    "source": "theqoo",
-    "title": "중딩 때 학폭 당했는데 혼자서 해결한 썰",
-    "url": "https://theqoo.net/hot/4431972249"
-   },
-   {
-    "source": "theqoo",
-    "title": "시그널 시즌2에서 그저 웃음만 나오는 대사",
-    "url": "https://theqoo.net/hot/4431947662"
    }
   ],
   "nate": [
@@ -821,18 +827,18 @@
  ],
  "emerging_memes": [
   {
-   "term": "추천템",
-   "today_count": 5,
-   "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
-  },
-  {
    "term": "다이소",
    "today_count": 5,
+   "past_avg": 0.14,
+   "surge_ratio": 7.78,
+   "score": 13.94
+  },
+  {
+   "term": "추천템",
+   "today_count": 4,
    "past_avg": 0.0,
-   "surge_ratio": 10.0,
-   "score": 17.92
+   "surge_ratio": 8.0,
+   "score": 12.88
   },
   {
    "term": "코디",
@@ -844,16 +850,9 @@
   {
    "term": "겨울",
    "today_count": 5,
-   "past_avg": 0.43,
-   "surge_ratio": 5.38,
-   "score": 9.65
-  },
-  {
-   "term": "1원",
-   "today_count": 6,
-   "past_avg": 0.86,
-   "surge_ratio": 4.42,
-   "score": 8.6
+   "past_avg": 0.57,
+   "surge_ratio": 4.67,
+   "score": 8.36
   },
   {
    "term": "추천",
@@ -863,39 +862,32 @@
    "score": 8.32
   },
   {
-   "term": "신상",
+   "term": "내돈내산",
    "today_count": 3,
    "past_avg": 0.0,
    "surge_ratio": 6.0,
    "score": 8.32
   },
   {
-   "term": "올영세일",
+   "term": "올영",
    "today_count": 3,
    "past_avg": 0.0,
    "surge_ratio": 6.0,
    "score": 8.32
   },
   {
-   "term": "1원 1원",
-   "today_count": 5,
-   "past_avg": 0.71,
-   "surge_ratio": 4.12,
-   "score": 7.38
+   "term": "쇼츠",
+   "today_count": 3,
+   "past_avg": 0.0,
+   "surge_ratio": 6.0,
+   "score": 8.32
   },
   {
    "term": "쿠팡",
    "today_count": 3,
-   "past_avg": 0.14,
-   "surge_ratio": 4.67,
-   "score": 6.47
-  },
-  {
-   "term": "10원",
-   "today_count": 3,
-   "past_avg": 0.43,
-   "surge_ratio": 3.23,
-   "score": 4.48
+   "past_avg": 0.29,
+   "surge_ratio": 3.82,
+   "score": 5.29
   },
   {
    "term": "149",
@@ -913,6 +905,20 @@
   },
   {
    "term": "파워뱅크",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "연말",
+   "today_count": 2,
+   "past_avg": 0.0,
+   "surge_ratio": 4.0,
+   "score": 4.39
+  },
+  {
+   "term": "100",
    "today_count": 2,
    "past_avg": 0.0,
    "surge_ratio": 4.0,
@@ -970,7 +976,7 @@
      "caution": "단기 품절 공포나 과소비 조장 표현 금지"
     },
     {
-     "source": "X 버즈: 보고 차단, 꼬들 1803, #포토그레이",
+     "source": "X 버즈: 보고 차단, 오하욘사, 꼬들 1803",
      "translation": "단기 화제성 vs 지속 소비 코드 분리",
      "idea": "유행어 직역 대신 공감 정서만 차용한 담백한 캡션 훅 적용",
      "caution": "팬덤·인물·다의적 표현 원문 확인 전 편승 금지"
@@ -1087,8 +1093,8 @@
    "loop_trace": [],
    "loop_meta": {
     "target_s": 3400,
-    "actual_s": 0.0,
-    "iterations": 1,
+    "actual_s": 1403.3,
+    "iterations": 3,
     "passes": 0
    }
   },
@@ -1135,16 +1141,16 @@
   ],
   "model": "Qwen3.5-9B-Q4_K_M.gguf",
   "passes": 1,
-  "elapsed_s": 0.0,
+  "elapsed_s": 1403.3,
   "errors": [
-   "p1_buzz:no json object in llama-cli output",
-   "p1_shorts:no json object in llama-cli output",
-   "p1_viral:no json object in llama-cli output",
-   "p1_xcomm:no json object in llama-cli output",
-   "p2a_draft:no json object in llama-cli output",
-   "p2b_packs:no json object in llama-cli output",
-   "r1_eval:no json object in llama-cli output",
-   "p4_final:no json object in llama-cli output"
+   "p1_buzz:no_json(173.3s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b",
+   "p1_shorts:no_json(157.6s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b",
+   "p1_viral:no_json(162.4s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b",
+   "p1_xcomm:no_json(147.5s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b",
+   "p2a_draft:no_json(279.7s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b",
+   "p2b_packs:no_json(189.4s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b",
+   "r1_eval:no_json(251.3s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b",
+   "r2_eval:no_json(256.0s): Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b"
   ]
  }
 }
