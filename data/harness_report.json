@@ -1,10 +1,12 @@
 {
   "meta": {
     "report_title": "DAYTREND: MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서",
-    "as_of_date": "2026-12-09",
-    "run_id": "20261209-1042",
-    "collection_round": 2,
-    "coverage_gaps": [],
+    "as_of_date": "2026-12-10",
+    "run_id": "20261210-1035",
+    "collection_round": 4,
+    "coverage_gaps": [
+      "mz_buzzwords"
+    ],
     "sources_checked": [
       "google_trends",
       "clien_jirum",
@@ -16,7 +18,6 @@
       "theqoo",
       "nate",
       "mz_buzz_videos",
-      "mz_buzzwords",
       "naver_datalab",
       "naver_autocomplete"
     ],
@@ -24,11 +25,11 @@
   },
   "primary_axis": {
     "axis_type": "shortform_or_meme",
-    "axis_label": "올크크",
-    "source_context": "‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 - 조선일보 — ‘영크크’ 모르면 당신은 ‘늙크크’… 최신 유행어 된 코르티스 노래 조선일보",
+    "axis_label": "스불재",
+    "source_context": "[우리말 구조대] '점메추'·'스불재'…알아듣기 힘든 신조어 - 연합뉴스 — [우리말 구조대] '점메추'·'스불재'…알아듣기 힘든 신조어 연합뉴스",
     "usage_caution": "원문 맥락·팬덤·인물 이슈 분리 후 활용",
     "linked_angles": [
-      "올크크",
+      "스불재",
       "내돈내산",
       "가성비",
       "숏폼밈"
@@ -37,18 +38,18 @@
   "gate_metrics": {
     "stage1_passed": true,
     "stage2_passed": true,
-    "stage3_passed": true,
-    "retries": 0,
+    "stage3_passed": false,
+    "retries": 3,
     "placeholder_count": 0,
     "missing_section_count": 0,
     "rejected_noise_count": 0
   },
   "sections": {
     "headline_lead_cross_keywords": {
-      "headline": "'올크크'로 읽는 오늘의 밈과 MZ 실속 소비",
-      "lead": "영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 조선일보",
+      "headline": "'스불재'로 읽는 오늘의 밈과 MZ 실속 소비",
+      "lead": "우리말 구조대 '점메추'·'스불재'알아듣기 힘든 신조어 - 연합뉴스 — 우리말 구조대 '점메추'·'스불재'알아듣기 힘든 신조어 연합뉴스",
       "cross_keywords": [
-        "올크크",
+        "스불재",
         "내돈내산",
         "가성비",
         "숏폼밈"
@@ -57,14 +58,22 @@
     "viral_shopping_3": [
       {
         "rank": 1,
-        "topic": "반응형 밈·유행어: 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 - 조선일보 — 영크크 모르면 당신은 늙크크 최신 유행어 된 코르티스 노래 조선일보",
+        "topic": "올영세일 쇼핑 전에 보세요 진짜 잘 쓰는 내돈내산 올리브영 추천템 14가지 (메이 실사용 검증·가성비·듀프(대체재) 소구점",
         "angle": [
+          "듀프",
           "가성비"
         ]
       },
       {
         "rank": 2,
-        "topic": "크리에이터·리뷰·일상 코드: 실사용 장바구니·비교 리뷰처럼 저장해 두고 따라 사기 좋은 실용 숏폼이 꾸준히 소비돼요.",
+        "topic": "끌올 아마존 에어팟 프로 3 (149.00/미국내무료) 생활 예산 내 소용량·묶음 합리화 트리거",
+        "angle": [
+          "가성비"
+        ]
+      },
+      {
+        "rank": 3,
+        "topic": "X 버즈: 맥도날드, 토큰 10억, 개인 AI 단기 화제성 vs 지속 소비 코드 분리",
         "angle": [
           "가성비"
         ]
@@ -73,7 +82,17 @@
     "sns_meme_signals_3": [
       {
         "rank": 1,
-        "signal": "오늘 숏폼 생태계에서는 '올크크' 중심의 반응형 유행어와 크리에이터 리뷰·일상 코드가 함께 확산되고 있어요.",
+        "signal": "'스불재' 표현은 짧은 말맛으로 세대 간 소통·반응을 압축해 전달해요.",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      },
+      {
+        "rank": 2,
+        "signal": "부담 없는 자조·공감 코드로 지인 사이 대화를 여는 가벼운 완충 역할을 해요.",
+        "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
+      },
+      {
+        "rank": 3,
+        "signal": "원문 맥락(보도·커뮤니티)과 팬덤·인물 태그를 구분해 과도한 직역 사용은 피해야 해요.",
         "usage_caution": "원문 맥락 확인 및 팬덤·인물·다의적 표현 활용 주의"
       }
     ],
@@ -84,7 +103,7 @@
       },
       {
         "rank": 2,
-        "observation": "크리에이터 하울(10건) 내돈내산·가성비 검증 흐름"
+        "observation": "크리에이터 하울(12건) 내돈내산·가성비 검증 흐름"
       }
     ],
     "search_intent_3": [
@@ -101,6 +120,6 @@
   "audit_summary": {
     "clickbait_removed": true,
     "guardrail_enforced": true,
-    "final_output_clean": true
+    "final_output_clean": false
   }
 }
