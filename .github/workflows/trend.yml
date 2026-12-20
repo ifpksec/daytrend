@@ -26,8 +26,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       LLAMA_TAG: b12803
-      MODEL_REPO: unsloth/Qwen3.5-9B-GGUF
-      MODEL_FILE: Qwen3.5-9B-Q4_K_M.gguf
+      MODEL_REPO: unsloth/Qwen3.5-35B-A3B-GGUF
+      MODEL_FILE: Qwen3.5-35B-A3B-UD-IQ2_M.gguf
       DAYTREND_CTX_SIZE: '16384'
     steps:
       - uses: actions/checkout@v4
@@ -51,14 +51,12 @@ jobs:
           python-version: '3.12'
       - name: Install python deps
         run: pip install -q -r src/requirements.txt
-      - name: Cache llama-cli and GGUF model
+      - name: Cache llama-cli
         id: cache_llama
         uses: actions/cache@v4
         with:
-          path: |
-            llama-bin
-            llama-models
-          key: llama-${{ env.LLAMA_TAG }}-${{ env.MODEL_FILE }}-v1
+          path: llama-bin
+          key: llama-${{ env.LLAMA_TAG }}-bin-v1
       - name: Ensure llama-cli and GGUF model
         if: ${{ inputs.skip_llm != '1' }}
         run: |

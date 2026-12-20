@@ -729,6 +729,18 @@ function buildFullArticleBody(data) {
 
   const sr = ins.shortform_report;
   if (sr && sr.summary) {
+    if (sr.radar && sr.radar.top_clusters && sr.radar.top_clusters.length) {
+      const rBox = el('div', 'art-sec');
+      rBox.appendChild(el('h4', null, '00 · 8-LAYER CROSSOVER RADAR'));
+      const stats = Object.entries(sr.radar.layer_stats || {}).map(([k, v]) => `${k}(${v})`).join(' · ');
+      if (stats) rBox.appendChild(el('div', 'bt-score', stats));
+      const rul = el('ul');
+      sr.radar.top_clusters.slice(0, 6).forEach(c => {
+        rul.appendChild(el('li', null, `[${c.lifecycle} · ${c.crossover_score}점] ${c.term} (${(c.layers || []).join(', ')})`));
+      });
+      rBox.appendChild(rul);
+      body.appendChild(rBox);
+    }
     const sumBox = el('div', 'art-sec');
     sumBox.appendChild(el('h4', null, '01 · EXECUTIVE SUMMARY & 근거 등급'));
     sumBox.appendChild(el('div', null, sr.summary));
