@@ -1,8 +1,8 @@
 {
   "meta": {
     "report_title": "DAYTREND: MZ 바이럴 쇼핑 · SNS · 유행어 리서치 결과 보고서",
-    "as_of_date": "2026-12-28",
-    "run_id": "20261228-1632",
+    "as_of_date": "2027-01-01",
+    "run_id": "20270101-1644",
     "collection_round": 4,
     "coverage_gaps": [
       "mz_buzzwords"
@@ -28,13 +28,12 @@
   "primary_axis": {
     "axis_type": "shortform_or_meme",
     "axis_label": "중국식",
-    "source_context": "실생활 공감과 유행어 모방이 모두 높은 참여도를 보이는 숏폼의 양면성을 반영하기 때문입니다.",
+    "source_context": "실제 사용 후기를 담은 '내돈내산' 코드가 유행어 '중국식'과 결합하며 높은 공감과 저장률을 기록하고 있습니다.",
     "usage_caution": "원문 맥락·팬덤·인물 이슈 분리 후 활용",
     "linked_angles": [
       "중국식",
       "내돈내산",
-      "추천템",
-      "다이소"
+      "추천템"
     ]
   },
   "gate_metrics": {
@@ -48,13 +47,12 @@
   },
   "sections": {
     "headline_lead_cross_keywords": {
-      "headline": "중국식 유행어와 내돈내산 리뷰 공존",
-      "lead": "중국식 밈과 실사용 제품 리뷰가 숏폼 생태계에서 동시에 확산되며 콘텐츠 전략의 양극화를 보여줍니다.",
+      "headline": "중국식 유행어와 내돈내산 결산, 숏폼에서 동시 확산",
+      "lead": "중국식 밈과 실사용 리뷰가 결합된 반응형 콘텐츠가 숏폼 생태계의 핵심 동력으로 부상했습니다.",
       "cross_keywords": [
         "중국식",
         "내돈내산",
-        "추천템",
-        "다이소"
+        "추천템"
       ]
     },
     "viral_shopping_3": [
@@ -87,7 +85,7 @@
       },
       {
         "rank": 2,
-        "observation": "크리에이터 하울(12건) 내돈내산·가성비 검증 흐름"
+        "observation": "크리에이터 하울(14건) 내돈내산·가성비 검증 흐름"
       }
     ],
     "search_intent_3": [
@@ -98,6 +96,10 @@
       {
         "rank": 2,
         "intent": "'MZ 신조어': mz 신조어 2026, mz 신조어 모음"
+      },
+      {
+        "rank": 3,
+        "intent": "'올리브영 추천템': 올리브영 추천템 립, 올리브영 추천템 10대"
       }
     ]
   },
